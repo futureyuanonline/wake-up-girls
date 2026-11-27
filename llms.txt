@@ -3,27 +3,29 @@
 > 用证据读性别。每期从全球十个地区、用当地语言的公开来源采集女性议题新闻，写成中文摘要并附原始链接；
 > 同时维护一个女性创作作品库（电影 / 图书 / 艺术），以及一个只讲单个数字的「数字」栏目。
 
-最近更新：2026-11-20 ｜ 最新一期：第 011 期（2026.11.16 – 2026.11.22）
+最近更新：2026-11-27 ｜ 最新一期：第 012 期（2026.11.23 – 2026.11.29）
 
 ## 栏目与入口
-- 最新一期：https://yuanxiuzhong.com/i/011
+- 最新一期：https://yuanxiuzhong.com/i/012
 - 往期归档：https://yuanxiuzhong.com/archive.html
 - 作品库（171 件）：https://yuanxiuzhong.com/works.html
 - 专栏（按议题）：https://yuanxiuzhong.com/columns.html
 - 数字栏目（每期一个数字，含"它不能推出什么"）：https://yuanxiuzhong.com/numbers.html
 - sitemap：https://yuanxiuzhong.com/sitemap.xml ｜ RSS：https://yuanxiuzhong.com/feed.xml
 
-## 第 011 期全部条目（10 条，静态全文页可直读）
-- [韩国女性财团启动2027性别平等社会项目征集](https://yuanxiuzhong.com/a/011-1) — 社会 · 东亚 · 来源：더나은미래
-- [叙利亚会议呼吁共同责任以结束对妇女暴力](https://yuanxiuzhong.com/a/011-2) — 社会 · 中东 · 来源：ANHA
-- [日本作家就旧宫家养子制度提起诉讼 称构成女性歧视](https://yuanxiuzhong.com/a/011-3) — 政策与法律 · 东亚 · 来源：Yahoo!ニュース
-- [新西兰法院裁定政府薪酬公平改革侵犯女性权利](https://yuanxiuzhong.com/a/011-4) — 政策与法律 · 大洋洲 · 来源：1News
-- [墨西哥农业部门称妇女土地权利仍是重大挑战](https://yuanxiuzhong.com/a/011-5) — 政策与法律 · 拉美 · 来源：La Jornada
-- [越南宁平电力公司推动性别平等与女性职业进步](https://yuanxiuzhong.com/a/011-6) — 职场平等 · 东南亚 · 来源：Vietnam.vn
-- [澳大利亚性别薪酬差距首次降至20%以下](https://yuanxiuzhong.com/a/011-7) — 职场平等 · 大洋洲 · 来源：The West Australian
-- [巴西政府发起保护数字环境中女性安全的运动](https://yuanxiuzhong.com/a/011-8) — 科技与公益 · 拉美 · 来源：Agência Brasil
-- [阿富汗女性通过议会大厦外艺术展呈现塔利班统治下的现实](https://yuanxiuzhong.com/a/011-9) — 文化 · 南亚 · 来源：Amnesty International Australia
-- [波特兰揭幕纪念十位妇女参政论者的壁画](https://yuanxiuzhong.com/a/011-10) — 文化 · 北美 · 来源：Wisevoter
+## 第 012 期全部条目（12 条，静态全文页可直读）
+- [南亚数百万妻子仍无法因婚内强奸获得法律保护](https://yuanxiuzhong.com/a/012-1) — 政策与法律 · 南亚 · 来源：BBC
+- [突尼斯个人身份法：从女性权利成果变成被攻击的稻草人](https://yuanxiuzhong.com/a/012-2) — 政策与法律 · 中东 · 来源：وكالة أنباء المرأة
+- [墨西哥首办女农人会议，强化土地财产权性别平等](https://yuanxiuzhong.com/a/012-3) — 政策与法律 · 拉美 · 来源：Hoja de Ruta Digital
+- [美国防部长导师牧师反对女性参政权引发争议](https://yuanxiuzhong.com/a/012-4) — 政策与法律 · 北美 · 来源：연합뉴스
+- [印尼商界呼吁将性别平等纳入公司治理以推动增长](https://yuanxiuzhong.com/a/012-5) — 职场平等 · 东南亚 · 来源：Vietnam.vn
+- [伊拉克女性持续面临暴力，法律与社会保护仍然薄弱](https://yuanxiuzhong.com/a/012-6) — 社会 · 中东 · 来源：DW.com
+- [孟加拉女性农民要求承认身份并终结结构性暴力](https://yuanxiuzhong.com/a/012-7) — 社会 · 南亚 · 来源：https://www.businesstimes-bd.com/
+- [韩国举办移民背景女性人权与性别平等讨论会](https://yuanxiuzhong.com/a/012-8) — 社会 · 东亚 · 来源：환경일보
+- [加纳北部妇女赋权项目报告23.3%改善](https://yuanxiuzhong.com/a/012-9) — 科技与公益 · 非洲 · 来源：MyJoyOnline
+- [国际专家呼吁打击针对举报暴力女性的滥用诉讼](https://yuanxiuzhong.com/a/012-10) — 国际 · 全球 · 来源：www.coe.int
+- [阿富汗女性医疗受限加剧，权利系统性倒退](https://yuanxiuzhong.com/a/012-11) — 健康与权益 · 南亚 · 来源：UN Women
+- [尼斯足球俱乐部加入反对暴力侵害女性行动](https://yuanxiuzhong.com/a/012-12) — 体育 · 欧洲 · 来源：OGC Nice
 
 ## 「数字」栏目（可引用格式）
 - ±0.10（噪声区间的半宽）：「科学家比护士更女性化」这句话，落在噪声里 — https://yuanxiuzhong.com/n/007-01

@@ -7,6 +7,354 @@
    - region：全球/欧洲/北美/拉美/中东/非洲/南亚/东亚/大洋洲/中国 */
 window.ISSUES = [
 {
+  "id": "012",
+  "date": "2026-11-27",
+  "period": "2026.11.23 – 2026.11.29",
+  "title": "全球女性议题周报：从法律倒退到医疗限制，行动仍在继续",
+  "summary": "本期聚焦12条新闻：南亚婚内强奸法律保护缺失、阿富汗女性医疗受限、个人身份法遭遇反弹、体育界反暴力行动等，覆盖8个地区与7个分类，记录制度性倒退与民间反弹。",
+  "en": {
+    "title": "Global Women's Issues Weekly: Legal Backlash, Healthcare Restrictions, and Ongoing Action",
+    "summary": "This edition highlights 12 stories across 8 regions and 7 categories, from lack of marital rape protection in South Asia to healthcare restrictions in Afghanistan and grassroots actions in sports and land rights."
+  },
+  "img": "assets/img/womens-rights.png",
+  "watch": {
+    "name": "Retno Marsudi",
+    "name_en": "Retno Marsudi",
+    "role": "印尼前外交部长、性别平等倡导者",
+    "role_en": "Former Foreign Minister of Indonesia, Gender Equality Advocate",
+    "region": "东南亚",
+    "why": "她公开指出性别平等不能只靠女性推动，要求男性承担支持角色；在外交和国内场合持续为女性争取政策空间。",
+    "why_en": "She publicly argues that gender equality requires men's support, and has used her diplomatic platform to push for women's policy space in Indonesia.",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXVlcWt6ZDQ3SHRMOWlLRVp6Xy00M2QyR0tEZEZVMzRodkQ5RVh6dFg5TXFobWlMR1IxN3k3eDB0UlNGUWZJZTBFal8tYVNNQ2FhemRaamo2SThIQS1uMTZFWnZHZ1N1UE5tLUlwR3BoYUNuaWZTNGl5STlWSWx1aEFmbG5rYW1QTGJpRTcwTnB6SzRyNWhZZUlHeV9XLXIzR1E?oc=5",
+    "img": ""
+  },
+  "picks": {
+    "film": "钢琴课",
+    "book": "你当像鸟飞往你的山",
+    "art": "草间弥生"
+  },
+  "sections": [
+    {
+      "cat": "政策与法律",
+      "en_cat": "Policy and Law",
+      "items": [
+        {
+          "id": "012-1",
+          "t": "南亚数百万妻子仍无法因婚内强奸获得法律保护",
+          "d": "一项研究指出，南亚多国婚内强奸未入罪，已婚女性难以就配偶性暴力寻求法律救济。",
+          "body": [
+            "一项关于南亚已婚女性的研究报告显示，该地区多国法律仍未将婚内强奸规定为犯罪，数百万妻子在遭受配偶性暴力时无法获得刑事法律保护。这项由媒体披露的研究，依据各国现行刑法和人口数据，描绘出婚姻内豁免长期存在的现实。",
+            "许多南亚国家的刑法仍保留殖民时期条款，将婚姻视为对性行为的持续性同意，即使妻子明确拒绝也不能构成强奸。这种法律逻辑使婚内性暴力被归入家庭私事，警察往往不愿立案，医院也不会主动提供性暴力证据收集。",
+            "婚内强奸豁免不仅剥夺了女性的身体自主，也影响她们在离婚、监护权和财产分割中的谈判地位。随着印度、巴基斯坦等国的女权运动持续推动入罪，改革仍面临宗教团体和家庭观念的强烈反对，法律变革缓慢但方向明确。"
+          ],
+          "why": "婚内强奸在多个南亚国家仍不算犯罪，21世纪还保留这样的法律豁免令人难以接受。",
+          "en": {
+            "t": "Millions of Wives in South Asia Still Lack Legal Protection from Marital Rape",
+            "d": "A study finds that in several South Asian countries marital rape is not criminalized, leaving millions of women without legal recourse for spousal sexual violence.",
+            "body": [
+              "A study on married women in South Asia reveals that several countries in the region do not treat marital rape as a crime. Millions of wives cannot seek criminal protection when they experience sexual violence from their spouses.",
+              "Many penal codes retain colonial-era exemptions that treat marriage as permanent consent. This denies women bodily autonomy and weakens their position in divorce and custody proceedings, despite growing feminist campaigns for reform."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42cGh4M0ZPVTUyeTh1cmxMZWowSDB0NGp1QmV2X19MOE9KbjNGRlUzcm5rcnY4NkJ3QW1aS2xhZzJBcFVhRkU4Zng3MVJOQ3I1cWRaVmJ6Q3BwbTF2YlE?oc=5",
+          "region": "南亚"
+        },
+        {
+          "id": "012-2",
+          "t": "突尼斯个人身份法：从女性权利成果变成被攻击的稻草人",
+          "d": "突尼斯个人身份法曾扩展女性婚姻、继承等权利，如今却成为保守派制造恐惧的靶子。",
+          "body": [
+            "突尼斯的个人身份法长期被视为阿拉伯世界在女性权利上的进步样本，曾在婚姻、离婚和继承等方面赋予女性更多自主权。然而近期讨论显示，这部法律正被重新描述为社会分裂与家庭瓦解的根源。",
+            "保守派和部分宗教势力将法律条款与西方化、精英化叙事绑定，通过媒体和布道制造恐慌，使公共舆论从支持改革转向怀疑。原先被视为进步的成果，如今在政治辩论中被当作稻草人反复攻击。",
+            "法律的倒退风险提醒我们，纸面上的权利并不能自动延续。性别平等成果必须不断在公共生活中重新论证，否则即使已经通过的法案，也可能在意识形态回潮中被侵蚀。"
+          ],
+          "why": "一部曾被当作进步样本的法律，现在却被保守派当作破坏家庭秩序的稻草人来攻击。",
+          "en": {
+            "t": "Tunisia's Personal Status Law: From Women's Rights Gain to a Scarecrow",
+            "d": "Once seen as a progressive gain for women's rights, Tunisia's personal status law is now being turned into a target of fear by conservative campaigns.",
+            "body": [
+              "Tunisia's personal status law has long been considered one of the most progressive legal frameworks for women's rights in the Arab world. Recently, however, it is being reframed as a cause of family breakdown and social instability.",
+              "Conservative and religious voices have linked the law to Westernization and elite narratives, fueling public backlash. This shows that legal gains for gender equality are not permanent and must be defended in changing political climates."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "وكالة أنباء المرأة",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFZBdld0elI3X3hKZ2I2NVg0dXZzY05aVmpHc1A5aWZMOHJfLWp4STNJQTY2bC16LThHZl9ZNU9FeXA2ZlN0YUZEdjc1X09PaTBEUTd3cVhNVXRram00emZqNE1Nd0NndTYxSTNyRU9hMWgtRVAyOWtGdkJsdlgzVmp0Y3JNZ1N6UWQ4NWhDOFBoSWM?oc=5",
+          "region": "中东"
+        },
+        {
+          "id": "012-3",
+          "t": "墨西哥首办女农人会议，强化土地财产权性别平等",
+          "d": "墨西哥土地发展部召开首次女农人会议，聚焦女性对公有土地和社会财产的参与与管理权。",
+          "body": [
+            "墨西哥土地发展部举办首届女农人会议，目标是加强女性在共有土地、村社土地制度中的所有权与管理权。会议汇集了来自不同农村社区的女性代表和相关政策官员。",
+            "墨西哥许多农村土地以集体形式登记，传统上以男性户主为代表，女性即使长期耕作和居住，也常被排除在土地证书、收益分配和社区决策之外。土地性别不平等直接影响女性的经济独立与家庭地位。",
+            "将性别视角纳入土地政策，关系到农村生产、粮食安全和社区治理。官方举办这类会议本身是承认问题，但真正改变仍取决于基层登记规则和司法途径是否对女性开放。"
+          ],
+          "why": "女性长期在集体土地上劳作，但在登记和决策中却常常没有名字，这是一种制度性的隐形。",
+          "en": {
+            "t": "Mexico Holds First Meeting of Women Agrarians to Strengthen Land Rights",
+            "d": "Mexico's land development ministry convenes the first meeting of women agrarians to improve women's ownership and management of social property.",
+            "body": [
+              "Mexico has held the first national meeting of women agrarians to address gender inequality in collective land tenure. Women are often excluded from land certificates, revenue distribution, and community decisions despite their farming and residence.",
+              "Integrating a gender perspective into land policy is critical for economic independence, food security, and rural governance. Official recognition is important, but practical access also requires changing registration and judicial processes."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "Hoja de Ruta Digital",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOelAwLU9CNG1kajJFWHNQYnU3Y0RObVhGeEFDa3h0aE95SzhjS2hfUV9jUUVxS1NaOVJROXFfODJQaThJVlpNX1Y0TjJkTEdpRTlYNWtYQXhJTVB6QWtkVmhMR3ZwNlRsMzhVOUVhNVJHa0xYWmNUZ1I3c21qbGFDQXZlTjJMX2E5OUt4QjRLbnpCSTZCNkRTZFdFQjVhRHFZUVBQak9faVpVc09fNUN2VWZfbkl5V1RFQ1I2a1Via1lXWHBZdlNNaE1UMXBmdzZPSWZGcg?oc=5",
+          "region": "拉美"
+        },
+        {
+          "id": "012-4",
+          "t": "美国防部长导师牧师反对女性参政权引发争议",
+          "d": "一名与美国防部长关系密切的牧师被曝反对女性投票权、主张神权国家，引发舆论争议。",
+          "body": [
+            "一名与美国国防部长有密切关系的牧师，因公开反对女性参政权、主张以宗教法治理国家而陷入争议。美国媒体和韩国媒体均关注这名牧师的言论及其与高官的关系。",
+            "女性参政权在西方历史上经过长期斗争才逐步确立，反对者常以宗教教义和家庭秩序为理由。今天类似观点在部分政治圈层中仍存在，且可能通过人事安排间接影响政策。",
+            "这起争议提醒我们，性别平等并非理所当然，公共人物的关联者若持有极端反女权立场，公众有理由追问其影响范围。政治与宗教的边界模糊，往往让女性权利成为最先被牺牲的议题。"
+          ],
+          "why": "一位高官的亲密导师公开反对女性投票权，说明反性别平等的观念并不只在边缘群体中存在。",
+          "en": {
+            "t": "Mentor Pastor of US Defense Secretary Sparks Controversy Over Opposition to Women's Suffrage",
+            "d": "A pastor closely linked to the US defense secretary is under fire for opposing women's suffrage and advocating a theocratic state.",
+            "body": [
+              "A pastor with close ties to the US defense secretary has drawn scrutiny for opposing women's voting rights and calling for a government based on religious law. The remarks have raised concerns about influence on high-level officials.",
+              "Women's suffrage was won through long struggles, but opposition still exists in some political and religious circles. The controversy shows that gender equality remains contested even in established democracies."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsUm1mYXJQZko2NElScmktNEZvRlc4S3Vqb1ZPSjVldVNnYWYweFlmTUlwTUZpSVpwNk1SaG41azAxUnphY1A4eGN1V2lJNFQyeXZIdEczdmQxb1NKcWVmdtIBYEFVX3lxTFBsUm1mYXJQZko2NElScmktNEZvRlc4S3Vqb1ZPSjVldVNnYWYweFlmTUlwTUZpSVpwNk1SaG41azAxUnphY1A4eGN1V2lJNFQyeXZIdEczdmQxb1NKcWVmdg?oc=5",
+          "region": "北美"
+        }
+      ]
+    },
+    {
+      "cat": "职场平等",
+      "en_cat": "Workplace Equality",
+      "items": [
+        {
+          "id": "012-5",
+          "t": "印尼商界呼吁将性别平等纳入公司治理以推动增长",
+          "d": "印尼企业治理讨论强调女性进入决策层不是象征，而是促进实际增长的重要杠杆。",
+          "body": [
+            "印尼近期围绕公司治理的一场讨论把焦点放在性别平等上，与会者认为女性进入董事会和高级管理层不只是象征性安排，还能带来更稳健的决策和经营表现。",
+            "尽管印尼女性在劳动力市场的参与并不低，但企业高层中女性比例仍然有限，招聘和晋升机制中的隐性偏见、以及缺乏弹性工作安排，常使女性难以进入核心职位。",
+            "将性别平等写入公司治理规则，意味着薪酬、晋升和绩效评估都要接受性别视角的检视。企业若只把多元当作公关语言，而不改变权力结构，增长叙事也难有实质进展。"
+          ],
+          "why": "企业谈论性别平等时往往先说它能促进增长，而不是说女性本来就该拥有平等权利，这种话术值得警惕。",
+          "en": {
+            "t": "Indonesian Businesses Call for Gender Equality in Corporate Governance",
+            "d": "Corporate governance discussions in Indonesia argue that women's participation in decision-making is not symbolic but a lever for real growth.",
+            "body": [
+              "Indonesian business forums are urging companies to include gender equality in corporate governance, arguing that women on boards and in senior management improve decision-making and performance.",
+              "Despite women's strong workforce participation, female representation in top roles remains low due to hidden biases in hiring and promotion. Linking governance rules to gender equity could help remove structural barriers."
+            ]
+          },
+          "img": "assets/img/workplace.png",
+          "src": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSUN1MThfeFA5T211N1R1TEh3Nk9INTRPb1lkVlJjQTUzZHJBWFBVenJuZldaZER2YndyTDNzYmhSeVVLS0xLTk81MUpjdlk1SE5ZR3czTmd5VWJyeEhPMWYzV1dvVzl2SDRMMGNGTEVFSkNtUFpWd0dqRUpYX0RjRFBQTXF5UW9jZGMtcmktZDFnbEN6VkMzRnZ0aHB4RkU?oc=5",
+          "region": "东南亚"
+        }
+      ]
+    },
+    {
+      "cat": "社会",
+      "en_cat": "Society",
+      "items": [
+        {
+          "id": "012-6",
+          "t": "伊拉克女性持续面临暴力，法律与社会保护仍然薄弱",
+          "d": "伊拉克针对妇女的暴力事件频发，社会习俗和执法不力使受害女性难以获得保护。",
+          "body": [
+            "伊拉克妇女持续经历家庭暴力、公共场所骚扰等不同形式的暴力，许多女性在缺少安全网络的情况下被迫沉默。法律虽有一定保护条款，但执行率低，施暴者很少被追责。",
+            "连年冲突、经济恶化和保守社会规范相互叠加，使女性处境更加脆弱。警察和法院常把家庭暴力视为私事，女性庇护所等服务机构数量不足，幸存者求助渠道有限。",
+            "性别暴力不仅是个人悲剧，也削弱了整个社会的信任与安全。改变需要同时加强法律执行、社区教育和受害者支持体系，而不是仅靠个别公益项目填补缺口。"
+          ],
+          "why": "伊拉克女性的暴力问题很少进入国际头版，除非出现极端案件，日常暴力被长期忽略。",
+          "en": {
+            "t": "Violence Against Women in Iraq Persists amid Weak Legal and Social Protection",
+            "d": "Iraqi women continue to face domestic and public violence, with weak law enforcement and conservative norms leaving survivors without adequate protection.",
+            "body": [
+              "Iraqi women experience multiple forms of violence, including domestic abuse and street harassment. Legal protections exist but are poorly enforced, and offenders are rarely held accountable.",
+              "Years of conflict, economic decline, and conservative social norms have worsened women's vulnerability. Police and courts often treat domestic violence as a private matter, and few support services are available."
+            ]
+          },
+          "img": "assets/img/women-power.png",
+          "src": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOb25wTHY1aElwN09PckVsVXFfRURDYXZvUEo4Ti1vTkpIWlduRndVNUhKZ0N0aUZLNV9fWmlQMFRPa1JGdHE5UGg1Wmt5VE9MeHF4anI3bWoxdzlWZ2JpNTRUNkROMU91VVQyRjdRVGkzSlYxbVhaMVJZRHhWLVpWRzEwaUZVeXpxaVc2ZXpsUnNVWnVpTkc2WVhESGtueVUwal9aSXVmWlRDT3lyRU1lSkRaZlR5cE1VZ3c5SGZlekg5V1pmdnRnNEllY2tPN29pbVVERTIxcDhZWmxaMldZRzg4QU92akFxRDNmakstWmpEYm9zWUU3bHY1cmFfR1BfOEVjblkyQmhUckxIeUM5b1B2d0hTeXlDRWxUbU9KazBYeUs5TWFSX0J1N0lrMmlVQlRKbWNaNFhyY2FpWWtiZzhzd29YZ3hkaVhuVTFSbUVVblljTFR1N25HdEtrWlk?oc=5",
+          "region": "中东"
+        },
+        {
+          "id": "012-7",
+          "t": "孟加拉女性农民要求承认身份并终结结构性暴力",
+          "d": "孟加拉女性农民组织在反暴力集会上表示，女性农业劳动长期不被承认，要求政策正视其贡献。",
+          "body": [
+            "孟加拉一个女性农民组织在反对暴力侵害妇女的集会上提出，女性农业劳动长期被忽视，她们不仅要求保护免受直接暴力，还要求结束制度性的排斥。",
+            "在许多官方统计中，女性下田、饲养牲畜和收割的劳动常被归类为家务协助，而非生产性劳动。这使她们难以获得农民身份，进而无法申请土地、贷款和农业补贴。",
+            "结构性暴力不表现为拳脚，而是通过政策和统计把女性排除在资源之外。承认女农的劳动和身份，是改变农村性别不平等的起点，也需要土地改革和普惠金融配套跟上。"
+          ],
+          "why": "女性农民干了大量农活，却被官方统计当作“家务助手”，这种制度性忽视比个体歧视更难察觉。",
+          "en": {
+            "t": "Bangladeshi Women Farmers Demand Recognition and End to Structural Violence",
+            "d": "At an anti-violence gathering, Bangladesh's women farmers' organization says women's agricultural labor is systematically unrecognized and calls for policy change.",
+            "body": [
+              "A women farmers' organization in Bangladesh has demanded recognition of women's agricultural work and an end to structural violence. Officially, women's farming labor is often classified as household assistance, denying them farmer status and access to land, credit, and subsidies.",
+              "Structural violence works through statistical and policy exclusion rather than direct harm. Recognizing women as farmers is a necessary first step toward addressing rural gender inequality."
+            ]
+          },
+          "img": "assets/img/women-power.png",
+          "src": "https://www.businesstimes-bd.com/",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HRHlJVHI0V1JzQmZSXzc5N3VmWEZvZUYyYXlUSjRranVYQ1JwMmVzS0luUDl6ZVRrdkRuaHYzVEt2dnV6VzBwSG9mV1VEQkd3OEZveGw2MEZpa28?oc=5",
+          "region": "南亚"
+        },
+        {
+          "id": "012-8",
+          "t": "韩国举办移民背景女性人权与性别平等讨论会",
+          "d": "韩国政策讨论会关注跨国婚姻、女性移工等群体在家庭、就业中的权利缺口。",
+          "body": [
+            "韩国日前举行一场政策讨论会，专门检视移民背景女性在人权和性别平等方面的处境。与会者包括政策部门、支援团体和研究者，讨论家庭暴力求助、就业歧视和医疗可及性等议题。",
+            "跨国婚姻女性常因语言障碍和移民身份而难以获得独立居留权，面对家庭暴力时不敢报警，担心被驱逐；外籍女性劳工则在非正规就业中缺乏劳工保护，处境更为脆弱。",
+            "韩国的性别平等政策若只以本国女性为默认对象，就容易忽视多元处境。将移民女性纳入政策框架，不仅是人道关怀，也关系到社会融合与公共安全网是否真正覆盖所有女性。"
+          ],
+          "why": "移民背景女性在韩国常同时承受性别、国籍和语言三重不利，暴力求助时最容易被系统忽略。",
+          "en": {
+            "t": "South Korea Holds Policy Forum on Human Rights and Gender Equality for Immigrant Women",
+            "d": "A policy forum in South Korea examines gaps in family protection, employment, and healthcare for women with migrant backgrounds.",
+            "body": [
+              "South Korea has held a policy forum focusing on the human rights and gender equality of immigrant women, including victims of domestic violence, foreign female workers, and marriage migrants.",
+              "Language barriers, dependent residency status, and informal employment make these women especially vulnerable. Including them in gender equality policy is essential for a truly inclusive social safety net."
+            ]
+          },
+          "img": "assets/img/women-power.png",
+          "src": "환경일보",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ocVhEVnRGeEJpazlxQmlwNVZlRzltTnJ0NnlrVms1d1ZYRTJpblh0cWd3ekVHQlU5OEtHRTc1alZjY0FpaUdfUUI2cmYxNjl2V0xGSUh0NHFRcUkzX1ZVdWlwR2x1U0U0?oc=5",
+          "region": "东亚"
+        }
+      ]
+    },
+    {
+      "cat": "科技与公益",
+      "en_cat": "Tech and Philanthropy",
+      "items": [
+        {
+          "id": "012-9",
+          "t": "加纳北部妇女赋权项目报告23.3%改善",
+          "d": "一个国际发展项目量化评估显示，加纳北部妇女在决策、收入等赋权指标上取得改善。",
+          "body": [
+            "一个在加纳北部实施的妇女赋权项目发布了最新评估结果，称参与妇女的赋权综合指标改善了23.3%。这一数字被用于说明项目干预在提高女性收入和家庭决策权方面的成效。",
+            "这类项目通常结合小额信贷、农业技术培训和社区性别意识教育，以帮助女性获得独立经济来源，并在家庭和社区中争取更大话语权。量化评估虽便于向上级和资助方展示成果，但难以完全捕捉权力关系的微妙变化。",
+            "对妇女赋权进行百分比排名，可能掩盖项目受益者内部的差异，也无法说明改善是否可持续。不过，公开数据至少提供了一次检视：国际援助如何在务实的指标与真实的女性生活之间找到平衡。"
+          ],
+          "why": "一条项目新闻给出23.3%的精确数字，背后是把复杂的女性生活压缩成可报告的指标。",
+          "en": {
+            "t": "Women's Empowerment Project in Northern Ghana Reports 23.3% Improvement",
+            "d": "An international development project reports a 23.3% improvement in composite women's empowerment indicators in northern Ghana.",
+            "body": [
+              "A women's empowerment project in northern Ghana has reported a 23.3% improvement in indicators such as income and household decision-making. The figure is used to demonstrate the impact of microcredit, agricultural training, and community education.",
+              "While quantifiable results help secure funding, they cannot fully capture changes in power relations. The challenge remains how to measure real and lasting shifts in women's autonomy rather than short-term gains."
+            ]
+          },
+          "img": "assets/img/workplace.png",
+          "src": "MyJoyOnline",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYjFnQ3l0V1JkcUhXM2RBQWFGV0VmT1VuUjN3TmMzYklzbk8yOXU4cnBYS3pZWUpoS3pUYWV3Y1QzNy0zWW9ndDBwMVlXdWxhNE5oZHhSRTV1SHo0dFJkTF9pY0YzWWhpOE8xT19yS05fdEJPWHJpNjJib3Y4bGx2Z1ZnenNlWlhjOUZEMlR4Uk9VRWt0RDZyT2FsTWpIRW81Q3RCT0xEZ2hybTdOR0E?oc=5",
+          "region": "非洲"
+        }
+      ]
+    },
+    {
+      "cat": "国际",
+      "en_cat": "International",
+      "items": [
+        {
+          "id": "012-10",
+          "t": "国际专家呼吁打击针对举报暴力女性的滥用诉讼",
+          "d": "欧洲委员会专家会议指出，施暴者利用诉讼恐吓公开讲述暴力经历的女性，要求各国采取行动。",
+          "body": [
+            "欧洲委员会一场国际专家会议呼吁各国正视一种针对女性的报复手段：对公开讲述暴力经历的女性提起滥用诉讼。这些诉讼常以诽谤、名誉侵权等名义出现，目的并非胜诉，而是消耗和恐吓。",
+            "滥用诉讼与家庭法、监护权争议相交织，有时还伴随刑事反诉，令原本的受害者被迫长期应诉，陷入经济与精神双重压力。举报暴力的女性因此可能选择沉默，避免二次伤害。",
+            "越来越多国际机构讨论立法限制此类滥用诉讼，例如对明显无依据的起诉进行早期驳回，并培训法官识别报复性诉讼。若缺少具体机制，法律也可能成为施暴者延续控制的工具。"
+          ],
+          "why": "施暴者把法庭当成报复工具，用诽谤诉讼让举报暴力的女性闭嘴，这种手法比直接威胁更隐蔽。",
+          "en": {
+            "t": "International Experts Urge Action Against Abusive Lawsuits Targeting Women Reporting Violence",
+            "d": "A Council of Europe expert meeting calls on states to address retaliatory lawsuits used to silence women who speak out about violence.",
+            "body": [
+              "International experts convened by the Council of Europe warn that abusers are increasingly using defamation and libel suits to intimidate women who report violence. These lawsuits often aim to exhaust and silence survivors rather than win.",
+              "States are urged to adopt early dismissal mechanisms and train judges to recognize retaliatory litigation. Without such measures, the legal system can become another tool of control for perpetrators."
+            ]
+          },
+          "img": "assets/img/podium.png",
+          "src": "www.coe.int",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaF9RVHQ4dVBpVEhwejFrZy1JTG5nc3NlM3dIQXVmeHRNWnRWZlNiQXYxczRad0lQekpZUVhmSFhQY1MxdmxhQy1ZSEhhOVBENlUxZVpxZ2t5QmlzbTh0SnJzZ2VwM3pmMkFoOW1IRWpoeTAyXzRZVUhlWEZ3dENLY291NUFXZDVxVVlXaURubGhhMF9mX3hJalR3em1iTllrT2x6c2J6SGp2SElqbldMTDNXTUxpS0p1a09DM1IyM29PdVZQY2R1a0d2Rnk2UQ?oc=5",
+          "region": "全球"
+        }
+      ]
+    },
+    {
+      "cat": "健康与权益",
+      "en_cat": "Health and Rights",
+      "items": [
+        {
+          "id": "012-11",
+          "t": "阿富汗女性医疗受限加剧，权利系统性倒退",
+          "d": "联合国妇女署指出，阿富汗对妇女女童的限制不断升级，基本医疗服务变得更加难以获得。",
+          "body": [
+            "联合国妇女署发布声明称，阿富汗妇女和女童的权利持续遭受系统性打击，医疗保健服务的获得受到日益严重的限制。许多女性无法独立前往医疗机构，女医务人员也面临就业限制。",
+            "按照现行规定，女性患者外出就医常需男性监护人陪同，且女性医护人员被禁止在多数岗位工作，导致医疗服务供应出现性别断裂。孕产妇和女童的常规健康检查因此被严重耽误。",
+            "当基本健康都受制于性别，权利的倒退已经直接威胁生命。国际机构持续记录和发布这些事实，是对否认与沉默的最小抵抗，但还需在援助与外交层面保持压力。"
+          ],
+          "why": "阿富汗女性的医疗限制很少被当作紧急新闻，但它每天都在造成无法统计的延误与死亡。",
+          "en": {
+            "t": "Healthcare Restrictions Deepen for Afghan Women as Rights Erode",
+            "d": "UN Women says Afghan women and girls face escalating restrictions that are cutting off access to essential healthcare services.",
+            "body": [
+              "UN Women has warned that Afghan women and girls are experiencing systematic erosion of rights, with growing restrictions on healthcare. Many women cannot visit medical facilities without a male guardian, and female health workers face employment bans.",
+              "When basic health depends on gender, rights violations directly threaten lives. International bodies continue to document these restrictions, but stronger diplomatic and aid pressure is needed."
+            ]
+          },
+          "img": "assets/img/body-choice.png",
+          "src": "UN Women",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcEVhUGtaS3ZnR1Brc29wczRzX2F0U2MxOW41M2NGTkR0SnVRZi1UOTJ5enU5c2Fuei1OZl9ZWllkdFVXcFdmOFRCc2hBLWVmXy1vaWRIS0xKSzRZVTk2LVdubWJ3eTZLcVlpTlRtN3RhNkxDS1J4UW02VzVYODNWQlBSSS1pdUFNYzZIcmhMLUdwWHhFaHpET1E5X2FsX0ZETEVjaHFMdV9RUjN4b1NF?oc=5",
+          "region": "南亚"
+        }
+      ]
+    },
+    {
+      "cat": "体育",
+      "en_cat": "Sports",
+      "items": [
+        {
+          "id": "012-12",
+          "t": "尼斯足球俱乐部加入反对暴力侵害女性行动",
+          "d": "法甲尼斯俱乐部承诺在球场内外开展反暴力倡导，利用体育影响力推动性别平等。",
+          "body": [
+            "法国尼斯足球俱乐部宣布参与反对暴力侵害女性的行动，计划在比赛日、社区活动和球队内部开展宣传与培训。这一承诺正值国际社会关注女性暴力议题之际。",
+            "男子足球拥有庞大的观众群体，但针对女性的暴力长期以来在体育文化中被边缘化，更衣室中的性别歧视和暴力玩笑常被当作无关紧要。体育机构公开反暴力，有助于挑战这种氛围。",
+            "表态不能只停留在球衣标语或比赛日海报。真正的改变需要俱乐部建立举报渠道、对球员和员工进行常态培训，并把反性别暴力的价值观落实到机构治理中。"
+          ],
+          "why": "足球俱乐部是最具男性气概符号的场所之一，公开反对性别暴力，比公益广告更有冲击力。",
+          "en": {
+            "t": "OGC Nice Joins Action Against Violence Against Women",
+            "d": "The French football club OGC Nice pledges to promote anti-violence messages in stadiums and communities.",
+            "body": [
+              "OGC Nice has announced its commitment to combat violence against women through campaigns at matches, in communities, and within the club. Men's football has a huge audience, making this an important platform for changing attitudes.",
+              "However, symbolic support is not enough. The club must establish reporting channels, provide regular training, and embed anti-violence values in its governance."
+            ]
+          },
+          "img": "assets/img/women-power.png",
+          "src": "OGC Nice",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVJQYzE2Zy1hLW1qSmNVUjNCT0xLaW5OS3VoNVlmNVJqSVFkNWlySENqLS1DSnBVLWtKYUt2ZkhONXZ4RFlNdm5oOEZVcy1yRkRkZXpxcS1FWEtCeTNlZXlHQkNzY2ZZb0k5dUJqNGluaFdNeGc5d1VpZVFjUWdLOGNMSnlyWTFtVHl4SlZMSWZSdE42VUNFU25ySElXSk91b0E?oc=5",
+          "region": "欧洲"
+        }
+      ]
+    }
+  ]
+},
+{
   "id": "011",
   "date": "2026-11-20",
   "period": "2026.11.16 – 2026.11.22",
