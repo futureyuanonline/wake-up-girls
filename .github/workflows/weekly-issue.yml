@@ -129,15 +129,6 @@ jobs:
         if: env.LLM_API_KEY != ''
         run: python tools/build_columns.py
 
-      # 「数字」栏目：自动起草一条（默认写成 draft，页面显示"待核查"；
-      # 来源是本站自建数据的候选会直接标为已验证）。写不进去就跳过，不影响出刊。
-      - name: ③.7 自动起草一条「数字」
-        if: env.LLM_API_KEY != ''
-        run: python tools/generate_number.py
-
-      - name: ③.8 校验「数字」栏目完整性（缺段就不让它上线）
-        if: env.LLM_API_KEY != ''
-        run: python tools/generate_number.py --check
 
       # 每周自动生成「知乎发文包」：挑 3 条可讨论的新闻，生成问题建议 + 答案草稿 + UTM 链接
       # 持续追踪页：抽取当周阿富汗相关条目 → 翻译英文 → 生成简/繁/英三语页面

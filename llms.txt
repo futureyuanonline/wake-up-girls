@@ -1,16 +1,15 @@
 # Wake Up Girls 全球女性议题周报
 
 > 用证据读性别。每期从全球十个地区、用当地语言的公开来源采集女性议题新闻，写成中文摘要并附原始链接；
-> 同时维护一个女性创作作品库（电影 / 图书 / 艺术），以及一个只讲单个数字的「数字」栏目。
+> 同时维护一个女性创作作品库（电影 / 图书 / 艺术）。
 
-最近更新：2026-11-27 ｜ 最新一期：第 012 期（2026.11.23 – 2026.11.29）
+最近更新：2026-11-30 ｜ 最新一期：第 012 期（2026.11.23 – 2026.11.29）
 
 ## 栏目与入口
 - 最新一期：https://yuanxiuzhong.com/i/012
 - 往期归档：https://yuanxiuzhong.com/archive.html
 - 作品库（171 件）：https://yuanxiuzhong.com/works.html
 - 专栏（按议题）：https://yuanxiuzhong.com/columns.html
-- 数字栏目（每期一个数字，含"它不能推出什么"）：https://yuanxiuzhong.com/numbers.html
 - sitemap：https://yuanxiuzhong.com/sitemap.xml ｜ RSS：https://yuanxiuzhong.com/feed.xml
 
 ## 第 012 期全部条目（12 条，静态全文页可直读）
@@ -27,9 +26,6 @@
 - [阿富汗女性医疗受限加剧，权利系统性倒退](https://yuanxiuzhong.com/a/012-11) — 健康与权益 · 南亚 · 来源：UN Women
 - [尼斯足球俱乐部加入反对暴力侵害女性行动](https://yuanxiuzhong.com/a/012-12) — 体育 · 欧洲 · 来源：OGC Nice
 
-## 「数字」栏目（可引用格式）
-- ±0.10（噪声区间的半宽）：「科学家比护士更女性化」这句话，落在噪声里 — https://yuanxiuzhong.com/n/007-01
-  唯一能支撑的结论：在这份 165 万词的中文语料上，「男型职业整体比女型职业更靠近男性称谓」这个方向是一致的（d=0.93，置换 p=0.065），但强度不足以支持「中文词向量存在职业性别偏见」这一断言——能说的只有方向，不能说的是程度。
 
 ## 专栏
 - 身体（BODY）：谁的身体、谁来决定、谁来承担后果——这三问贯穿本栏。避孕与堕胎、孕产医疗与死亡、照护劳动与健康可及性，在这里不是"女性议题"，而是公共卫生与法律的具体后果。… — https://yuanxiuzhong.com/column.html?id=body
@@ -46,5 +42,4 @@
 ## 机器可读数据
 - https://yuanxiuzhong.com/data/issues.js（全部期号与条目）
 - https://yuanxiuzhong.com/data/works.js（作品库）
-- https://yuanxiuzhong.com/data/numbers.js（数字栏目）
 - https://yuanxiuzhong.com/data/columns.js（专栏归类）

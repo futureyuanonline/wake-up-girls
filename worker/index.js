@@ -174,14 +174,13 @@ export default {
     if (url.pathname === '/api/inbox') return handleInbox(request, env, url);
     if (url.pathname === '/inbox') return handleInboxPage(request, env, url);
 
-    /* 稳定短链：「数字」栏目用 /n/007-01 这种可引用地址，
-       内部重写到 number.html?id=007-01（列表页内跳转仍用 query 形式，本地预览也能跑）。 */
-    const m = url.pathname.match(/^\/n\/([A-Za-z0-9_-]+)\/?$/);
-    if (m) {
+    /* 「数字」栏目已于 2026-11 下线：旧地址 302 回首页，避免死链 */
+    if (/^\/(number|numbers)(\.html)?$/.test(url.pathname) ||
+        /^\/n\/[A-Za-z0-9_-]+\/?$/.test(url.pathname)) {
       const u = new URL(request.url);
-      u.pathname = '/number.html';
-      u.searchParams.set('id', m[1]);
-      return env.ASSETS.fetch(new Request(u.toString(), request));
+      u.pathname = '/';
+      u.search = '';
+      return Response.redirect(u.toString(), 302);
     }
 
     /* 机器可读静态页（SEO / GEO）：JS 渲染的页面 AI 爬虫读不到，

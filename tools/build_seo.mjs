@@ -34,7 +34,6 @@ function load(rel, name) {
 const ISSUES = load('data/issues.js', 'ISSUES')
 const WORKS = load('data/works.js', 'WORKS')
 const COLUMNS = load('data/columns.js', 'COLUMNS')
-const NUMBERS = load('data/numbers.js', 'NUMBERS')
 
 fs.rmSync(SEO, { recursive: true, force: true })
 fs.mkdirSync(SEO, { recursive: true })
@@ -166,7 +165,7 @@ const lines = [
   '# Wake Up Girls 全球女性议题周报',
   '',
   '> 用证据读性别。每期从全球十个地区、用当地语言的公开来源采集女性议题新闻，写成中文摘要并附原始链接；',
-  '> 同时维护一个女性创作作品库（电影 / 图书 / 艺术），以及一个只讲单个数字的「数字」栏目。',
+  '> 同时维护一个女性创作作品库（电影 / 图书 / 艺术）。',
   '',
   `最近更新：${today} ｜ 最新一期：第 ${latest.id} 期（${latest.period}）`,
   '',
@@ -175,14 +174,11 @@ const lines = [
   `- 往期归档：${SITE}/archive.html`,
   `- 作品库（${WORKS.length} 件）：${SITE}/works.html`,
   `- 专栏（按议题）：${SITE}/columns.html`,
-  `- 数字栏目（每期一个数字，含"它不能推出什么"）：${SITE}/numbers.html`,
   `- sitemap：${SITE}/sitemap.xml ｜ RSS：${SITE}/feed.xml`,
   '',
   `## 第 ${latest.id} 期全部条目（${latestItems.length} 条，静态全文页可直读）`,
   ...latestItems.map((it) => `- [${strip(it.t)}](${SITE}/a/${it.id}) — ${it.cat || ''} · ${it.region || ''} · 来源：${it.src || '—'}`),
   '',
-  '## 「数字」栏目（可引用格式）',
-  ...NUMBERS.map((n) => `- ${n.value}（${n.valueLabel || ''}）：${strip(n.title)} — ${SITE}/n/${n.id}\n  唯一能支撑的结论：${strip(n.claim)}`),
   '',
   '## 专栏',
   ...COLUMNS.map((c) => `- ${c.name}（${c.en}）：${strip(c.intro).slice(0, 80)}… — ${SITE}/column.html?id=${c.id}`),
@@ -195,7 +191,6 @@ const lines = [
   '## 机器可读数据',
   `- ${SITE}/data/issues.js（全部期号与条目）`,
   `- ${SITE}/data/works.js（作品库）`,
-  `- ${SITE}/data/numbers.js（数字栏目）`,
   `- ${SITE}/data/columns.js（专栏归类）`,
   ''
 ]
@@ -217,7 +212,7 @@ fs.writeFileSync(path.join(ROOT, 'feed.xml'),
 <rss version="2.0"><channel>
     <title>Wake Up Girls 全球女性议题周报</title>
     <link>${SITE}/</link>
-    <description>每期从全球十个地区采集女性议题新闻，附原始来源；另有女性创作作品库与「数字」栏目。</description>
+    <description>每期从全球十个地区采集女性议题新闻，附原始来源；另有女性创作作品库。</description>
     <language>zh-CN</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${rssItems}

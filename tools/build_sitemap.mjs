@@ -20,7 +20,6 @@ function loadData(rel) {
 
 const { ISSUES = [] } = loadData('data/issues.js')
 const { WORKS = [] } = loadData('data/works.js')
-const { NUMBERS = [] } = loadData('data/numbers.js')
 
 const urls = []
 const add = (loc, lastmod, changefreq, priority) => {
@@ -43,7 +42,6 @@ const { COLUMNS = [] } = loadData('data/columns.js')
 COLUMNS.forEach((c) => add(`${SITE}/column.html?id=${c.id}`, today, 'weekly', '0.7'))
 
 // 「数字」栏目：列表页在上方静态表；每条用稳定短链 /n/<id>（由 worker 重写到 number.html）
-NUMBERS.forEach((n) => add(`${SITE}/n/${n.id}`, n.date || today, 'monthly', '0.7'))
 
 ISSUES.forEach((iss) => {
   const d = iss.date || ''
