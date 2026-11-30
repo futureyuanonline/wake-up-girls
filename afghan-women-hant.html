@@ -14,9 +14,10 @@
 <script>
 (function(){try{
   var l=localStorage.getItem('wug-lang');
-  var want=l==='zh-Hant'?'afghan-women-hant.html':(l==='en'?'afghan-women-en.html':'afghan-women.html');
   var cur=location.pathname.split('/').pop();
-  if(/^afghan-women(-hant|-en)?\.html$/.test(cur)&&cur!==want){location.replace(want);}
+  if(l==='zh-Hant' && cur!=='afghan-women-hant.html'){location.replace('afghan-women-hant.html');return;}
+  if(l==='en' && cur!=='afghan-women-en.html'){location.replace('afghan-women-en.html');return;}
+  if(l==='zh-CN' && cur!=='afghan-women.html'){location.replace('afghan-women.html');return;}
 }catch(e){}})();
 </script>
 
