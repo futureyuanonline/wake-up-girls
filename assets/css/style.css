@@ -1178,3 +1178,24 @@ body.page-in { animation: none !important; }
   .num-value-lg { font-size: clamp(34px, 11vw, 52px); }
   .num-block p, .num-cannot li { font-size: 14.5px; }
 }
+
+/* ── 专题入口（阿富汗女性长期追踪） ── */
+.menu-hot{
+  color:#A12627 !important;
+  font-weight:700;
+  position:relative;
+}
+.menu-hot::after{
+  content:"";
+  position:absolute;left:0;right:0;bottom:-5px;height:2px;
+  background:#A12627;opacity:.9;
+}
+.vol-link{
+  text-decoration:none;
+  color:#7A2E2E !important;
+  font-weight:700;
+  border-bottom:1.5px solid #C9A227;
+  padding-bottom:1px;
+  white-space:nowrap;
+}
+.vol-link:hover{border-bottom-color:#A12627}
