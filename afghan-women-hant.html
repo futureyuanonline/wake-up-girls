@@ -122,7 +122,7 @@ figure.topic-hero figcaption{font-size:12px;color:#6B5F58;margin-top:7px;line-he
 <div class="share-bar"><button id="shareBtn" type="button">分享 · 生成圖片</button></div>
 <div class="share-modal" id="shareModal" hidden>
   <div class="share-box">
-    <div class="share-head"><strong>分享這張卡片</strong>
+    <div class="share-head"><strong id="shareTitle">分享這張卡片</strong>
       <button id="shareClose" type="button" aria-label="關閉">&times;</button></div>
     <div class="share-body">
       <img id="shareImg" alt="分享卡片" />
@@ -143,6 +143,15 @@ figure.topic-hero figcaption{font-size:12px;color:#6B5F58;margin-top:7px;line-he
   var key = /-hant/.test(p) ? 'hant' : (/-en/.test(p) ? 'en' : 'zh');
   var cfg = D[key] || D.zh;
   if (!cfg) return;
+
+  var U = cfg.ui || {};
+  function setTxt(id, txt) { var el = document.getElementById(id); if (el && txt) el.textContent = txt; }
+  setTxt('shareBtn', U.btn || '分享 · 生成图片');
+  setTxt('shareTitle', U.title);
+  setTxt('shareSave', U.save);
+  setTxt('shareRegen', U.regen);
+  setTxt('shareCopySlogan', U.copySlogan);
+  setTxt('shareCopyLink', U.copyLink);
 
   var modal = document.getElementById('shareModal');
   var imgEl = document.getElementById('shareImg');
@@ -279,8 +288,8 @@ figure.topic-hero figcaption{font-size:12px;color:#6B5F58;margin-top:7px;line-he
   }
 
   function copy(text, label) {
-    var reset = function () { btn.textContent = '分享 · 生成图片'; };
-    var done = function () { btn.textContent = label; setTimeout(reset, 1600); };
+    var reset = function () { btn.textContent = U.btn || '分享 · 生成图片'; };
+    var done = function () { btn.textContent = U.copied || label; setTimeout(reset, 1600); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { window.prompt('手动复制：', text); });
     } else { window.prompt('手动复制：', text); }
@@ -292,8 +301,8 @@ figure.topic-hero figcaption{font-size:12px;color:#6B5F58;margin-top:7px;line-he
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') modal.hidden = true; });
   document.getElementById('shareSave').addEventListener('click', download);
   document.getElementById('shareRegen').addEventListener('click', render);
-  document.getElementById('shareCopySlogan').addEventListener('click', function () { copy(current, '标语已复制 ✓'); });
-  document.getElementById('shareCopyLink').addEventListener('click', function () { copy(cfg.link, '链接已复制 ✓'); });
+  document.getElementById('shareCopySlogan').addEventListener('click', function () { copy(current, U.copied || '标语已复制 ✓'); });
+  document.getElementById('shareCopyLink').addEventListener('click', function () { copy(cfg.link, U.copied || '链接已复制 ✓'); });
 })();
 </script>
 

@@ -124,6 +124,18 @@ EN = [
     'There is no such thing as someone else\u2019s freedom.',
 ]
 
+UI = {
+    'zh': {'btn': '分享 · 生成图片', 'title': '分享这张卡片', 'save': '保存图片',
+           'regen': '换一句标语', 'copySlogan': '复制标语', 'copyLink': '复制链接',
+           'copied': '已复制 ✓'},
+    'hant': {'btn': '分享 · 生成圖片', 'title': '分享這張卡片', 'save': '儲存圖片',
+             'regen': '換一句標語', 'copySlogan': '複製標語', 'copyLink': '複製連結',
+             'copied': '已複製 ✓'},
+    'en': {'btn': 'Share · Make image', 'title': 'Share this card', 'save': 'Save image',
+           'regen': 'Another line', 'copySlogan': 'Copy line', 'copyLink': 'Copy link',
+           'copied': 'Copied ✓'},
+}
+
 CONFIG = [
     ('zh', 'afghan-women',
      'WAKE UP GIRLS · 阿富汗女性 · 持续追踪', '扫码看完整记录',
@@ -170,6 +182,7 @@ def main():
             'scanHint': scan_hint,
             'credit': credit,
             'photo': PHOTO,
+            'ui': UI[key],
         }
     with io.open(OUT, 'w', encoding='utf-8', newline='\n') as fh:
         fh.write('/* 分享数据（由 tools/build_qr.py 生成，勿手改） */\n')

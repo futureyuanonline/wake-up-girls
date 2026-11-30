@@ -111,10 +111,22 @@ EN = {
     ],
     'foot1': 'Maintained by Wake Up Girls (<a href="{site}/">yuanxiuzhong.com</a>) · generated {today} · {n} entries',
     'foot2': 'This site compiles evidence only; it does not campaign politically. All entries defer to their original sources.',
-    'back': '← Back to this week’s issue', 'meta_issue': 'Issue {id}', 'src': 'Source',
+    'back': '← Back to this week\'s issue', 'meta_issue': 'Issue {id}', 'src': 'Source',
     'credit': 'Photo: RAWA, 1998 protest against the Taliban in Peshawar · CC BY 3.0 (via Wikimedia Commons). Used for historical context.',
     'official': 'Official link',
     'tri_note': '',
+}
+
+CAT_EN = {
+    '政策与法律': 'Policy & Law', '健康与权益': 'Health & Rights', '社会': 'Society',
+    '国际': 'International', '文化': 'Culture', '职场平等': 'Workplace Equality',
+    '生育权利': 'Reproductive Rights', '体育': 'Sport', '科技与公益': 'Tech & Public Good',
+    '经济': 'Economy', '教育': 'Education', '环境': 'Environment', '司法': 'Justice',
+}
+REGION_EN = {
+    '南亚': 'South Asia', '东亚': 'East Asia', '东南亚': 'Southeast Asia',
+    '中东': 'Middle East', '非洲': 'Africa', '欧洲': 'Europe',
+    '北美': 'North America', '拉美': 'Latin America', '大洋洲': 'Oceania', '全球': 'Global',
 }
 
 MECHANISMS = [
@@ -173,7 +185,7 @@ figure.topic-hero figcaption{font-size:12px;color:#6B5F58;margin-top:7px;line-he
 <div class="share-bar"><button id="shareBtn" type="button">分享 · 生成图片</button></div>
 <div class="share-modal" id="shareModal" hidden>
   <div class="share-box">
-    <div class="share-head"><strong>分享这张卡片</strong>
+    <div class="share-head"><strong id="shareTitle">分享这张卡片</strong>
       <button id="shareClose" type="button" aria-label="关闭">&times;</button></div>
     <div class="share-body">
       <img id="shareImg" alt="分享卡片" />
@@ -194,6 +206,15 @@ figure.topic-hero figcaption{font-size:12px;color:#6B5F58;margin-top:7px;line-he
   var key = /-hant/.test(p) ? 'hant' : (/-en/.test(p) ? 'en' : 'zh');
   var cfg = D[key] || D.zh;
   if (!cfg) return;
+
+  var U = cfg.ui || {};
+  function setTxt(id, txt) { var el = document.getElementById(id); if (el && txt) el.textContent = txt; }
+  setTxt('shareBtn', U.btn || '分享 · 生成图片');
+  setTxt('shareTitle', U.title);
+  setTxt('shareSave', U.save);
+  setTxt('shareRegen', U.regen);
+  setTxt('shareCopySlogan', U.copySlogan);
+  setTxt('shareCopyLink', U.copyLink);
 
   var modal = document.getElementById('shareModal');
   var imgEl = document.getElementById('shareImg');
@@ -330,8 +351,8 @@ figure.topic-hero figcaption{font-size:12px;color:#6B5F58;margin-top:7px;line-he
   }
 
   function copy(text, label) {
-    var reset = function () { btn.textContent = '分享 · 生成图片'; };
-    var done = function () { btn.textContent = label; setTimeout(reset, 1600); };
+    var reset = function () { btn.textContent = U.btn || '分享 · 生成图片'; };
+    var done = function () { btn.textContent = U.copied || label; setTimeout(reset, 1600); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { window.prompt('手动复制：', text); });
     } else { window.prompt('手动复制：', text); }
@@ -343,8 +364,8 @@ figure.topic-hero figcaption{font-size:12px;color:#6B5F58;margin-top:7px;line-he
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') modal.hidden = true; });
   document.getElementById('shareSave').addEventListener('click', download);
   document.getElementById('shareRegen').addEventListener('click', render);
-  document.getElementById('shareCopySlogan').addEventListener('click', function () { copy(current, '标语已复制 ✓'); });
-  document.getElementById('shareCopyLink').addEventListener('click', function () { copy(cfg.link, '链接已复制 ✓'); });
+  document.getElementById('shareCopySlogan').addEventListener('click', function () { copy(current, U.copied || '标语已复制 ✓'); });
+  document.getElementById('shareCopyLink').addEventListener('click', function () { copy(cfg.link, U.copied || '链接已复制 ✓'); });
 })();
 </script>
 """
@@ -461,6 +482,11 @@ def render(L, items, n, links, en_map=None):
                  for it in items]
     tl = []
     for it in items:
+        if L['lang'] == 'en':
+            cat_disp = CAT_EN.get(it['cat'], it['cat'])
+            region_disp = REGION_EN.get(it['region'], it['region'])
+        else:
+            cat_disp, region_disp = it['cat'], it['region']
         title = esc(it['title'])
         t_html = ('<a href="%s" rel="noopener nofollow" target="_blank">%s</a>' % (esc(it['url']), title)
                   if it['url'] else title)
@@ -468,7 +494,7 @@ def render(L, items, n, links, en_map=None):
                   '<div class="meta">%s · %s　|　%s · %s　|　%s：%s</div>'
                   '<div class="d">%s</div></li>'
                   % (t_html, L['meta_issue'].format(id=esc(it['issue'])), esc(it['period']),
-                     esc(it['cat']), esc(it['region']), L['src'], esc(it['src'] or '—'),
+                     esc(cat_disp), esc(region_disp), L['src'], esc(it['src'] or '—'),
                      esc(it['desc'])))
     timeline = '\n'.join(tl) if tl else '<li><div class="d">%s</div></li>' % L['tl_empty']
 

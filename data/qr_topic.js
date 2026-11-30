@@ -60,7 +60,16 @@ window.SHARE_TOPIC = {
     "kicker": "WAKE UP GIRLS · 阿富汗女性 · 持续追踪",
     "scanHint": "扫码看完整记录",
     "credit": "图：RAWA，1998 年于白沙瓦抗议塔利班 · CC BY 3.0（via Wikimedia Commons）",
-    "photo": "assets/img/afghan-protest.jpg"
+    "photo": "assets/img/afghan-protest.jpg",
+    "ui": {
+      "btn": "分享 · 生成图片",
+      "title": "分享这张卡片",
+      "save": "保存图片",
+      "regen": "换一句标语",
+      "copySlogan": "复制标语",
+      "copyLink": "复制链接",
+      "copied": "已复制 ✓"
+    }
   },
   "hant": {
     "lang": "hant",
@@ -122,7 +131,16 @@ window.SHARE_TOPIC = {
     "kicker": "WAKE UP GIRLS · 阿富汗女性 · 持續追蹤",
     "scanHint": "掃碼看完整記錄",
     "credit": "圖：RAWA，1998 年於白沙瓦抗議塔利班 · CC BY 3.0（via Wikimedia Commons）",
-    "photo": "assets/img/afghan-protest.jpg"
+    "photo": "assets/img/afghan-protest.jpg",
+    "ui": {
+      "btn": "分享 · 生成圖片",
+      "title": "分享這張卡片",
+      "save": "儲存圖片",
+      "regen": "換一句標語",
+      "copySlogan": "複製標語",
+      "copyLink": "複製連結",
+      "copied": "已複製 ✓"
+    }
   },
   "en": {
     "lang": "en",
@@ -184,6 +202,15 @@ window.SHARE_TOPIC = {
     "kicker": "WAKE UP GIRLS · AFGHAN WOMEN · ONGOING TRACKER",
     "scanHint": "Scan for the full record",
     "credit": "Photo: RAWA, 1998 protest against the Taliban in Peshawar · CC BY 3.0 (via Wikimedia Commons)",
-    "photo": "assets/img/afghan-protest.jpg"
+    "photo": "assets/img/afghan-protest.jpg",
+    "ui": {
+      "btn": "Share · Make image",
+      "title": "Share this card",
+      "save": "Save image",
+      "regen": "Another line",
+      "copySlogan": "Copy line",
+      "copyLink": "Copy link",
+      "copied": "Copied ✓"
+    }
   }
 };
