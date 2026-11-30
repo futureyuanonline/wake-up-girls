@@ -7,6 +7,7 @@
   data/topic_afghan.js
 用法：python tools/build_topic.py && node tools/html2hant.mjs
 """
+import datetime
 import io
 import json
 import os
@@ -425,6 +426,13 @@ PAGE = """<!doctype html>
 """
 
 
+def today_cn():
+    try:
+        return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime('%Y-%m-%d')
+    except Exception:
+        return datetime.date.today().isoformat()
+
+
 def load_issues():
     p = os.path.join(ROOT, 'data', 'issues.js')
     txt = io.open(p, encoding='utf-8').read()
@@ -519,7 +527,7 @@ def render(L, items, n, links, en_map=None):
         'TH0': L['th'][0], 'TH1': L['th'][1], 'TH2': L['th'][2], 'TH3': L['th'][3],
         'ROWS': ''.join(rows), 'M_NOTE': L['m_note'], 'HOW_TITLE': L['how_title'],
         'HOWS': ''.join('<li>%s</li>' % h for h in L['how']),
-        'FOOT1': L['foot1'].format(site=SITE, today='2026-11-30', n=n),
+        'FOOT1': L['foot1'].format(site=SITE, today=today_cn(), n=n),
         'FOOT2': L['foot2'], 'CREDIT': L['credit'], 'SHARE': SHARE_BLOCK,
     }
     out = PAGE
@@ -541,7 +549,7 @@ def main():
         fh.write(zh)
     with io.open(os.path.join(ROOT, 'afghan-women-en.html'), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(en)
-    data = {'generated': '2026-11-30', 'keywords': KEYWORDS, 'count': n, 'items': items}
+    data = {'generated': today_cn(), 'keywords': KEYWORDS, 'count': n, 'items': items}
     with io.open(os.path.join(ROOT, 'data', 'topic_afghan.js'), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write('/* 阿富汗女性 · 持续追踪（由 tools/build_topic.py 生成，勿手改） */\nwindow.TOPIC_AFGHAN = %s;\n'
                  % json.dumps(data, ensure_ascii=False, indent=2))

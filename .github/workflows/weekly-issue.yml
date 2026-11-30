@@ -134,6 +134,7 @@ jobs:
       # 持续追踪页：抽取当周阿富汗相关条目 → 翻译英文 → 生成简/繁/英三语页面
       - name: ③.65 更新「阿富汗女性 · 持续追踪」页（三语）
         if: env.LLM_API_KEY != ''
+        continue-on-error: true   # 翻译或生成失败时，不影响本期出刊与部署
         run: |
           python tools/translate_topic_en.py
           python tools/build_topic.py
