@@ -48,13 +48,18 @@ EN = ['Wanting it to exist does not make it just.',
       'People without names still deserve a record.',
       'Silence is also a choice.']
 
+PHOTO = 'assets/img/afghan-protest.jpg'
+
 CONFIG = [
     ('zh', 'afghan-women', ZH,
-     ['每条附原始来源', '联合国机制 5 项：有报告，无强制', '简体 · 繁體 · English']),
+     'WAKE UP GIRLS · 阿富汗女性 · 持续追踪', '扫码看完整记录',
+     '图：RAWA，1998 年于白沙瓦抗议塔利班 · CC BY 3.0（via Wikimedia Commons）'),
     ('hant', 'afghan-women-hant', HANT,
-     ['每條附原始來源', '聯合國機制 5 項：有報告，無強制', '簡體 · 繁體 · English']),
+     'WAKE UP GIRLS · 阿富汗女性 · 持續追蹤', '掃碼看完整記錄',
+     '圖：RAWA，1998 年於白沙瓦抗議塔利班 · CC BY 3.0（via Wikimedia Commons）'),
     ('en', 'afghan-women-en', EN,
-     ['Every entry links to its source', '5 UN mechanisms: reporting, not enforcement', 'Chinese · English']),
+     'WAKE UP GIRLS · AFGHAN WOMEN · ONGOING TRACKER', 'Scan for the full record',
+     'Photo: RAWA, 1998 protest against the Taliban in Peshawar · CC BY 3.0 (via Wikimedia Commons)'),
 ]
 
 SITE = 'https://yuanxiuzhong.com'
@@ -69,7 +74,7 @@ def qr_data_uri(url):
 
 def main():
     data = {}
-    for key, slug, slogans, facts in CONFIG:
+    for key, slug, slogans, kicker, scan_hint, credit in CONFIG:
         url = '%s/%s' % (SITE, slug)
         data[key] = {
             'lang': key,
@@ -77,7 +82,10 @@ def main():
             'link': url,
             'qr': qr_data_uri(url),
             'slogans': slogans,
-            'facts': facts,
+            'kicker': kicker,
+            'scanHint': scan_hint,
+            'credit': credit,
+            'photo': PHOTO,
         }
     with io.open(OUT, 'w', encoding='utf-8', newline='\n') as fh:
         fh.write('/* 分享数据（由 tools/build_qr.py 生成，勿手改） */\n')

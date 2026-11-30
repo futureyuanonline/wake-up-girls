@@ -83,6 +83,7 @@ ZH = {
     'foot2': '本站只做证据整理，不做政治动员；所有条目以原始来源为准。',
     'back': '← 回到本周首页', 'meta_issue': '第 {id} 期', 'src': '来源',
     'official': '官方链接', 'tri_note': '',
+    'credit': '图：RAWA，1998 年于白沙瓦抗议塔利班 · 摄影：RAWA · CC BY 3.0（via Wikimedia Commons）。图片为该组织公开档案，用于历史背景说明。',
 }
 
 EN = {
@@ -107,6 +108,7 @@ EN = {
     'foot1': 'Maintained by Wake Up Girls (<a href="{site}/">yuanxiuzhong.com</a>) · generated {today} · {n} entries',
     'foot2': 'This site compiles evidence only; it does not campaign politically. All entries defer to their original sources.',
     'back': '← Back to this week&rsquo;s issue', 'meta_issue': 'Issue {id}', 'src': 'Source',
+    'credit': 'Photo: RAWA, 1998 protest against the Taliban in Peshawar · CC BY 3.0 (via Wikimedia Commons). Used for historical context.',
     'official': 'Official link',
     'tri_note': '<p class="small">Entry titles are shown in the original Chinese; each entry links to its source, which may be in another language.</p>',
 }
@@ -145,7 +147,7 @@ SHARE_BLOCK = """
  font:700 15px/1 "Microsoft YaHei","Noto Sans SC",sans-serif;padding:14px 22px;
  cursor:pointer;box-shadow:0 6px 20px rgba(161,38,39,.28)}
 #shareBtn:hover{background:#8C1F20}
-.share-modal{position:fixed;inset:0;background:rgba(20,15,12,.62);display:flex;
+.share-modal{position:fixed;inset:0;background:rgba(20,15,12,.68);display:flex;
  align-items:center;justify-content:center;padding:16px;z-index:60}
 .share-modal[hidden]{display:none}
 .share-box{background:#fff;border-radius:14px;max-width:520px;width:100%;
@@ -153,13 +155,16 @@ SHARE_BLOCK = """
 .share-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .share-head strong{font-size:15px}
 #shareClose{border:0;background:transparent;font-size:24px;line-height:1;cursor:pointer;color:#6B5F58}
-.share-body img{width:100%;border-radius:8px;display:block;background:#F7F4EE}
+.share-body img{width:100%;border-radius:8px;display:block;background:#1D1715}
 .share-slogan{font-size:13px;color:#6B5F58;margin:8px 0 0;line-height:1.6}
 .share-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .share-actions button{flex:1 1 45%;border:1px solid #E4DBCB;background:#FBF7EF;border-radius:8px;
  padding:11px 12px;font:600 14px/1 "Microsoft YaHei",sans-serif;cursor:pointer;color:#1D1715}
 .share-actions button:hover{background:#F4EDE0}
 .share-actions button.primary{background:#A12627;border-color:#A12627;color:#fff}
+figure.topic-hero{margin:0 0 26px}
+figure.topic-hero img{width:100%;border-radius:6px;display:block}
+figure.topic-hero figcaption{font-size:12px;color:#6B5F58;margin-top:7px;line-height:1.6}
 </style>
 <div class="share-bar"><button id="shareBtn" type="button">分享 · 生成图片</button></div>
 <div class="share-modal" id="shareModal" hidden>
@@ -192,7 +197,7 @@ SHARE_BLOCK = """
   var btn = document.getElementById('shareBtn');
   var FONT = '"Microsoft YaHei","Noto Sans SC","PingFang SC",sans-serif';
   var current = '';
-  var qrImg = null;
+  var qrImg = null, photo = null, photoReady = false;
 
   function pick() {
     current = cfg.slogans[Math.floor(Math.random() * cfg.slogans.length)];
@@ -210,11 +215,27 @@ SHARE_BLOCK = """
     return lines;
   }
 
-  function loadQR(cb) {
-    if (qrImg) { cb(); return; }
-    var im = new Image();
-    im.onload = function () { qrImg = im; cb(); };
-    im.src = cfg.qr;
+  function loadAssets(cb) {
+    var pending = 2;
+    function done() { if (--pending === 0) cb(); }
+    if (qrImg) { done(); } else {
+      var q = new Image();
+      q.onload = function () { qrImg = q; done(); };
+      q.onerror = done;
+      q.src = cfg.qr;
+    }
+    if (photo) { photoReady = true; done(); } else {
+      var ph = new Image();
+      ph.onload = function () { photo = ph; photoReady = true; done(); };
+      ph.onerror = done;
+      ph.src = cfg.photo;
+    }
+  }
+
+  function drawCover(x, im, W, H) {
+    var r = Math.max(W / im.width, H / im.height);
+    var w = im.width * r, h = im.height * r;
+    x.drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
   }
 
   function buildCanvas() {
@@ -223,40 +244,64 @@ SHARE_BLOCK = """
     c.width = W; c.height = H;
     var x = c.getContext('2d');
 
-    x.fillStyle = '#F7F4EE'; x.fillRect(0, 0, W, H);
-    x.fillStyle = '#A12627'; x.fillRect(0, 0, W, 16);
-
-    x.fillStyle = '#A12627';
-    x.font = '700 30px ' + FONT;
-    x.fillText('WAKE UP GIRLS · ' + (key === 'en' ? 'ONGOING TRACKER' : '阿富汗女性 · 持续追踪'), 84, 132);
-
-    x.fillStyle = '#1D1715';
-    x.font = '600 66px ' + FONT;
-    var lines = wrap(x, current, 912);
-    var y = 320;
-    for (var i = 0; i < lines.length; i++) { x.fillText(lines[i], 84, y + i * 100); }
-
-    y = 320 + lines.length * 100 + 40;
-    x.strokeStyle = '#E4DBCB'; x.lineWidth = 2;
-    x.beginPath(); x.moveTo(84, y); x.lineTo(W - 84, y); x.stroke();
-
-    x.fillStyle = '#4A4340'; x.font = '400 34px ' + FONT;
-    for (var j = 0; j < cfg.facts.length; j++) {
-      x.fillText('— ' + cfg.facts[j], 84, y + 86 + j * 56);
+    if (photoReady && photo) {
+      drawCover(x, photo, W, H);
+      x.fillStyle = 'rgba(18,14,12,0.52)';
+      x.fillRect(0, 0, W, H);
+      var g = x.createLinearGradient(0, H * 0.30, 0, H);
+      g.addColorStop(0, 'rgba(18,14,12,0.10)');
+      g.addColorStop(1, 'rgba(18,14,12,0.88)');
+      x.fillStyle = g;
+      x.fillRect(0, H * 0.30, W, H * 0.70);
+    } else {
+      x.fillStyle = '#1D1715';
+      x.fillRect(0, 0, W, H);
     }
 
-    var qrSize = 200, qx = W - 84 - qrSize, qy = H - 96 - qrSize;
-    if (qrImg) { x.drawImage(qrImg, qx, qy, qrSize, qrSize); }
-    x.fillStyle = '#6B5F58'; x.font = '400 22px ' + FONT;
+    x.fillStyle = '#C9A227';
+    x.fillRect(0, 0, W, 14);
+
+    x.fillStyle = '#F3C7C7';
+    x.font = '700 30px ' + FONT;
+    x.fillText(cfg.kicker, 84, 140);
+
+    x.shadowColor = 'rgba(0,0,0,0.45)';
+    x.shadowBlur = 18;
+    x.fillStyle = '#FFF9F0';
+    x.font = '700 68px ' + FONT;
+    var lines = wrap(x, current, 900);
+    var total = lines.length * 100;
+    var y0 = H - 470 - total;
+    for (var i = 0; i < lines.length; i++) { x.fillText(lines[i], 84, y0 + i * 100); }
+    x.shadowBlur = 0;
+
+    x.strokeStyle = 'rgba(255,255,255,0.45)';
+    x.lineWidth = 2;
+    x.beginPath();
+    x.moveTo(84, H - 420);
+    x.lineTo(84 + 180, H - 420);
+    x.stroke();
+
+    var qs = 200, qx = W - 84 - qs, qy = H - 350;
+    x.fillStyle = 'rgba(255,255,255,0.94)';
+    x.fillRect(qx - 14, qy - 14, qs + 28, qs + 28);
+    if (qrImg) { x.drawImage(qrImg, qx, qy, qs, qs); }
+
+    x.fillStyle = 'rgba(255,249,240,0.92)';
+    x.font = '600 26px ' + FONT;
     x.textAlign = 'right';
-    x.fillText(cfg.url, W - 84, qy - 18);
-    x.fillText(key === 'en' ? 'Scan for the full record' : '扫码看完整记录', W - 84, qy + qrSize + 38);
+    x.fillText(cfg.url, W - 84, qy - 34);
     x.textAlign = 'left';
 
-    x.fillStyle = '#6B5F58'; x.font = '400 22px ' + FONT;
-    x.fillText(key === 'en'
-      ? 'Every entry links to its original source.'
-      : '每一条都附原始来源 · 持续更新', 84, H - 72);
+    x.fillStyle = 'rgba(255,249,240,0.78)';
+    x.font = '400 19px ' + FONT;
+    var credLines = wrap(x, cfg.credit, 620);
+    for (var ci = 0; ci < credLines.length; ci++) {
+      x.fillText(credLines[ci], 84, H - 58 - (credLines.length - 1 - ci) * 28);
+    }
+    x.textAlign = 'right';
+    x.fillText(cfg.scanHint, W - 84, H - 34);
+    x.textAlign = 'left';
 
     return c;
   }
@@ -264,7 +309,7 @@ SHARE_BLOCK = """
   function render() {
     pick();
     sloganEl.textContent = current;
-    loadQR(function () {
+    loadAssets(function () {
       var c = buildCanvas();
       imgEl.src = c.toDataURL('image/png');
       imgEl.dataset.done = '1';
@@ -281,7 +326,8 @@ SHARE_BLOCK = """
   }
 
   function copy(text, label) {
-    var done = function () { btn.textContent = label; setTimeout(function () { btn.textContent = '分享 · 生成图片'; }, 1600); };
+    var reset = function () { btn.textContent = '分享 · 生成图片'; };
+    var done = function () { btn.textContent = label; setTimeout(reset, 1600); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { window.prompt('手动复制：', text); });
     } else { window.prompt('手动复制：', text); }
@@ -323,6 +369,11 @@ PAGE = """<!doctype html>
 </div>
 <div class="kicker">%%KICKER%%</div>
 <h1>%%H1%%</h1>
+<figure class="topic-hero">
+  <img src="assets/img/afghan-protest.jpg" alt="阿富汗女性抗议塔利班" loading="lazy">
+  <figcaption>%%CREDIT%%</figcaption>
+</figure>
+
 <p class="lede">%%LEDE%%</p>
 <div class="note">%%NOTE%%</div>
 %%TRI_NOTE%%
@@ -418,7 +469,7 @@ def render(L, items, n, links):
         'ROWS': ''.join(rows), 'M_NOTE': L['m_note'], 'HOW_TITLE': L['how_title'],
         'HOWS': ''.join('<li>%s</li>' % h for h in L['how']),
         'FOOT1': L['foot1'].format(site=SITE, today='2026-11-30', n=n),
-        'FOOT2': L['foot2'], 'SHARE': SHARE_BLOCK,
+        'FOOT2': L['foot2'], 'CREDIT': L['credit'], 'SHARE': SHARE_BLOCK,
     }
     out = PAGE
     for k, v in values.items():

@@ -17,11 +17,10 @@ window.SHARE_TOPIC = {
       "没有名字的人，也不该没有记录。",
       "沉默，也是一种选择。"
     ],
-    "facts": [
-      "每条附原始来源",
-      "联合国机制 5 项：有报告，无强制",
-      "简体 · 繁體 · English"
-    ]
+    "kicker": "WAKE UP GIRLS · 阿富汗女性 · 持续追踪",
+    "scanHint": "扫码看完整记录",
+    "credit": "图：RAWA，1998 年于白沙瓦抗议塔利班 · CC BY 3.0（via Wikimedia Commons）",
+    "photo": "assets/img/afghan-protest.jpg"
   },
   "hant": {
     "lang": "hant",
@@ -40,11 +39,10 @@ window.SHARE_TOPIC = {
       "沒有名字的人，也不該沒有記錄。",
       "沉默，也是一種選擇。"
     ],
-    "facts": [
-      "每條附原始來源",
-      "聯合國機制 5 項：有報告，無強制",
-      "簡體 · 繁體 · English"
-    ]
+    "kicker": "WAKE UP GIRLS · 阿富汗女性 · 持續追蹤",
+    "scanHint": "掃碼看完整記錄",
+    "credit": "圖：RAWA，1998 年於白沙瓦抗議塔利班 · CC BY 3.0（via Wikimedia Commons）",
+    "photo": "assets/img/afghan-protest.jpg"
   },
   "en": {
     "lang": "en",
@@ -63,10 +61,9 @@ window.SHARE_TOPIC = {
       "People without names still deserve a record.",
       "Silence is also a choice."
     ],
-    "facts": [
-      "Every entry links to its source",
-      "5 UN mechanisms: reporting, not enforcement",
-      "Chinese · English"
-    ]
+    "kicker": "WAKE UP GIRLS · AFGHAN WOMEN · ONGOING TRACKER",
+    "scanHint": "Scan for the full record",
+    "credit": "Photo: RAWA, 1998 protest against the Taliban in Peshawar · CC BY 3.0 (via Wikimedia Commons)",
+    "photo": "assets/img/afghan-protest.jpg"
   }
 };
