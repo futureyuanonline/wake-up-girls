@@ -11,12 +11,33 @@ window.TOPIC_AFGHAN = {
     "哈扎拉",
     "Hazara"
   ],
-  "count": 3,
+  "count": 5,
   "items": [
+    {
+      "issue": "012",
+      "period": "2026.11.23 – 2026.11.29",
+      "cat": "健康与权益",
+      "region": "南亚",
+      "title": "阿富汗女性医疗受限加剧，权利系统性倒退",
+      "desc": "联合国妇女署指出，阿富汗对妇女女童的限制不断升级，基本医疗服务变得更加难以获得。",
+      "src": "UN Women",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcEVhUGtaS3ZnR1Brc29wczRzX2F0U2MxOW41M2NGTkR0SnVRZi1UOTJ5enU5c2Fuei1OZl9ZWllkdFVXcFdmOFRCc2hBLWVmXy1vaWRIS0xKSzRZVTk2LVdubWJ3eTZLcVlpTlRtN3RhNkxDS1J4UW02VzVYODNWQlBSSS1pdUFNYzZIcmhMLUdwWHhFaHpET1E5X2FsX0ZETEVjaHFMdV9RUjN4b1NF?oc=5",
+      "itemId": "012-11"
+    },
+    {
+      "issue": "011",
+      "period": "2026.11.16 – 2026.11.22",
+      "cat": "文化",
+      "region": "南亚",
+      "title": "阿富汗女性通过议会大厦外艺术展呈现塔利班统治下的现实",
+      "desc": "阿富汗妇女与女孩在议会大厦外举办艺术展示，以绘画、摄影等形式表达塔利班统治下的生活经历，揭露系统性歧视与性别隔离。活动由国际特赦组织支持，呼吁国际社会关注。",
+      "src": "Amnesty International Australia",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZk9UWHpyMjRicFZsS01ud0ZpekRTbTdfbmsyRUZTMWNVMGN4cndWVkFsS0E1djhPN2laSlJuQ3dVLU5OeVdMUm5qMm9NbmFGS3pOOE9jdV9zSDB6MWFVUHdPNXhiRmZvM0RtRjIyQ3pUMzdPX2l1N1NUbnRoel9RR0pHa2RHQi1sM01zaEpGSGhrQi1HeUNqenhvYXBpUHJTeUxQVFd5aTgyMV9QQWVibWhmbmpwSE5iZHRQTmwyQTA5VDR6Q2p1WDNB?oc=5",
+      "itemId": "011-9"
+    },
     {
       "issue": "010",
       "period": "2026.11.09 – 2026.11.15",
-      "date": "2026-11-13",
       "cat": "社会",
       "region": "南亚",
       "title": "阿富汗性别暴力与迫害16天行动启动",
@@ -28,7 +49,6 @@ window.TOPIC_AFGHAN = {
     {
       "issue": "007",
       "period": "2026.10.19 – 2026.10.25",
-      "date": "2026-10-23",
       "cat": "国际",
       "region": "南亚",
       "title": "OIC重申支持阿富汗女孩接受教育",
@@ -40,7 +60,6 @@ window.TOPIC_AFGHAN = {
     {
       "issue": "005",
       "period": "2026.10.05 – 2026.10.11",
-      "date": "2026-10-09",
       "cat": "国际",
       "region": "南亚",
       "title": "联合国呼吁塔利班停止因着装规范逮捕阿富汗女性",

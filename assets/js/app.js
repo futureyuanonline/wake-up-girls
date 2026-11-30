@@ -7,6 +7,7 @@ var UI = {
   'zh-CN': {
     'nav.latest': '最新', 'nav.archive': '往期', 'nav.works': '作品检索',
     'nav.about': '关于', 'nav.subscribe': '订阅', 'nav.submit': '投稿', 'nav.shop': '好物',
+    'nav.topic': '专题', 'home.topicCta': '长期追踪 · 阿富汗女性 →',
     'nav.columns': '专栏',
     'col.label': 'Columns · 按议题浏览',
     'col.title': '五个专栏',
@@ -189,6 +190,7 @@ var UI = {
   'zh-Hant': {
     'nav.latest': '最新', 'nav.archive': '往期', 'nav.works': '作品檢索',
     'nav.about': '關於', 'nav.subscribe': '訂閱', 'nav.submit': '投稿', 'nav.shop': '好物',
+    'nav.topic': '專題', 'home.topicCta': '長期追蹤 · 阿富汗女性 →',
     'nav.columns': '專欄',
     'col.label': 'Columns · 按議題瀏覽',
     'col.title': '五個專欄',
@@ -371,6 +373,7 @@ var UI = {
   en: {
     'nav.latest': 'Latest', 'nav.archive': 'Archive', 'nav.works': 'Directory',
     'nav.about': 'About', 'nav.subscribe': 'Subscribe', 'nav.submit': 'Submit', 'nav.shop': 'Shop',
+    'nav.topic': 'Special', 'home.topicCta': 'Tracking · Afghan Women →',
     'nav.columns': 'Columns',
     'col.label': 'Columns · browse by issue',
     'col.title': 'Five columns',

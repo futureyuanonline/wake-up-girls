@@ -32,6 +32,8 @@ const add = (loc, lastmod, changefreq, priority) => {
   ['about.html', '0.6', 'monthly'], ['shop.html', '0.6', 'weekly'], ['detail.html', '0.7', 'weekly'], ['columns.html', '0.8', 'weekly'], ['numbers.html', '0.8', 'weekly'], ['subscribe.html', '0.5', 'monthly'], ['submit.html', '0.5', 'monthly']]
   .forEach(([f, pr, cf]) => add(SITE + '/' + f, today, cf, pr))
 add(`${SITE}/afghan-women.html`, today, 'weekly', '0.7')
+add(`${SITE}/afghan-women-hant.html`, today, 'weekly', '0.7')
+add(`${SITE}/afghan-women-en.html`, today, 'weekly', '0.6')
 
 // 作品详情（索引即 ?i=）
 WORKS.forEach((_, i) => add(`${SITE}/work.html?i=${i}`, '', 'yearly', '0.6'))
