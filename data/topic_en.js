@@ -1,0 +1,23 @@
+/* 英文译文（由 tools/translate_topic_en.py 生成，勿手改） */
+window.TOPIC_EN = {
+  "012-11": {
+    "t": "Afghan Women Face Worsening Healthcare Restrictions, Systematic Rights Rollback",
+    "d": "UN Women notes that restrictions on Afghan women and girls are escalating, making basic healthcare services increasingly difficult to access."
+  },
+  "011-9": {
+    "t": "Afghan Women Use Art Exhibition Outside Parliament to Show Reality Under Taliban",
+    "d": "Afghan women and girls held an art show outside parliament with paintings/photos of life under Taliban rule, exposing systemic discrimination and gender apartheid. Amnesty International backed it, urging world attention."
+  },
+  "010-8": {
+    "t": "16 Days of Action Against Gender Violence and Persecution in Afghanistan Launched",
+    "d": "Amnesty International Australia launched the 16 Days of Action campaign, focusing on gender-based violence and systematic persecution faced by Afghan women, and calling for international action to protect them."
+  },
+  "007-11": {
+    "t": "OIC Reaffirms Support for Afghan Girls' Education",
+    "d": "OIC reaffirmed support for Afghan girls' education, urging equal access to all levels of education. The international community continues monitoring Afghanistan's gender segregation policies."
+  },
+  "005-1": {
+    "t": "UN Calls on Taliban to Stop Arresting Afghan Women Over Dress Code",
+    "d": "The UN urged Taliban authorities in Afghanistan to stop arresting women for dress code violations, saying such actions further restrict women's public space and fundamental freedoms."
+  }
+};

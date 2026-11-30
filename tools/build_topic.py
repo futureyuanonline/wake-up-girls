@@ -114,7 +114,7 @@ EN = {
     'back': '← Back to this week’s issue', 'meta_issue': 'Issue {id}', 'src': 'Source',
     'credit': 'Photo: RAWA, 1998 protest against the Taliban in Peshawar · CC BY 3.0 (via Wikimedia Commons). Used for historical context.',
     'official': 'Official link',
-    'tri_note': '<p class="small">Entry titles are shown in the original Chinese; each entry links to its source, which may be in another language.</p>',
+    'tri_note': '',
 }
 
 MECHANISMS = [
@@ -418,6 +418,21 @@ def esc(s):
             .replace('>', '&gt;').replace('"', '&quot;'))
 
 
+
+def load_en():
+    p = os.path.join(ROOT, 'data', 'topic_en.js')
+    if not os.path.exists(p):
+        return {}
+    txt = io.open(p, encoding='utf-8').read()
+    m = re.search(r'window\.TOPIC_EN\s*=\s*(\{[\s\S]*\})\s*;', txt)
+    if not m:
+        return {}
+    try:
+        return json.loads(m.group(1))
+    except Exception:
+        return {}
+
+
 def collect(issues):
     out = []
     for iss in issues:
@@ -437,7 +452,13 @@ def collect(issues):
     return out
 
 
-def render(L, items, n, links):
+def render(L, items, n, links, en_map=None):
+    en_map = en_map or {}
+    if L['lang'] == 'en' and en_map:
+        items = [dict(it,
+                      title=(en_map.get(it['itemId']) or {}).get('t') or it['title'],
+                      desc=(en_map.get(it['itemId']) or {}).get('d') or it['desc'])
+                 for it in items]
     tl = []
     for it in items:
         title = esc(it['title'])
@@ -487,8 +508,9 @@ def main():
     links = [('zh-CN', '简体', 'afghan-women'),
              ('zh-Hant', '繁體', 'afghan-women-hant'),
              ('en', 'English', 'afghan-women-en')]
+    en_map = load_en()
     zh = render(dict(ZH), items, n, links)
-    en = render(dict(EN), items, n, links)
+    en = render(dict(EN), items, n, links, en_map)
     with io.open(os.path.join(ROOT, 'afghan-women.html'), 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(zh)
     with io.open(os.path.join(ROOT, 'afghan-women-en.html'), 'w', encoding='utf-8', newline='\n') as fh:
