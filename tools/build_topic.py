@@ -57,7 +57,11 @@ REDIRECT_JS = """
   if(l==='en' && cur!=='afghan-women-en'){location.replace('afghan-women-en');return;}
   if(l==='zh-CN' && cur!=='afghan-women'){location.replace('afghan-women');return;}
 }catch(e){}})();
-</script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('.lang a[data-lang]') : null;
+  if (!a) return;
+  try { localStorage.setItem('wug-lang', a.getAttribute('data-lang')); } catch (err) {}
+}, true);</script>
 """
 
 ZH = {
@@ -454,8 +458,8 @@ def render(L, items, n, links):
                     % (esc(en_name if en else zh_name), esc(en_act if en else zh_act),
                        esc(url), L['official'], esc(en_bind if en else zh_bind)))
 
-    lang_links = ''.join('<a href="%s" class="%s">%s</a>'
-                         % (href, 'on' if code == L['lang'] else '', label)
+    lang_links = ''.join('<a href="%s" class="%s" data-lang="%s">%s</a>'
+                         % (href, 'on' if code == L['lang'] else '', code, label)
                          for code, label, href in links)
 
     values = {

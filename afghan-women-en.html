@@ -19,7 +19,11 @@
   if(l==='en' && cur!=='afghan-women-en'){location.replace('afghan-women-en');return;}
   if(l==='zh-CN' && cur!=='afghan-women'){location.replace('afghan-women');return;}
 }catch(e){}})();
-</script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('.lang a[data-lang]') : null;
+  if (!a) return;
+  try { localStorage.setItem('wug-lang', a.getAttribute('data-lang')); } catch (err) {}
+}, true);</script>
 
 <style>
 :root{color-scheme:light}*{box-sizing:border-box}
@@ -57,7 +61,7 @@ a{color:#A12627}
 <div class="wrap">
 <div class="topbar">
   <a class="back" href="/">← Back to this week&rsquo;s issue</a>
-  <div class="lang"><a href="afghan-women" class="">简体</a><a href="afghan-women-hant" class="">繁體</a><a href="afghan-women-en" class="on">English</a></div>
+  <div class="lang"><a href="afghan-women" class="" data-lang="zh-CN">简体</a><a href="afghan-women-hant" class="" data-lang="zh-Hant">繁體</a><a href="afghan-women-en" class="on" data-lang="en">English</a></div>
 </div>
 <div class="kicker">ONGOING TRACKER · SINCE ISSUE 010</div>
 <h1>Afghan Women<br>Education, Voice, and Name</h1>

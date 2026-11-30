@@ -19,7 +19,11 @@
   if(l==='en' && cur!=='afghan-women-en'){location.replace('afghan-women-en');return;}
   if(l==='zh-CN' && cur!=='afghan-women'){location.replace('afghan-women');return;}
 }catch(e){}})();
-</script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('.lang a[data-lang]') : null;
+  if (!a) return;
+  try { localStorage.setItem('wug-lang', a.getAttribute('data-lang')); } catch (err) {}
+}, true);</script>
 
 <style>
 :root{color-scheme:light}*{box-sizing:border-box}
@@ -57,7 +61,7 @@ a{color:#A12627}
 <div class="wrap">
 <div class="topbar">
   <a class="back" href="/">← 回到本週首頁</a>
-  <div class="lang"><a href="afghan-women" class="">簡體</a><a href="afghan-women-hant" class="on">繁體</a><a href="afghan-women-en" class="">English</a></div>
+  <div class="lang"><a href="afghan-women" class="on" data-lang="zh-CN">簡體</a><a href="afghan-women-hant" class="" data-lang="zh-Hant">繁體</a><a href="afghan-women-en" class="" data-lang="en">English</a></div>
 </div>
 <div class="kicker">持續追蹤 · 自第 010 期起</div>
 <h1>阿富汗女性<br>從教育到姓名，逐條記錄</h1>
