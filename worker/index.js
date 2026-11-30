@@ -192,6 +192,12 @@ export default {
       u.pathname = '/seo/a-' + art[1] + '.html';
       return env.ASSETS.fetch(new Request(u.toString(), request));
     }
+    if (url.pathname === '/afghan' || url.pathname === '/afghan-women') {
+      const u = new URL(request.url);
+      u.pathname = '/afghan-women.html';
+      return env.ASSETS.fetch(new Request(u.toString(), request));
+    }
+
     const iss = url.pathname.match(/^\/i\/([0-9]{3})\/?$/);
     if (iss) {
       const u = new URL(request.url);
