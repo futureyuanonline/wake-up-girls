@@ -106,21 +106,21 @@ EN = {
     'how_title': 'How to follow this page',
     'how': [
         'The page updates automatically after each Friday issue, based on entries related to Afghanistan;',
-        'For systematic data, see UNAMA human rights reports, the UN Secretary-General&rsquo;s reports on Afghanistan, and OHCHR special procedures communications;',
+        'For systematic data, see UNAMA human rights reports, the UN Secretary-General’s reports on Afghanistan, and OHCHR special procedures communications;',
         'If you spot an error or wish to add first-hand information, write to <a href="mailto:futureyuan39@gmail.com">futureyuan39@gmail.com</a> or use the <a href="/submit.html">submission page</a>.',
     ],
     'foot1': 'Maintained by Wake Up Girls (<a href="{site}/">yuanxiuzhong.com</a>) · generated {today} · {n} entries',
     'foot2': 'This site compiles evidence only; it does not campaign politically. All entries defer to their original sources.',
-    'back': '← Back to this week&rsquo;s issue', 'meta_issue': 'Issue {id}', 'src': 'Source',
+    'back': '← Back to this week’s issue', 'meta_issue': 'Issue {id}', 'src': 'Source',
     'credit': 'Photo: RAWA, 1998 protest against the Taliban in Peshawar · CC BY 3.0 (via Wikimedia Commons). Used for historical context.',
     'official': 'Official link',
     'tri_note': '<p class="small">Entry titles are shown in the original Chinese; each entry links to its source, which may be in another language.</p>',
 }
 
 MECHANISMS = [
-    ('联合国秘书长报告（阿富汗局势）', 'UN Secretary-General&rsquo;s report on Afghanistan',
+    ('联合国秘书长报告（阿富汗局势）', 'UN Secretary-General’s report on Afghanistan',
      '季度报告，含女性权利章节；最新一份文号 A/80/658–S/2026/99',
-     'Quarterly report including a section on women&rsquo;s rights; latest issued as A/80/658–S/2026/99',
+     'Quarterly report including a section on women’s rights; latest issued as A/80/658–S/2026/99',
      'https://reliefweb.int/report/afghanistan/situation-afghanistan-and-its-implications-international-peace-and-security-report-secretary-general-a80658-s202699-enarruzh',
      '无约束力，但为正式联合国文件，可核查', 'Non-binding, but a formal and verifiable UN document'),
     ('UNAMA（联合国阿富汗援助团）', 'UNAMA (UN Assistance Mission in Afghanistan)',
