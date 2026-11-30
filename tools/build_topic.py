@@ -53,15 +53,15 @@ REDIRECT_JS = """
 (function(){try{
   var l=localStorage.getItem('wug-lang');
   var cur=location.pathname.split('/').pop();
-  if(l==='zh-Hant' && cur!=='afghan-women-hant.html'){location.replace('afghan-women-hant.html');return;}
-  if(l==='en' && cur!=='afghan-women-en.html'){location.replace('afghan-women-en.html');return;}
-  if(l==='zh-CN' && cur!=='afghan-women.html'){location.replace('afghan-women.html');return;}
+  if(l==='zh-Hant' && cur!=='afghan-women-hant'){location.replace('afghan-women-hant');return;}
+  if(l==='en' && cur!=='afghan-women-en'){location.replace('afghan-women-en');return;}
+  if(l==='zh-CN' && cur!=='afghan-women'){location.replace('afghan-women');return;}
 }catch(e){}})();
 </script>
 """
 
 ZH = {
-    'lang': 'zh-CN', 'html_lang': 'zh-CN', 'canonical': 'afghan-women.html',
+    'lang': 'zh-CN', 'html_lang': 'zh-CN', 'canonical': 'afghan-women',
     'title': '阿富汗女性 · 持续追踪 ｜ Wake Up Girls',
     'desc': '逐期记录阿富汗女性在教育、就业、公共空间、声音与姓名上的限制，以及联合国相关机制的最新动作。每条附原始来源，持续更新。',
     'kicker': '持续追踪 · 自第 010 期起',
@@ -86,7 +86,7 @@ ZH = {
 }
 
 EN = {
-    'lang': 'en', 'html_lang': 'en', 'canonical': 'afghan-women-en.html',
+    'lang': 'en', 'html_lang': 'en', 'canonical': 'afghan-women-en',
     'title': 'Afghan Women &middot; An Ongoing Record ｜ Wake Up Girls',
     'desc': 'A running record of restrictions on Afghan women — education, work, public space, voice and name — with UN mechanisms and original sources for every entry.',
     'kicker': 'ONGOING TRACKER · SINCE ISSUE 010',
@@ -265,9 +265,9 @@ def render(L, items, n, links):
 def main():
     items = collect(load_issues())
     n = len(items)
-    links = [('zh-CN', '简体', 'afghan-women.html'),
-             ('zh-Hant', '繁體', 'afghan-women-hant.html'),
-             ('en', 'English', 'afghan-women-en.html')]
+    links = [('zh-CN', '简体', 'afghan-women'),
+             ('zh-Hant', '繁體', 'afghan-women-hant'),
+             ('en', 'English', 'afghan-women-en')]
     zh = render(dict(ZH), items, n, links)
     en = render(dict(EN), items, n, links)
     with io.open(os.path.join(ROOT, 'afghan-women.html'), 'w', encoding='utf-8', newline='\n') as fh:
