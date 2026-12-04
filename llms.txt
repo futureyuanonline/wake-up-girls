@@ -3,28 +3,27 @@
 > 用证据读性别。每期从全球十个地区、用当地语言的公开来源采集女性议题新闻，写成中文摘要并附原始链接；
 > 同时维护一个女性创作作品库（电影 / 图书 / 艺术）。
 
-最近更新：2026-11-30 ｜ 最新一期：第 012 期（2026.11.23 – 2026.11.29）
+最近更新：2026-12-04 ｜ 最新一期：第 013 期（2026.11.30 – 2026.12.06）
 
 ## 栏目与入口
-- 最新一期：https://yuanxiuzhong.com/i/012
+- 最新一期：https://yuanxiuzhong.com/i/013
 - 往期归档：https://yuanxiuzhong.com/archive.html
 - 作品库（171 件）：https://yuanxiuzhong.com/works.html
 - 专栏（按议题）：https://yuanxiuzhong.com/columns.html
 - sitemap：https://yuanxiuzhong.com/sitemap.xml ｜ RSS：https://yuanxiuzhong.com/feed.xml
 
-## 第 012 期全部条目（12 条，静态全文页可直读）
-- [南亚数百万妻子仍无法因婚内强奸获得法律保护](https://yuanxiuzhong.com/a/012-1) — 政策与法律 · 南亚 · 来源：BBC
-- [突尼斯个人身份法：从女性权利成果变成被攻击的稻草人](https://yuanxiuzhong.com/a/012-2) — 政策与法律 · 中东 · 来源：وكالة أنباء المرأة
-- [墨西哥首办女农人会议，强化土地财产权性别平等](https://yuanxiuzhong.com/a/012-3) — 政策与法律 · 拉美 · 来源：Hoja de Ruta Digital
-- [美国防部长导师牧师反对女性参政权引发争议](https://yuanxiuzhong.com/a/012-4) — 政策与法律 · 北美 · 来源：연합뉴스
-- [印尼商界呼吁将性别平等纳入公司治理以推动增长](https://yuanxiuzhong.com/a/012-5) — 职场平等 · 东南亚 · 来源：Vietnam.vn
-- [伊拉克女性持续面临暴力，法律与社会保护仍然薄弱](https://yuanxiuzhong.com/a/012-6) — 社会 · 中东 · 来源：DW.com
-- [孟加拉女性农民要求承认身份并终结结构性暴力](https://yuanxiuzhong.com/a/012-7) — 社会 · 南亚 · 来源：https://www.businesstimes-bd.com/
-- [韩国举办移民背景女性人权与性别平等讨论会](https://yuanxiuzhong.com/a/012-8) — 社会 · 东亚 · 来源：환경일보
-- [加纳北部妇女赋权项目报告23.3%改善](https://yuanxiuzhong.com/a/012-9) — 科技与公益 · 非洲 · 来源：MyJoyOnline
-- [国际专家呼吁打击针对举报暴力女性的滥用诉讼](https://yuanxiuzhong.com/a/012-10) — 国际 · 全球 · 来源：www.coe.int
-- [阿富汗女性医疗受限加剧，权利系统性倒退](https://yuanxiuzhong.com/a/012-11) — 健康与权益 · 南亚 · 来源：UN Women
-- [尼斯足球俱乐部加入反对暴力侵害女性行动](https://yuanxiuzhong.com/a/012-12) — 体育 · 欧洲 · 来源：OGC Nice
+## 第 013 期全部条目（11 条，静态全文页可直读）
+- [最新报告：按当前速度全球性别平等还需171年](https://yuanxiuzhong.com/a/013-1) — 国际 · 全球 · 来源：Sri Lanka Guardian
+- [神户地方法院认定酒店拒绝在日女性住宿构成歧视并达成和解](https://yuanxiuzhong.com/a/013-2) — 政策与法律 · 东亚 · 来源：Yahoo!ニュース
+- [英国多塞特警方从内部着手应对针对女性暴力](https://yuanxiuzhong.com/a/013-3) — 政策与法律 · 欧洲 · 来源：Bournemouth Echo
+- [西班牙极右翼接近掌权，女性选民能否再次帮助执政党？](https://yuanxiuzhong.com/a/013-4) — 政策与法律 · 欧洲 · 来源：France 24
+- [BBC：塔利班未禁女性名字，但女性在公共领域仍在被抹去](https://yuanxiuzhong.com/a/013-5) — 政策与法律 · 南亚 · 来源：BBC
+- [摩洛哥加强协调以完善妇女保护机制](https://yuanxiuzhong.com/a/013-6) — 政策与法律 · 非洲 · 来源：The Arab Weekly
+- [肯尼亚巴林戈郡启动卫生巾计划应对经期贫困](https://yuanxiuzhong.com/a/013-7) — 健康与权益 · 非洲 · 来源：Education News
+- [埃及全国妇女委员会持续推进16天反性别暴力运动](https://yuanxiuzhong.com/a/013-8) — 社会 · 中东 · 来源：اليوم السابع
+- [印度媒体：女性为何在家庭的悲伤叙事中缺席？](https://yuanxiuzhong.com/a/013-9) — 社会 · 南亚 · 来源：The Indian Express
+- [毛里塔尼亚女性活动人士持续打击性别暴力并声援受害者](https://yuanxiuzhong.com/a/013-10) — 社会 · 非洲 · 来源：Medi1 News
+- [巴西圣埃斯皮里图联邦大学接收女性故事地图集](https://yuanxiuzhong.com/a/013-11) — 文化 · 拉美 · 来源：Grafitti News
 
 
 ## 专栏
