@@ -27,15 +27,17 @@ except Exception:
 
 
 def load_env():
-    cfg = {}
-    if not os.path.exists(ENV):
-        sys.exit('缺少 .env.local')
-    for line in io.open(ENV, encoding='utf-8'):
-        line = line.strip()
-        if not line or line.startswith('#') or '=' not in line:
-            continue
-        k, v = line.split('=', 1)
-        cfg[k.strip()] = v.strip()
+    # 优先环境变量（GitHub Actions），其次本地 .env.local
+    cfg = {k: os.environ.get(k, '') for k in
+           ('LLM_API_KEY', 'LLM_BASE_URL', 'LLM_MODEL', 'LLM_MAX_TOKENS')}
+    if os.path.exists(ENV):
+        for line in io.open(ENV, encoding='utf-8'):
+            line = line.strip()
+            if not line or line.startswith('#') or '=' not in line:
+                continue
+            k, v = line.split('=', 1)
+            if not cfg.get(k.strip()):
+                cfg[k.strip()] = v.strip()
     return cfg
 
 

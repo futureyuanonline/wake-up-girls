@@ -136,7 +136,7 @@ jobs:
         if: env.LLM_API_KEY != ''
         continue-on-error: true   # 翻译或生成失败时，不影响本期出刊与部署
         run: |
-          python tools/translate_topic_en.py
+          python tools/translate_topic_en.py || echo "::warning::英文翻译失败，本次先用中文原文"
           python tools/build_topic.py
           node tools/html2hant.mjs
 
