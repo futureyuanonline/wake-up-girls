@@ -22,7 +22,7 @@ window.TOPIC_AFGHAN = {
       "desc": "BBC报道指出，塔利班并未正式禁止使用女性名字，但一系列限制措施正在从公共生活中抹去女性存在。",
       "src": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DcGoySmswQ1FEb25XUmFHTGk5cGZJNTZMczBjT3VtSUQ1ZGttN1AzNWhKOHNyVUtTcXdvZXJKai0ybWcyTDZ0azhaTU1rY1BrVkNmdkZ2LVhCOGM?oc=5",
-      "itemId": "013-5"
+      "itemId": "013-4"
     },
     {
       "issue": "012",

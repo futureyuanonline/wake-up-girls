@@ -23,5 +23,9 @@ window.TOPIC_EN = {
   "013-5": {
     "t": "BBC: Taliban hasn't banned women's names, but women still being erased from public life",
     "d": "BBC reported that the Taliban has not officially banned the use of women's names, but a series of restrictions is erasing women's presence from public life."
+  },
+  "013-4": {
+    "t": "BBC: Taliban has not banned women's names, but women are still erased in public life",
+    "d": "BBC reports that the Taliban has not officially banned the use of women's names, but a series of restrictions is erasing women from public life."
   }
 };
