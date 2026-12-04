@@ -280,6 +280,29 @@ def main():
         sys.exit('LLM 返回不是合法 JSON：%s' % e)
 
     errs = validate(issue)
+    # 校验不过时带回错误重新生成（最多 2 次），避免一条字段缺失就整期作废
+    for attempt in range(1, 3):
+        if not errs:
+            break
+        print('  校验未通过（第 %d 次），带上错误重试：\n- %s' % (attempt, '\n- '.join(errs)))
+        fix_prompt = (PROMPT + json.dumps(cand, ensure_ascii=False) + works_hint +
+                      '\n\n【上一次输出不合格，必须逐条修正以下问题，然后输出完整 JSON】\n- ' +
+                      '\n- '.join(errs) +
+                      '\n\n上一次输出如下（保留合格内容，补全缺失字段）：\n' +
+                      json.dumps(issue, ensure_ascii=False))
+        try:
+            raw2 = call_llm(fix_prompt)
+        except SystemExit:
+            raise
+        raw2 = re.sub(r'^```(?:json)?|```$', '', raw2.strip(), flags=re.M).strip()
+        try:
+            issue2 = json.loads(raw2)
+        except Exception as e:
+            print('  重试输出不是合法 JSON：%s' % e)
+            continue
+        errs2 = validate(issue2)
+        if len(errs2) < len(errs):
+            issue, errs = issue2, errs2
     if errs:
         sys.exit('校验未通过，已阻止发布：\n- ' + '\n- '.join(errs))
 
