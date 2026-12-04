@@ -19,5 +19,9 @@ window.TOPIC_EN = {
   "005-1": {
     "t": "UN Calls on Taliban to Stop Arresting Afghan Women Over Dress Code",
     "d": "The UN urged Taliban authorities in Afghanistan to stop arresting women for dress code violations, saying such actions further restrict women's public space and fundamental freedoms."
+  },
+  "013-5": {
+    "t": "BBC: Taliban hasn't banned women's names, but women still being erased from public life",
+    "d": "BBC reported that the Taliban has not officially banned the use of women's names, but a series of restrictions is erasing women's presence from public life."
   }
 };

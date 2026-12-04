@@ -11,8 +11,19 @@ window.TOPIC_AFGHAN = {
     "哈扎拉",
     "Hazara"
   ],
-  "count": 5,
+  "count": 6,
   "items": [
+    {
+      "issue": "013",
+      "period": "2026.11.30 – 2026.12.06",
+      "cat": "政策与法律",
+      "region": "南亚",
+      "title": "BBC：塔利班未禁女性名字，但女性在公共领域仍在被抹去",
+      "desc": "BBC报道指出，塔利班并未正式禁止使用女性名字，但一系列限制措施正在从公共生活中抹去女性存在。",
+      "src": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DcGoySmswQ1FEb25XUmFHTGk5cGZJNTZMczBjT3VtSUQ1ZGttN1AzNWhKOHNyVUtTcXdvZXJKai0ybWcyTDZ0azhaTU1rY1BrVkNmdkZ2LVhCOGM?oc=5",
+      "itemId": "013-5"
+    },
     {
       "issue": "012",
       "period": "2026.11.23 – 2026.11.29",
