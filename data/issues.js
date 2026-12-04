@@ -6,1908 +6,1879 @@
    - src / url：来源与原文链接（报道页结尾注明）
    - region：全球/欧洲/北美/拉美/中东/非洲/南亚/东亚/大洋洲/中国 */
 window.ISSUES = [
-{
-  "id": "013",
-  "date": "2026-12-04",
-  "period": "2026.11.30 – 2026.12.06",
-  "title": "从日常歧视到全球数据：女性权利的阻力与行动",
-  "summary": "本期周报聚焦多地区女性权利进展与挑战：日本法院确认酒店歧视，肯尼亚应对经期贫困，多国加强反暴力行动，全球性别平等仍遥不可及。从地方个案到结构性不平等，我们记录那些推动改变的人和事。",
-  "en": {
-    "title": "From Everyday Discrimination to Global Data: Resistance and Action on Women's Rights",
-    "summary": "This week's edition covers advances and challenges in women's rights across regions: a Japanese court ruling on discrimination, Kenya's period poverty initiative, anti-violence efforts in multiple countries, and the long road to global gender equality."
+  {
+    "id": "013",
+    "date": "2026-12-04",
+    "period": "2026.11.30 – 2026.12.06",
+    "title": "从判决到日常：女性权利的十处推进与阻力",
+    "summary": "本期周报聚焦多地区女性权利进展与挑战：日本法院确认酒店歧视，肯尼亚应对经期贫困，多国加强反暴力行动，全球性别平等仍遥不可及。从地方个案到结构性不平等，我们记录那些推动改变的人和事。",
+    "en": {
+      "title": "From Everyday Discrimination to Global Data: Resistance and Action on Women's Rights",
+      "summary": "This week's edition covers advances and challenges in women's rights across regions: a Japanese court ruling on discrimination, Kenya's period poverty initiative, anti-violence efforts in multiple countries, and the long road to global gender equality."
+    },
+    "img": "assets/img/womens-rights.png",
+    "watch": {
+      "name": "Sylvie Jacqueline Ndongmo",
+      "name_en": "Sylvie Jacqueline Ndongmo",
+      "role": "女性权利与和平行动者",
+      "role_en": "Women's rights and peace activist",
+      "region": "非洲",
+      "why": "她在法国媒体访谈中指出，女性应被视为变革的行动者而非被动的受助者。她长期参与非洲妇女和平与社会运动，推动女性进入决策领域。",
+      "why_en": "She argues that women should be seen as agents of change, not passive recipients of aid, and has worked in African women's peace and social movements.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDJsNW5US3VNNzUyWnVwUnBVTFJIdGJUVldqNFJqbkRSZ2lXY2thODUtQzRvTWxiQXRsRlpWMUVQcEJNS3pVd1oxSzJma3p1MlN1QzBkMlBlT3cySDNLbXkwd0N2b29hYm9lOFNRT09ZMVZBZmUwdWpSc3EwSG1MczJzN3pScXl6Q0p1cUdSbldaOGxuZGFwZWVaUkpMdTVmSTZCVkpiZXFseDM4ZFVHNFRRbUdFUTVzNFo1SXBrMjZLeV9JR2NNLWljXzl3NEZYTUgxYQ?oc=5",
+      "img": ""
+    },
+    "picks": {
+      "film": "小妇人",
+      "book": "简·爱",
+      "art": "施林·奈沙"
+    },
+    "sections": [
+      {
+        "cat": "政策与法律",
+        "en_cat": "Policy & Law",
+        "items": [
+          {
+            "id": "013-1",
+            "t": "神户地方法院认定酒店拒绝在日女性住宿构成歧视并达成和解",
+            "d": "日本神户地方法院就一家酒店拒绝在日女性住宿一案作出歧视认定，双方达成和解。该案引发对日常歧视与司法救济的关注。",
+            "body": [
+              "日本神户地方法院近日认定一家酒店以“安全考虑”为由拒绝在日女性住宿的行为构成歧视，并促成原告与酒店方面达成和解。案件源于一名在日女性通过网络预订房间后被酒店单方面取消，理由涉及国籍与性别。法院认为该做法缺乏合理依据，违反了平等对待原则。",
+              "在日外国女性长期面临租房、住宿等领域的隐性排斥。日本虽有反歧视相关法律，但住宿设施作为公共场所的平等准入标准仍不明确。此案中，原告并未要求高额赔偿，而是希望以司法确认方式推动行业正视偏见。法院的认定虽非判例，但传递出法律不纵容基于身份差异的拒绝服务行为。",
+              "此案的意义在于将日常生活中的歧视置于法律框架下审视。它提醒公众，歧视往往以“安全”“卫生”等借口出现，却对边缘群体造成真实伤害。若司法机关能够持续回应此类个案，将有助于形成更明确的平等规范，促使服务业者改进内部审核与员工培训。"
+            ],
+            "why": "原本以为酒店拒绝住宿是个案，但法院明确认定为歧视，显示日常排斥有了司法定性。",
+            "en": {
+              "t": "Kobe court finds hotel refusal to host resident woman discriminatory, settlement reached",
+              "d": "A Japanese court ruled that a hotel discriminated against a resident woman by cancelling her booking, and the parties agreed to a settlement.",
+              "body": [
+                "A district court in Kobe, Japan, found that a hotel discriminated against a woman of foreign descent by cancelling her reservation, citing 'safety concerns.' The court ruled the cancellation lacked reasonable grounds and violated the principle of equal treatment. The parties reached a settlement.",
+                "The case highlights the everyday barriers faced by foreign-born women in Japan, where housing and accommodation discrimination remains under-addressed. The ruling may encourage stronger enforcement of anti-discrimination norms in the hospitality sector."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDODMxcjM3dm9ZNExzeGZteExEZnF0TFNfeFlOc3lSV2xQUzFsVldXSUhLTThZZVdLNF9BV3NMNmRnZzZoZTZucXBpZ3RQTHJGcWVXMWZIRnJtSVIzQWJYZHh1UWREV3dyTUJZc092UWNWUHJucmxWbkxXWjFOaGs?oc=5",
+            "region": "东亚"
+          },
+          {
+            "id": "013-2",
+            "t": "英国多塞特警方从内部着手应对针对女性暴力",
+            "d": "英国多塞特郡警方启动内部改革，处理警务系统中的性别暴力问题，以更好回应针对妇女和女孩的犯罪。",
+            "body": [
+              "英国多塞特郡警方宣布一项内部行动计划，旨在应对警察队伍中存在的针对妇女和女孩的暴力行为。该计划包括加强投诉机制、培训警员识别受害者，以及审查涉及家庭暴力的案件处理流程。",
+              "英国警方长期面临信任危机，多起案件显示警员自身卷入性别暴力或对受害者报案处理不当。多塞特郡的举措借鉴了全国性审查建议，试图从组织文化上消除性别偏见，重建公众信任。",
+              "警务机构内部的性别暴力不仅损害执法公正，也影响外部受害者报警意愿。这一尝试的意义在于承认权力机构本身可能是问题的一部分，并开始系统性地纠正，而非仅做表面承诺。"
+            ],
+            "why": "通常警方是打击暴力的角色，但这里警方承认自身内部也存在问题，这种翻转值得关注。",
+            "en": {
+              "t": "Dorset Police tackle violence against women from within",
+              "d": "The force is reforming internal procedures to address gender-based violence and rebuild trust.",
+              "body": [
+                "Dorset Police in England has launched an internal initiative to address violence against women and girls, including improved complaint mechanisms and officer training. The plan follows national scrutiny of police handling of gender-based violence.",
+                "The force faces a crisis of public trust after incidents involving officers. This reform aims to change organizational culture and ensure victims are treated seriously."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Bournemouth Echo",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2xLZEtjbkx1NHYyMkk1OWJuNHNvLXZObTg2MmhoRFNBbUp5SDctWUVuRlNkRm1CZVdEYXE3YjVrQzZ3VW5iTDhKTDhZdFJMdGZmNEtQSllvdHVPQmtHM0xDWHFvdk50Y3NWbFBfdU9rMEt6V2liLU93c1p1XzZjaHNTNkhRcWhNUTRTd0NjbHdHT3lOakJ2bUpXUDU1U3VmdDNBVg?oc=5",
+            "region": "欧洲"
+          },
+          {
+            "id": "013-3",
+            "t": "西班牙极右翼接近掌权，女性选民能否再次帮助执政党？",
+            "d": "西班牙极右翼政党支持率上升，分析称女性选民的投票倾向可能影响选举结果，成为执政党能否继续执政的关键。",
+            "body": [
+              "随着西班牙极右翼政党在民调中支持率上升，其进入政府的可能性增加。舆论关注女性选民是否会像以往选举那样，倾向于支持中左翼政党，从而阻止极右翼获得执政权。",
+              "西班牙极右翼在性别议题上持保守立场，反对全面堕胎权、削减性别暴力保护预算。与此同时，执政的社会党政府近年来推动多项女性权益立法，包括月经假和更严格的同意法律。女性选民因此可能成为关键力量。",
+              "女性作为独立政治力量的角色日益凸显，但性别并非唯一决定因素。经济、移民等问题同样影响投票选择。该事件提醒人们，女性不是铁板一块，但争取女性支持确实是遏制极右翼的重要策略之一。"
+            ],
+            "why": "极右翼崛起通常伴随性别议题倒退，西班牙选举因此成为观察女性政治影响力的窗口。",
+            "en": {
+              "t": "Spain's far right on cusp of power; can women voters rescue Sanchez?",
+              "d": "As far-right support grows, analysts debate whether women's votes will again block a right-wing government.",
+              "body": [
+                "Spain's far-right party is gaining momentum, and its entry into government could threaten recent gender equality advances. Women voters, who have previously leaned toward the ruling Socialists, are seen as crucial.",
+                "The far right opposes abortion rights and has questioned gender violence protections. The government's feminist agenda may mobilize women to vote against the far right, but economic concerns also shape outcomes."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOEI5dDliOWRtN3ROTjVLTEs1TDBYRHJRVUdlMzl5V3IxQ2RrYkpZNlh2Ykg1bEpwNnl2ODI4QW5zTDZ6MHp1WXBXZHBScG9QT0NkWFdrYU5qTldQTTlhVmtmRDYyck5GVi1DVFBPYWZlQXhLM3dLekcxbUNobUdJd0lUZ0xHMVI1VnlyZjZCcjFHejY3b2tNYkNoeklZaHc5RzdjbTBYM0s2cWtFNDc5YU9MeEo?oc=5",
+            "region": "欧洲"
+          },
+          {
+            "id": "013-4",
+            "t": "BBC：塔利班未禁女性名字，但女性在公共领域仍在被抹去",
+            "d": "BBC报道指出，塔利班并未正式禁止使用女性名字，但一系列限制措施正在从公共生活中抹去女性存在。",
+            "body": [
+              "BBC近日报道，关于塔利班禁止使用女性名字的说法并不准确。塔利班没有发布这样的正式法令。然而，女性名字在许多公共场合和官方文件中被避免提及，形成事实上的隐去。",
+              "自塔利班重新掌权以来，阿富汗女性被禁止接受中学教育、进入大多数工作场所，并须遵守严格着装和出行限制。名字的消失是这些限制的延伸，它试图将女性完全排除在公共生活之外。",
+              "区分“没有禁令”与“实际抹除”很重要。前者可能被用来淡化压制，后者才是女性日常经历的现实。国际社会需警惕语言游戏，关注系统性性别隔离的实质。"
+            ],
+            "why": "“未禁止”与“实际消失”之间的差距，暴露了用法律文本掩盖系统性压迫的话术。",
+            "en": {
+              "t": "Taliban didn't ban women's names, but erasure is real, BBC explains",
+              "d": "While no formal decree bans women's names, public usage has dwindled under Taliban restrictions.",
+              "body": [
+                "BBC reports that the Taliban has not issued a formal ban on women's names. However, in practice, women's names are increasingly avoided in public and official contexts.",
+                "This reflects broader restrictions that exclude women from education, work, and public space, effectively erasing them from social life."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DcGoySmswQ1FEb25XUmFHTGk5cGZJNTZMczBjT3VtSUQ1ZGttN1AzNWhKOHNyVUtTcXdvZXJKai0ybWcyTDZ0azhaTU1rY1BrVkNmdkZ2LVhCOGM?oc=5",
+            "region": "南亚"
+          },
+          {
+            "id": "013-5",
+            "t": "摩洛哥加强协调以完善妇女保护机制",
+            "d": "摩洛哥采取措施加强多部门协调，以改善对妇女的保护，涉及反暴力和法律援助等方面。",
+            "body": [
+              "摩洛哥有关部门正在加强跨部门协调，以提升妇女保护工作的效率。新举措包括整合警察、司法、社会服务和医疗资源，为遭受暴力的妇女提供一站式支持。",
+              "摩洛哥近年来通过法律改革强化性别平等，例如修订家庭法和反暴力法。然而，服务碎片化、基层执行不力等问题依然突出。协调机制的建立旨在弥补制度缝隙，确保法律落地。",
+              "妇女保护不能仅靠单部法律，需要整个支持系统的有效运转。摩洛哥的尝试为其他中东和北非国家提供了参考，也表明制度化协作是消除性别暴力的关键环节。"
+            ],
+            "why": "法律存在不等于保护到位，摩洛哥抓的是部门协调这个常被忽视的执行环节。",
+            "en": {
+              "t": "Morocco steps up coordination to protect women",
+              "d": "The country is integrating services across sectors to improve support for women facing violence.",
+              "body": [
+                "Morocco is strengthening coordination among police, justice, social services, and health systems to better protect women from violence. A one-stop support model is being developed.",
+                "Recent legal reforms have advanced gender equality, but implementation gaps remain. The coordinated approach aims to ensure laws are enforced and survivors receive timely help."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "The Arab Weekly",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbG5ROV93QnN3VlRmODJxaTMwNWt0RjJkb0RHZFA5V250aTFqcXpuNGt2clF4YlJ3ZV9XdkZuMmdya2p2SDUxRFlCa0VBVmphcm5KWFJfQ2cxS2E5bHpJT20xbEhDdEp1b0hfSzZBN2pldUFQV0JsaHA0Y3Yxb1RiSA?oc=5",
+            "region": "非洲"
+          }
+        ]
+      },
+      {
+        "cat": "健康与权益",
+        "en_cat": "Health & Rights",
+        "items": [
+          {
+            "id": "013-6",
+            "t": "肯尼亚巴林戈郡启动卫生巾计划应对经期贫困",
+            "d": "肯尼亚巴林戈郡推出卫生巾供应计划，以解决经期贫困问题并保护女童受教育权利，减少因月经导致的缺课。",
+            "body": [
+              "肯尼亚巴林戈郡政府启动一项卫生巾供应计划，旨在为当地女学生提供免费或低价的经期用品。计划同时包含月经健康教育，以减少因经期贫困造成的缺课和辍学现象。",
+              "在撒哈拉以南非洲，许多女孩因买不起卫生用品而在月经期间无法上学，甚至被迫使用不卫生的替代品，导致感染风险。巴林戈郡的举措响应了国家层面对经期健康管理的重视，也尝试打破围绕月经的禁忌。",
+              "该计划的意义在于将经期贫困纳入公共卫生和教育公平框架。它不仅提供物质支持，更通过教育改变社区对月经的负面认知，帮助女孩持续就学，从而改善她们的长期发展机会。"
+            ],
+            "why": "经期贫困很少进入公共政策议程，一个郡级计划直接回应了女童无法上学的具体障碍。",
+            "en": {
+              "t": "Baringo County launches sanitary pad initiative to tackle period poverty",
+              "d": "The program distributes menstrual products and provides education to keep girls in school.",
+              "body": [
+                "Baringo County in Kenya has launched a sanitary pad initiative to address period poverty among schoolgirls. The program provides menstrual products and hygiene education to reduce absenteeism and dropout rates.",
+                "Period poverty remains a major barrier to girls' education in sub-Saharan Africa, where many cannot afford sanitary products. The initiative seeks to normalize menstruation and improve health outcomes."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "Education News",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUktkYk14NG1LRDQwMmFwb3J2N3VfQ2pyYjA5WTlOU1FtekpVS29zcnNXeFZlWUlLNUFJSG8tazAxWW8xSmZRUjV5ZTFvdTBsTGJ2NndGSERIWTJucm5KaHU3WjFBbDk3ZFg4M0tocjNTOW1pN0lGbXJfYm1mc2owcnM2b3gteE1UNldSby1yVXN4ODcyUktPank3TUZ2a1VtSjljcWRNN0VtdENVckJBaWhKTjdkVmM?oc=5",
+            "region": "非洲"
+          }
+        ]
+      },
+      {
+        "cat": "社会",
+        "en_cat": "Society",
+        "items": [
+          {
+            "id": "013-7",
+            "t": "埃及全国妇女委员会持续推进16天反性别暴力运动",
+            "d": "埃及全国妇女委员会在各省继续开展“反对暴力侵害妇女16天行动”系列活动，以提高公众意识并推动保护机制建设。",
+            "body": [
+              "埃及全国妇女委员会正在全国各省开展反对性别暴力的16天行动，活动包括社区宣讲、法律咨询和媒体宣传。该运动与国际社会同步，旨在引起公众对家庭暴力、性骚扰等问题的关注，并鼓励受害者寻求帮助。",
+              "埃及近年来多次修订法律以加强对妇女的保护，例如将性骚扰定为犯罪、加重婚内暴力处罚。然而，执法与社会观念仍存在差距，许多妇女因害怕污名化而不愿报案。16天行动试图通过基层动员减少这种沉默文化。",
+              "此类运动的意义不仅在于短期曝光，更在于推动制度性改变。通过持续、系统的公共教育，国家机构能逐步建立对性别暴力零容忍的社会共识，并促使执法部门更积极介入。"
+            ],
+            "why": "16天运动不是临时作秀，而是连续多年推进，说明国家层面对性别暴力的持续投入。",
+            "en": {
+              "t": "Egypt's National Council for Women continues 16-day anti-gender violence campaign",
+              "d": "The campaign across governorates includes community outreach, legal aid, and media awareness to combat violence against women.",
+              "body": [
+                "Egypt's National Council for Women is running a 16-day campaign against gender-based violence across governorates. Activities include community education, legal clinics, and media campaigns to encourage reporting and support survivors.",
+                "Despite legal reforms criminalizing sexual harassment and domestic violence, social stigma and inconsistent enforcement remain major barriers. The campaign aims to shift public attitudes and strengthen protection systems."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "اليوم السابع",
+            "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPSFpvbDcxNmhyVHBpa1JMZkVSNXREN0dtV3QxWk5pY2RwYzFqd1FIRDVjdTlHWGo4cGtJb0tlc01BZzM3Mkl3aG8xd21WSWNwbWVOcXZ3eWlPcVRyNUwzQU9ienBoanpFalBnMWM2Mktxa0xFZW14RFowNWctbGpOX3pYUk8xRnhPaDczQmlDb3lXT0p2M2xNMTdSQUVpc0ZuaGtBelc4S3UyWGZjLVNoR245b1MxTW5rT2ltU010ZHRBUzEtR2FUcUZxay1CSXZjRlVDdjY0OEgweTJFb3FwSF9JVzJlUFFkQWhrd2hsRGo1VlBZLTY2WENkazFHYnkyR0lUbzc1UXB6QVl6WDV5RGFMbHAzTGxMRG5FUUlvR0NGN3d4M2Z6cU1yQ3M0SHlBLTJRNnllOS1TTzBZRGFKSmFYWDdyUG1oRnFBR2pURXJFT0lDX1NkX09RS0ExOGpiV0VlZzZZdEFDalZNclhaMTZUWDVvY01HQzhnaWZYaUdpaEhuN0VURVcwSEI5Z21HN3RNOHZQVHhKMjB4V25HSU1WQmk3R19VZW1FQ3ktLTF4STZYRlVMTmdrX1ZLci1qZU9CdWFSU1BFZy1RaUFfM3dSeG9OdmN6cFlTMFBzbWhETzdHdXZuWkg3XzZ4SE1G0gHrA0FVX3lxTE9iSmctMlBFZW9Da2w3ZlR5bU5NXzBzZ08yT2l4TDlobFVsYWpwOGJsbVB0NF9rMzZOSXpzMUN0WUlZOTFBX1FpU2Q2UUxsb0tVZS01SEpFaVcxYXVIVG95Z1dERjB5Q3dwYXE1WmpKVjFxX2RSRGNTa3BaM19lcVNod1Nxc2dBaXJHUXFqRkoxTjN2ZjNLV3JqNGI1X3BYaXlBWjV5R2xYVXpWbGFZbzg3dzhDWU55c09CR3dEYUZPczBiREFVcHFMSE9tZm0zMW41eXFtaGNlMHJ3SWpzQUd3WTJuTlA5c2hweUVVTGhBMWt3czNvclNPRnRKdEt1S1JWU1dGQnVRLS1Jc18xNDM5OWFfVkh4b3dVV3lRQlFTR01mNC1ra3FLb21VdUxNMk5jYzN5eFlGLWRoOXd3VURHQ2ZpTzdlVTM3aFhsdDV0ZEZNMF9ESzl5eW9Oc25TRmlkY0lOZFJoTFF3RzM5Vk4wa0hvOXlBdXJHSDFsMGRzR2VBVlFOeURHaHF5dzd4SEVQa1EtZXBoQjd1QWZCNGg3NDliM180UHQ4RmQ5by1nN2tqcWM4amt3WThWLW1wR050R0VGUWVZaDY2OVlRMFU2RXYzQ3R2dE4zQTNlZkc4NGdKSW5mYmpGSmxn?oc=5",
+            "region": "中东"
+          },
+          {
+            "id": "013-8",
+            "t": "印度媒体：女性为何在家庭的悲伤叙事中缺席？",
+            "d": "印度媒体刊文反思，在家族哀悼和纪念活动中，女性的名字与贡献常被忽略，折射出性别不平等的深层文化。",
+            "body": [
+              "印度快报刊登一篇评论文章，作者观察到在自己的家族悲伤记忆中，女性的名字和故事往往不被提及。无论是讣告、纪念仪式还是口头叙事，女性似乎消失在家庭的历史里。",
+              "这种现象并非个案。在许多南亚家庭中，女性的社会身份依附于男性亲属，她们的生命经历不被单独记录。即使在死亡与哀悼这样的终极时刻，性别等级依然决定谁被记住、谁被遗忘。",
+              "文章引发对日常性别不平等的反思：如果女性在家族记忆中都难以留下痕迹，那么在公共历史、政治叙事中的缺席就更不意外。记住女性，是承认她们完整存在的一部分。"
+            ],
+            "why": "哀悼本应最平等，但连死亡仪式都排除女性，说明性别等级渗透到私人领域的最后角落。",
+            "en": {
+              "t": "Why are women missing from family grief? Indian essay raises question",
+              "d": "An Indian newspaper essay notes women's names and stories are often left out of mourning and memory.",
+              "body": [
+                "An essay in The Indian Express observes that in family grief and remembrance, women's names and contributions are frequently omitted. The author reflects on how women vanish from obituaries, rituals, and oral histories.",
+                "This absence reflects broader gender hierarchies that subordinate women's identities to male relatives. Recognizing women's lives in family memory is a step toward addressing their erasure in public history."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "The Indian Express",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeklDMjdfRlhZczhoNUpjUUx5cFF2M1JiY3RLV0s3RUVkWEdsTjFVLXdYN0JoRWYzYVdzalVWdV9xOEQ1eWJSSlBHVUZCa1hZc2sybkxZT1hTWDBZV1RuaGZOZjJZY18wS1VHZDI0WU1RUURNU1o5Sng1Nm1CWEdqYmJOM2FzbEM2TXBiU0lWVzl3a1gwb0Rac2dXZmlIMEpvdklLYVg1Slg2ZmlfYV9pVDNudmFTUdIBvAFBVV95cUxQam5zeTVxcGFhb2dTa0lEU2pLZF9TV1hWck1LUC1xS0NQX0JYRDFwM3hUd3I1eFh6ZVl2aWFndTEyck8tQWVvdkdwbld4UzVwamozR0lNV3VRV3RXMmFsREt4eEZFVzQzb0p4VGJ1Ml94Um82WDVuRmtwM0x0V2ZpcklNc1dvYkVnQzVqcG1zUHBwZ19EbjZxc0VqcGk5bVpTVWpuOXg4YzBYZW1Yd2xfVGhlTmxfb2pybWRsNA?oc=5",
+            "region": "南亚"
+          },
+          {
+            "id": "013-9",
+            "t": "毛里塔尼亚女性活动人士持续打击性别暴力并声援受害者",
+            "d": "毛里塔尼亚女性活动人士继续开展反性别暴力行动，为受害者提供支持并呼吁法律改革，以改变社会现状。",
+            "body": [
+              "毛里塔尼亚的女性活动人士近日持续开展反对暴力侵害妇女的行动，包括为受害者提供法律咨询、心理支持，并组织社区宣传。她们还呼吁当局严格执行现有法律，并修订不完善条款。",
+              "毛里塔尼亚的性别暴力问题长期严重，童婚、家庭暴力等普遍，但报案率极低。女性活动人士填补了官方服务的空白，她们往往在资源匮乏的情况下坚持工作，面临社会压力和威胁。",
+              "基层女性团体的韧性是推动变革的核心力量。它们不仅提供直接服务，还在构建对性别暴力的社会敏感度。支持这些活动人士，是对整个地区女性权利运动的重要投资。"
+            ],
+            "why": "在官方保护几乎缺位的地方，女性活动人士自己成了受害者的第一道防线。",
+            "en": {
+              "t": "Mauritanian women activists fight violence against women, support victims",
+              "d": "Activists in Mauritania are providing services and advocating for legal reform to combat gender-based violence.",
+              "body": [
+                "Women activists in Mauritania are continuing their work against gender-based violence, offering legal aid, psychosocial support, and community education. They urge authorities to enforce laws and close legal gaps.",
+                "Despite limited resources and social pressure, these activists serve as a frontline response, building awareness and pushing for systemic change."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "Medi1 News",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IQWt1eGZQcHBMUkZZcndQRDNldjlOS1RtdXN2akpKaVBMcHJLcHY5Uy00NG5NUGtKWlh2RzAtUnctM0dCWGtha3l3bzZYNTB6VFRrSUFSc0R1ZmZo?oc=5",
+            "region": "非洲"
+          }
+        ]
+      },
+      {
+        "cat": "文化",
+        "en_cat": "Culture",
+        "items": [
+          {
+            "id": "013-10",
+            "t": "巴西圣埃斯皮里图联邦大学接收女性故事地图集",
+            "d": "巴西圣埃斯皮里图联邦大学副校长接收一份记录当地女性故事的地图集，旨在保存和传播女性历史经验。",
+            "body": [
+              "巴西圣埃斯皮里图联邦大学（Ufes）副校长近日接收了一份“女性故事地图集”。该地图集汇集了圣埃斯皮里图州各地女性的口述历史、照片和个人经历，展现她们在社区建设中的角色。",
+              "巴西女性在公共历史中长期被边缘化，尤其在地方叙事中，她们的贡献常被简化为家庭角色。该地图集通过社区参与方式收集素材，让普通女性成为历史书写的主体。",
+              "这一项目不仅是档案保存，更是文化赋权。通过让女性讲述自己的故事，它挑战了传统史学男性中心视角，也为年轻一代提供了可追溯的榜样。"
+            ],
+            "why": "历史记录很少由普通女性自己书写，这份地图集把话语权交给了被忽略的讲述者。",
+            "en": {
+              "t": "Brazilian university receives atlas of women's stories from Espírito Santo",
+              "d": "The collection documents local women's oral histories and their contributions to community life.",
+              "body": [
+                "The Federal University of Espírito Santo has received an atlas compiling stories of women from the state, including oral histories and photographs. The project aims to preserve women's experiences.",
+                "By centering ordinary women's voices, the atlas counters male-dominated historical narratives and offers role models for younger generations."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Grafitti News",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdXdLcnlPMzQwTXBNeXNwMEZnbEhER2t5cWNBUzltZGZlV3g5TUtlUVFhX0ZQTDd3TGJ3ZGpuRVp6TzV1Wi1mdkdvQ0hLLWNRa05ZVThKVFg3VTFQVlNtSGdraTNtQlE4RTRFZEljZHpaWnd2V1NEanRUUWx0SFg5UFozQjhPdEgtNHZlVkhTYTc0dlh3TllycEh4RVFNeUlmSGs4NXJ3YXRtQQ?oc=5",
+            "region": "拉美"
+          }
+        ]
+      }
+    ]
   },
-  "img": "assets/img/womens-rights.png",
-  "watch": {
-    "name": "Sylvie Jacqueline Ndongmo",
-    "name_en": "Sylvie Jacqueline Ndongmo",
-    "role": "女性权利与和平行动者",
-    "role_en": "Women's rights and peace activist",
-    "region": "非洲",
-    "why": "她在法国媒体访谈中指出，女性应被视为变革的行动者而非被动的受助者。她长期参与非洲妇女和平与社会运动，推动女性进入决策领域。",
-    "why_en": "She argues that women should be seen as agents of change, not passive recipients of aid, and has worked in African women's peace and social movements.",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDJsNW5US3VNNzUyWnVwUnBVTFJIdGJUVldqNFJqbkRSZ2lXY2thODUtQzRvTWxiQXRsRlpWMUVQcEJNS3pVd1oxSzJma3p1MlN1QzBkMlBlT3cySDNLbXkwd0N2b29hYm9lOFNRT09ZMVZBZmUwdWpSc3EwSG1MczJzN3pScXl6Q0p1cUdSbldaOGxuZGFwZWVaUkpMdTVmSTZCVkpiZXFseDM4ZFVHNFRRbUdFUTVzNFo1SXBrMjZLeV9JR2NNLWljXzl3NEZYTUgxYQ?oc=5",
-    "img": ""
+  {
+    "id": "012",
+    "date": "2026-11-27",
+    "period": "2026.11.23 – 2026.11.29",
+    "title": "全球女性议题周报：从法律倒退到医疗限制，行动仍在继续",
+    "summary": "本期聚焦12条新闻：南亚婚内强奸法律保护缺失、阿富汗女性医疗受限、个人身份法遭遇反弹、体育界反暴力行动等，覆盖8个地区与7个分类，记录制度性倒退与民间反弹。",
+    "en": {
+      "title": "Global Women's Issues Weekly: Legal Backlash, Healthcare Restrictions, and Ongoing Action",
+      "summary": "This edition highlights 12 stories across 8 regions and 7 categories, from lack of marital rape protection in South Asia to healthcare restrictions in Afghanistan and grassroots actions in sports and land rights."
+    },
+    "img": "assets/img/womens-rights.png",
+    "watch": {
+      "name": "Retno Marsudi",
+      "name_en": "Retno Marsudi",
+      "role": "印尼前外交部长、性别平等倡导者",
+      "role_en": "Former Foreign Minister of Indonesia, Gender Equality Advocate",
+      "region": "东南亚",
+      "why": "她公开指出性别平等不能只靠女性推动，要求男性承担支持角色；在外交和国内场合持续为女性争取政策空间。",
+      "why_en": "She publicly argues that gender equality requires men's support, and has used her diplomatic platform to push for women's policy space in Indonesia.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXVlcWt6ZDQ3SHRMOWlLRVp6Xy00M2QyR0tEZEZVMzRodkQ5RVh6dFg5TXFobWlMR1IxN3k3eDB0UlNGUWZJZTBFal8tYVNNQ2FhemRaamo2SThIQS1uMTZFWnZHZ1N1UE5tLUlwR3BoYUNuaWZTNGl5STlWSWx1aEFmbG5rYW1QTGJpRTcwTnB6SzRyNWhZZUlHeV9XLXIzR1E?oc=5",
+      "img": ""
+    },
+    "picks": {
+      "film": "钢琴课",
+      "book": "你当像鸟飞往你的山",
+      "art": "草间弥生"
+    },
+    "sections": [
+      {
+        "cat": "政策与法律",
+        "en_cat": "Policy and Law",
+        "items": [
+          {
+            "id": "012-1",
+            "t": "南亚数百万妻子仍无法因婚内强奸获得法律保护",
+            "d": "一项研究指出，南亚多国婚内强奸未入罪，已婚女性难以就配偶性暴力寻求法律救济。",
+            "body": [
+              "一项关于南亚已婚女性的研究报告显示，该地区多国法律仍未将婚内强奸规定为犯罪，数百万妻子在遭受配偶性暴力时无法获得刑事法律保护。这项由媒体披露的研究，依据各国现行刑法和人口数据，描绘出婚姻内豁免长期存在的现实。",
+              "许多南亚国家的刑法仍保留殖民时期条款，将婚姻视为对性行为的持续性同意，即使妻子明确拒绝也不能构成强奸。这种法律逻辑使婚内性暴力被归入家庭私事，警察往往不愿立案，医院也不会主动提供性暴力证据收集。",
+              "婚内强奸豁免不仅剥夺了女性的身体自主，也影响她们在离婚、监护权和财产分割中的谈判地位。随着印度、巴基斯坦等国的女权运动持续推动入罪，改革仍面临宗教团体和家庭观念的强烈反对，法律变革缓慢但方向明确。"
+            ],
+            "why": "婚内强奸在多个南亚国家仍不算犯罪，21世纪还保留这样的法律豁免令人难以接受。",
+            "en": {
+              "t": "Millions of Wives in South Asia Still Lack Legal Protection from Marital Rape",
+              "d": "A study finds that in several South Asian countries marital rape is not criminalized, leaving millions of women without legal recourse for spousal sexual violence.",
+              "body": [
+                "A study on married women in South Asia reveals that several countries in the region do not treat marital rape as a crime. Millions of wives cannot seek criminal protection when they experience sexual violence from their spouses.",
+                "Many penal codes retain colonial-era exemptions that treat marriage as permanent consent. This denies women bodily autonomy and weakens their position in divorce and custody proceedings, despite growing feminist campaigns for reform."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42cGh4M0ZPVTUyeTh1cmxMZWowSDB0NGp1QmV2X19MOE9KbjNGRlUzcm5rcnY4NkJ3QW1aS2xhZzJBcFVhRkU4Zng3MVJOQ3I1cWRaVmJ6Q3BwbTF2YlE?oc=5",
+            "region": "南亚"
+          },
+          {
+            "id": "012-2",
+            "t": "突尼斯个人身份法：从女性权利成果变成被攻击的稻草人",
+            "d": "突尼斯个人身份法曾扩展女性婚姻、继承等权利，如今却成为保守派制造恐惧的靶子。",
+            "body": [
+              "突尼斯的个人身份法长期被视为阿拉伯世界在女性权利上的进步样本，曾在婚姻、离婚和继承等方面赋予女性更多自主权。然而近期讨论显示，这部法律正被重新描述为社会分裂与家庭瓦解的根源。",
+              "保守派和部分宗教势力将法律条款与西方化、精英化叙事绑定，通过媒体和布道制造恐慌，使公共舆论从支持改革转向怀疑。原先被视为进步的成果，如今在政治辩论中被当作稻草人反复攻击。",
+              "法律的倒退风险提醒我们，纸面上的权利并不能自动延续。性别平等成果必须不断在公共生活中重新论证，否则即使已经通过的法案，也可能在意识形态回潮中被侵蚀。"
+            ],
+            "why": "一部曾被当作进步样本的法律，现在却被保守派当作破坏家庭秩序的稻草人来攻击。",
+            "en": {
+              "t": "Tunisia's Personal Status Law: From Women's Rights Gain to a Scarecrow",
+              "d": "Once seen as a progressive gain for women's rights, Tunisia's personal status law is now being turned into a target of fear by conservative campaigns.",
+              "body": [
+                "Tunisia's personal status law has long been considered one of the most progressive legal frameworks for women's rights in the Arab world. Recently, however, it is being reframed as a cause of family breakdown and social instability.",
+                "Conservative and religious voices have linked the law to Westernization and elite narratives, fueling public backlash. This shows that legal gains for gender equality are not permanent and must be defended in changing political climates."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "وكالة أنباء المرأة",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFZBdld0elI3X3hKZ2I2NVg0dXZzY05aVmpHc1A5aWZMOHJfLWp4STNJQTY2bC16LThHZl9ZNU9FeXA2ZlN0YUZEdjc1X09PaTBEUTd3cVhNVXRram00emZqNE1Nd0NndTYxSTNyRU9hMWgtRVAyOWtGdkJsdlgzVmp0Y3JNZ1N6UWQ4NWhDOFBoSWM?oc=5",
+            "region": "中东"
+          },
+          {
+            "id": "012-3",
+            "t": "墨西哥首办女农人会议，强化土地财产权性别平等",
+            "d": "墨西哥土地发展部召开首次女农人会议，聚焦女性对公有土地和社会财产的参与与管理权。",
+            "body": [
+              "墨西哥土地发展部举办首届女农人会议，目标是加强女性在共有土地、村社土地制度中的所有权与管理权。会议汇集了来自不同农村社区的女性代表和相关政策官员。",
+              "墨西哥许多农村土地以集体形式登记，传统上以男性户主为代表，女性即使长期耕作和居住，也常被排除在土地证书、收益分配和社区决策之外。土地性别不平等直接影响女性的经济独立与家庭地位。",
+              "将性别视角纳入土地政策，关系到农村生产、粮食安全和社区治理。官方举办这类会议本身是承认问题，但真正改变仍取决于基层登记规则和司法途径是否对女性开放。"
+            ],
+            "why": "女性长期在集体土地上劳作，但在登记和决策中却常常没有名字，这是一种制度性的隐形。",
+            "en": {
+              "t": "Mexico Holds First Meeting of Women Agrarians to Strengthen Land Rights",
+              "d": "Mexico's land development ministry convenes the first meeting of women agrarians to improve women's ownership and management of social property.",
+              "body": [
+                "Mexico has held the first national meeting of women agrarians to address gender inequality in collective land tenure. Women are often excluded from land certificates, revenue distribution, and community decisions despite their farming and residence.",
+                "Integrating a gender perspective into land policy is critical for economic independence, food security, and rural governance. Official recognition is important, but practical access also requires changing registration and judicial processes."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Hoja de Ruta Digital",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOelAwLU9CNG1kajJFWHNQYnU3Y0RObVhGeEFDa3h0aE95SzhjS2hfUV9jUUVxS1NaOVJROXFfODJQaThJVlpNX1Y0TjJkTEdpRTlYNWtYQXhJTVB6QWtkVmhMR3ZwNlRsMzhVOUVhNVJHa0xYWmNUZ1I3c21qbGFDQXZlTjJMX2E5OUt4QjRLbnpCSTZCNkRTZFdFQjVhRHFZUVBQak9faVpVc09fNUN2VWZfbkl5V1RFQ1I2a1Via1lXWHBZdlNNaE1UMXBmdzZPSWZGcg?oc=5",
+            "region": "拉美"
+          },
+          {
+            "id": "012-4",
+            "t": "美国防部长导师牧师反对女性参政权引发争议",
+            "d": "一名与美国防部长关系密切的牧师被曝反对女性投票权、主张神权国家，引发舆论争议。",
+            "body": [
+              "一名与美国国防部长有密切关系的牧师，因公开反对女性参政权、主张以宗教法治理国家而陷入争议。美国媒体和韩国媒体均关注这名牧师的言论及其与高官的关系。",
+              "女性参政权在西方历史上经过长期斗争才逐步确立，反对者常以宗教教义和家庭秩序为理由。今天类似观点在部分政治圈层中仍存在，且可能通过人事安排间接影响政策。",
+              "这起争议提醒我们，性别平等并非理所当然，公共人物的关联者若持有极端反女权立场，公众有理由追问其影响范围。政治与宗教的边界模糊，往往让女性权利成为最先被牺牲的议题。"
+            ],
+            "why": "一位高官的亲密导师公开反对女性投票权，说明反性别平等的观念并不只在边缘群体中存在。",
+            "en": {
+              "t": "Mentor Pastor of US Defense Secretary Sparks Controversy Over Opposition to Women's Suffrage",
+              "d": "A pastor closely linked to the US defense secretary is under fire for opposing women's suffrage and advocating a theocratic state.",
+              "body": [
+                "A pastor with close ties to the US defense secretary has drawn scrutiny for opposing women's voting rights and calling for a government based on religious law. The remarks have raised concerns about influence on high-level officials.",
+                "Women's suffrage was won through long struggles, but opposition still exists in some political and religious circles. The controversy shows that gender equality remains contested even in established democracies."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsUm1mYXJQZko2NElScmktNEZvRlc4S3Vqb1ZPSjVldVNnYWYweFlmTUlwTUZpSVpwNk1SaG41azAxUnphY1A4eGN1V2lJNFQyeXZIdEczdmQxb1NKcWVmdtIBYEFVX3lxTFBsUm1mYXJQZko2NElScmktNEZvRlc4S3Vqb1ZPSjVldVNnYWYweFlmTUlwTUZpSVpwNk1SaG41azAxUnphY1A4eGN1V2lJNFQyeXZIdEczdmQxb1NKcWVmdg?oc=5",
+            "region": "北美"
+          }
+        ]
+      },
+      {
+        "cat": "职场平等",
+        "en_cat": "Workplace Equality",
+        "items": [
+          {
+            "id": "012-5",
+            "t": "印尼商界呼吁将性别平等纳入公司治理以推动增长",
+            "d": "印尼企业治理讨论强调女性进入决策层不是象征，而是促进实际增长的重要杠杆。",
+            "body": [
+              "印尼近期围绕公司治理的一场讨论把焦点放在性别平等上，与会者认为女性进入董事会和高级管理层不只是象征性安排，还能带来更稳健的决策和经营表现。",
+              "尽管印尼女性在劳动力市场的参与并不低，但企业高层中女性比例仍然有限，招聘和晋升机制中的隐性偏见、以及缺乏弹性工作安排，常使女性难以进入核心职位。",
+              "将性别平等写入公司治理规则，意味着薪酬、晋升和绩效评估都要接受性别视角的检视。企业若只把多元当作公关语言，而不改变权力结构，增长叙事也难有实质进展。"
+            ],
+            "why": "企业谈论性别平等时往往先说它能促进增长，而不是说女性本来就该拥有平等权利，这种话术值得警惕。",
+            "en": {
+              "t": "Indonesian Businesses Call for Gender Equality in Corporate Governance",
+              "d": "Corporate governance discussions in Indonesia argue that women's participation in decision-making is not symbolic but a lever for real growth.",
+              "body": [
+                "Indonesian business forums are urging companies to include gender equality in corporate governance, arguing that women on boards and in senior management improve decision-making and performance.",
+                "Despite women's strong workforce participation, female representation in top roles remains low due to hidden biases in hiring and promotion. Linking governance rules to gender equity could help remove structural barriers."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "Vietnam.vn",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSUN1MThfeFA5T211N1R1TEh3Nk9INTRPb1lkVlJjQTUzZHJBWFBVenJuZldaZER2YndyTDNzYmhSeVVLS0xLTk81MUpjdlk1SE5ZR3czTmd5VWJyeEhPMWYzV1dvVzl2SDRMMGNGTEVFSkNtUFpWd0dqRUpYX0RjRFBQTXF5UW9jZGMtcmktZDFnbEN6VkMzRnZ0aHB4RkU?oc=5",
+            "region": "东南亚"
+          }
+        ]
+      },
+      {
+        "cat": "社会",
+        "en_cat": "Society",
+        "items": [
+          {
+            "id": "012-6",
+            "t": "伊拉克女性持续面临暴力，法律与社会保护仍然薄弱",
+            "d": "伊拉克针对妇女的暴力事件频发，社会习俗和执法不力使受害女性难以获得保护。",
+            "body": [
+              "伊拉克妇女持续经历家庭暴力、公共场所骚扰等不同形式的暴力，许多女性在缺少安全网络的情况下被迫沉默。法律虽有一定保护条款，但执行率低，施暴者很少被追责。",
+              "连年冲突、经济恶化和保守社会规范相互叠加，使女性处境更加脆弱。警察和法院常把家庭暴力视为私事，女性庇护所等服务机构数量不足，幸存者求助渠道有限。",
+              "性别暴力不仅是个人悲剧，也削弱了整个社会的信任与安全。改变需要同时加强法律执行、社区教育和受害者支持体系，而不是仅靠个别公益项目填补缺口。"
+            ],
+            "why": "伊拉克女性的暴力问题很少进入国际头版，除非出现极端案件，日常暴力被长期忽略。",
+            "en": {
+              "t": "Violence Against Women in Iraq Persists amid Weak Legal and Social Protection",
+              "d": "Iraqi women continue to face domestic and public violence, with weak law enforcement and conservative norms leaving survivors without adequate protection.",
+              "body": [
+                "Iraqi women experience multiple forms of violence, including domestic abuse and street harassment. Legal protections exist but are poorly enforced, and offenders are rarely held accountable.",
+                "Years of conflict, economic decline, and conservative social norms have worsened women's vulnerability. Police and courts often treat domestic violence as a private matter, and few support services are available."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOb25wTHY1aElwN09PckVsVXFfRURDYXZvUEo4Ti1vTkpIWlduRndVNUhKZ0N0aUZLNV9fWmlQMFRPa1JGdHE5UGg1Wmt5VE9MeHF4anI3bWoxdzlWZ2JpNTRUNkROMU91VVQyRjdRVGkzSlYxbVhaMVJZRHhWLVpWRzEwaUZVeXpxaVc2ZXpsUnNVWnVpTkc2WVhESGtueVUwal9aSXVmWlRDT3lyRU1lSkRaZlR5cE1VZ3c5SGZlekg5V1pmdnRnNEllY2tPN29pbVVERTIxcDhZWmxaMldZRzg4QU92akFxRDNmakstWmpEYm9zWUU3bHY1cmFfR1BfOEVjblkyQmhUckxIeUM5b1B2d0hTeXlDRWxUbU9KazBYeUs5TWFSX0J1N0lrMmlVQlRKbWNaNFhyY2FpWWtiZzhzd29YZ3hkaVhuVTFSbUVVblljTFR1N25HdEtrWlk?oc=5",
+            "region": "中东"
+          },
+          {
+            "id": "012-7",
+            "t": "孟加拉女性农民要求承认身份并终结结构性暴力",
+            "d": "孟加拉女性农民组织在反暴力集会上表示，女性农业劳动长期不被承认，要求政策正视其贡献。",
+            "body": [
+              "孟加拉一个女性农民组织在反对暴力侵害妇女的集会上提出，女性农业劳动长期被忽视，她们不仅要求保护免受直接暴力，还要求结束制度性的排斥。",
+              "在许多官方统计中，女性下田、饲养牲畜和收割的劳动常被归类为家务协助，而非生产性劳动。这使她们难以获得农民身份，进而无法申请土地、贷款和农业补贴。",
+              "结构性暴力不表现为拳脚，而是通过政策和统计把女性排除在资源之外。承认女农的劳动和身份，是改变农村性别不平等的起点，也需要土地改革和普惠金融配套跟上。"
+            ],
+            "why": "女性农民干了大量农活，却被官方统计当作“家务助手”，这种制度性忽视比个体歧视更难察觉。",
+            "en": {
+              "t": "Bangladeshi Women Farmers Demand Recognition and End to Structural Violence",
+              "d": "At an anti-violence gathering, Bangladesh's women farmers' organization says women's agricultural labor is systematically unrecognized and calls for policy change.",
+              "body": [
+                "A women farmers' organization in Bangladesh has demanded recognition of women's agricultural work and an end to structural violence. Officially, women's farming labor is often classified as household assistance, denying them farmer status and access to land, credit, and subsidies.",
+                "Structural violence works through statistical and policy exclusion rather than direct harm. Recognizing women as farmers is a necessary first step toward addressing rural gender inequality."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "https://www.businesstimes-bd.com/",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HRHlJVHI0V1JzQmZSXzc5N3VmWEZvZUYyYXlUSjRranVYQ1JwMmVzS0luUDl6ZVRrdkRuaHYzVEt2dnV6VzBwSG9mV1VEQkd3OEZveGw2MEZpa28?oc=5",
+            "region": "南亚"
+          },
+          {
+            "id": "012-8",
+            "t": "韩国举办移民背景女性人权与性别平等讨论会",
+            "d": "韩国政策讨论会关注跨国婚姻、女性移工等群体在家庭、就业中的权利缺口。",
+            "body": [
+              "韩国日前举行一场政策讨论会，专门检视移民背景女性在人权和性别平等方面的处境。与会者包括政策部门、支援团体和研究者，讨论家庭暴力求助、就业歧视和医疗可及性等议题。",
+              "跨国婚姻女性常因语言障碍和移民身份而难以获得独立居留权，面对家庭暴力时不敢报警，担心被驱逐；外籍女性劳工则在非正规就业中缺乏劳工保护，处境更为脆弱。",
+              "韩国的性别平等政策若只以本国女性为默认对象，就容易忽视多元处境。将移民女性纳入政策框架，不仅是人道关怀，也关系到社会融合与公共安全网是否真正覆盖所有女性。"
+            ],
+            "why": "移民背景女性在韩国常同时承受性别、国籍和语言三重不利，暴力求助时最容易被系统忽略。",
+            "en": {
+              "t": "South Korea Holds Policy Forum on Human Rights and Gender Equality for Immigrant Women",
+              "d": "A policy forum in South Korea examines gaps in family protection, employment, and healthcare for women with migrant backgrounds.",
+              "body": [
+                "South Korea has held a policy forum focusing on the human rights and gender equality of immigrant women, including victims of domestic violence, foreign female workers, and marriage migrants.",
+                "Language barriers, dependent residency status, and informal employment make these women especially vulnerable. Including them in gender equality policy is essential for a truly inclusive social safety net."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "환경일보",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ocVhEVnRGeEJpazlxQmlwNVZlRzltTnJ0NnlrVms1d1ZYRTJpblh0cWd3ekVHQlU5OEtHRTc1alZjY0FpaUdfUUI2cmYxNjl2V0xGSUh0NHFRcUkzX1ZVdWlwR2x1U0U0?oc=5",
+            "region": "东亚"
+          }
+        ]
+      },
+      {
+        "cat": "科技与公益",
+        "en_cat": "Tech and Philanthropy",
+        "items": [
+          {
+            "id": "012-9",
+            "t": "加纳北部妇女赋权项目报告23.3%改善",
+            "d": "一个国际发展项目量化评估显示，加纳北部妇女在决策、收入等赋权指标上取得改善。",
+            "body": [
+              "一个在加纳北部实施的妇女赋权项目发布了最新评估结果，称参与妇女的赋权综合指标改善了23.3%。这一数字被用于说明项目干预在提高女性收入和家庭决策权方面的成效。",
+              "这类项目通常结合小额信贷、农业技术培训和社区性别意识教育，以帮助女性获得独立经济来源，并在家庭和社区中争取更大话语权。量化评估虽便于向上级和资助方展示成果，但难以完全捕捉权力关系的微妙变化。",
+              "对妇女赋权进行百分比排名，可能掩盖项目受益者内部的差异，也无法说明改善是否可持续。不过，公开数据至少提供了一次检视：国际援助如何在务实的指标与真实的女性生活之间找到平衡。"
+            ],
+            "why": "一条项目新闻给出23.3%的精确数字，背后是把复杂的女性生活压缩成可报告的指标。",
+            "en": {
+              "t": "Women's Empowerment Project in Northern Ghana Reports 23.3% Improvement",
+              "d": "An international development project reports a 23.3% improvement in composite women's empowerment indicators in northern Ghana.",
+              "body": [
+                "A women's empowerment project in northern Ghana has reported a 23.3% improvement in indicators such as income and household decision-making. The figure is used to demonstrate the impact of microcredit, agricultural training, and community education.",
+                "While quantifiable results help secure funding, they cannot fully capture changes in power relations. The challenge remains how to measure real and lasting shifts in women's autonomy rather than short-term gains."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "MyJoyOnline",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYjFnQ3l0V1JkcUhXM2RBQWFGV0VmT1VuUjN3TmMzYklzbk8yOXU4cnBYS3pZWUpoS3pUYWV3Y1QzNy0zWW9ndDBwMVlXdWxhNE5oZHhSRTV1SHo0dFJkTF9pY0YzWWhpOE8xT19yS05fdEJPWHJpNjJib3Y4bGx2Z1ZnenNlWlhjOUZEMlR4Uk9VRWt0RDZyT2FsTWpIRW81Q3RCT0xEZ2hybTdOR0E?oc=5",
+            "region": "非洲"
+          }
+        ]
+      },
+      {
+        "cat": "国际",
+        "en_cat": "International",
+        "items": [
+          {
+            "id": "012-10",
+            "t": "国际专家呼吁打击针对举报暴力女性的滥用诉讼",
+            "d": "欧洲委员会专家会议指出，施暴者利用诉讼恐吓公开讲述暴力经历的女性，要求各国采取行动。",
+            "body": [
+              "欧洲委员会一场国际专家会议呼吁各国正视一种针对女性的报复手段：对公开讲述暴力经历的女性提起滥用诉讼。这些诉讼常以诽谤、名誉侵权等名义出现，目的并非胜诉，而是消耗和恐吓。",
+              "滥用诉讼与家庭法、监护权争议相交织，有时还伴随刑事反诉，令原本的受害者被迫长期应诉，陷入经济与精神双重压力。举报暴力的女性因此可能选择沉默，避免二次伤害。",
+              "越来越多国际机构讨论立法限制此类滥用诉讼，例如对明显无依据的起诉进行早期驳回，并培训法官识别报复性诉讼。若缺少具体机制，法律也可能成为施暴者延续控制的工具。"
+            ],
+            "why": "施暴者把法庭当成报复工具，用诽谤诉讼让举报暴力的女性闭嘴，这种手法比直接威胁更隐蔽。",
+            "en": {
+              "t": "International Experts Urge Action Against Abusive Lawsuits Targeting Women Reporting Violence",
+              "d": "A Council of Europe expert meeting calls on states to address retaliatory lawsuits used to silence women who speak out about violence.",
+              "body": [
+                "International experts convened by the Council of Europe warn that abusers are increasingly using defamation and libel suits to intimidate women who report violence. These lawsuits often aim to exhaust and silence survivors rather than win.",
+                "States are urged to adopt early dismissal mechanisms and train judges to recognize retaliatory litigation. Without such measures, the legal system can become another tool of control for perpetrators."
+              ]
+            },
+            "img": "assets/img/podium.png",
+            "src": "www.coe.int",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaF9RVHQ4dVBpVEhwejFrZy1JTG5nc3NlM3dIQXVmeHRNWnRWZlNiQXYxczRad0lQekpZUVhmSFhQY1MxdmxhQy1ZSEhhOVBENlUxZVpxZ2t5QmlzbTh0SnJzZ2VwM3pmMkFoOW1IRWpoeTAyXzRZVUhlWEZ3dENLY291NUFXZDVxVVlXaURubGhhMF9mX3hJalR3em1iTllrT2x6c2J6SGp2SElqbldMTDNXTUxpS0p1a09DM1IyM29PdVZQY2R1a0d2Rnk2UQ?oc=5",
+            "region": "全球"
+          }
+        ]
+      },
+      {
+        "cat": "健康与权益",
+        "en_cat": "Health and Rights",
+        "items": [
+          {
+            "id": "012-11",
+            "t": "阿富汗女性医疗受限加剧，权利系统性倒退",
+            "d": "联合国妇女署指出，阿富汗对妇女女童的限制不断升级，基本医疗服务变得更加难以获得。",
+            "body": [
+              "联合国妇女署发布声明称，阿富汗妇女和女童的权利持续遭受系统性打击，医疗保健服务的获得受到日益严重的限制。许多女性无法独立前往医疗机构，女医务人员也面临就业限制。",
+              "按照现行规定，女性患者外出就医常需男性监护人陪同，且女性医护人员被禁止在多数岗位工作，导致医疗服务供应出现性别断裂。孕产妇和女童的常规健康检查因此被严重耽误。",
+              "当基本健康都受制于性别，权利的倒退已经直接威胁生命。国际机构持续记录和发布这些事实，是对否认与沉默的最小抵抗，但还需在援助与外交层面保持压力。"
+            ],
+            "why": "阿富汗女性的医疗限制很少被当作紧急新闻，但它每天都在造成无法统计的延误与死亡。",
+            "en": {
+              "t": "Healthcare Restrictions Deepen for Afghan Women as Rights Erode",
+              "d": "UN Women says Afghan women and girls face escalating restrictions that are cutting off access to essential healthcare services.",
+              "body": [
+                "UN Women has warned that Afghan women and girls are experiencing systematic erosion of rights, with growing restrictions on healthcare. Many women cannot visit medical facilities without a male guardian, and female health workers face employment bans.",
+                "When basic health depends on gender, rights violations directly threaten lives. International bodies continue to document these restrictions, but stronger diplomatic and aid pressure is needed."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "UN Women",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcEVhUGtaS3ZnR1Brc29wczRzX2F0U2MxOW41M2NGTkR0SnVRZi1UOTJ5enU5c2Fuei1OZl9ZWllkdFVXcFdmOFRCc2hBLWVmXy1vaWRIS0xKSzRZVTk2LVdubWJ3eTZLcVlpTlRtN3RhNkxDS1J4UW02VzVYODNWQlBSSS1pdUFNYzZIcmhMLUdwWHhFaHpET1E5X2FsX0ZETEVjaHFMdV9RUjN4b1NF?oc=5",
+            "region": "南亚"
+          }
+        ]
+      },
+      {
+        "cat": "体育",
+        "en_cat": "Sports",
+        "items": [
+          {
+            "id": "012-12",
+            "t": "尼斯足球俱乐部加入反对暴力侵害女性行动",
+            "d": "法甲尼斯俱乐部承诺在球场内外开展反暴力倡导，利用体育影响力推动性别平等。",
+            "body": [
+              "法国尼斯足球俱乐部宣布参与反对暴力侵害女性的行动，计划在比赛日、社区活动和球队内部开展宣传与培训。这一承诺正值国际社会关注女性暴力议题之际。",
+              "男子足球拥有庞大的观众群体，但针对女性的暴力长期以来在体育文化中被边缘化，更衣室中的性别歧视和暴力玩笑常被当作无关紧要。体育机构公开反暴力，有助于挑战这种氛围。",
+              "表态不能只停留在球衣标语或比赛日海报。真正的改变需要俱乐部建立举报渠道、对球员和员工进行常态培训，并把反性别暴力的价值观落实到机构治理中。"
+            ],
+            "why": "足球俱乐部是最具男性气概符号的场所之一，公开反对性别暴力，比公益广告更有冲击力。",
+            "en": {
+              "t": "OGC Nice Joins Action Against Violence Against Women",
+              "d": "The French football club OGC Nice pledges to promote anti-violence messages in stadiums and communities.",
+              "body": [
+                "OGC Nice has announced its commitment to combat violence against women through campaigns at matches, in communities, and within the club. Men's football has a huge audience, making this an important platform for changing attitudes.",
+                "However, symbolic support is not enough. The club must establish reporting channels, provide regular training, and embed anti-violence values in its governance."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "OGC Nice",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVJQYzE2Zy1hLW1qSmNVUjNCT0xLaW5OS3VoNVlmNVJqSVFkNWlySENqLS1DSnBVLWtKYUt2ZkhONXZ4RFlNdm5oOEZVcy1yRkRkZXpxcS1FWEtCeTNlZXlHQkNzY2ZZb0k5dUJqNGluaFdNeGc5d1VpZVFjUWdLOGNMSnlyWTFtVHl4SlZMSWZSdE42VUNFU25ySElXSk91b0E?oc=5",
+            "region": "欧洲"
+          }
+        ]
+      }
+    ]
   },
-  "picks": {
-    "film": "小妇人",
-    "book": "简·爱",
-    "art": "施林·奈沙"
+  {
+    "id": "011",
+    "date": "2026-11-20",
+    "period": "2026.11.16 – 2026.11.22",
+    "title": "全球女性权益动态：从薪酬裁决到文化行动",
+    "summary": "本期聚焦韩国、日本、越南、叙利亚、阿富汗、新西兰、澳大利亚、巴西、墨西哥与美国等地女性议题，涵盖法律诉讼、职场平等、数字安全与文化表达，呈现女性在结构性不公中的持续行动。",
+    "en": {
+      "title": "Global Women's Rights: From Pay Equity to Cultural Action",
+      "summary": "This edition highlights women's issues across East Asia, Southeast Asia, the Middle East, South Asia, Oceania, Latin America, and North America, covering legal challenges, workplace equality, digital safety, and cultural expression."
+    },
+    "img": "assets/img/womens-rights.png",
+    "watch": {
+      "name": "奥兰普·德古热",
+      "name_en": "Olympe de Gouges",
+      "role": "作家、女权活动家",
+      "role_en": "Writer and feminist activist",
+      "region": "欧洲",
+      "why": "她在1791年发表《女权与女公民权宣言》，主张女性与男性享有同等公民权利，后因此被处决。其思想成为现代女权主义的源头之一。",
+      "why_en": "She published the Declaration of the Rights of Woman and of the Female Citizen in 1791, demanding equal citizenship for women. Her ideas remain foundational to feminist thought.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUEVjc18tSjkzVWE5LUpZdjVuZ1llcmRfandVOGJla0JBSjM5VDgzaGYwX3Y2bEp0YTRWeVRsZTBIR0V3SEtJdlAyc0FKc0J1THMxOWZGYXBaZG5fUWFmN2pDYTJUV3dHZGNycnAwV2VhOWlXbWR3bmQ4UFBPcmtlbDd5R29QNjdkczktQ0gtWTBhZTdnd3hpNXE2ZVhuTDh0YXdMdWQtMHBNX1hUdjQ1eVhFSzZtM1RMVWdTMEp4aHp5VzU0V3JtTVFB?oc=5",
+      "img": ""
+    },
+    "picks": {
+      "film": "《无依之地》",
+      "book": "《那不勒斯四部曲》",
+      "art": "辛迪·舍曼"
+    },
+    "sections": [
+      {
+        "cat": "社会",
+        "en_cat": "Society",
+        "items": [
+          {
+            "id": "011-1",
+            "t": "韩国女性财团启动2027性别平等社会项目征集",
+            "d": "该财团公开征集创新方案，寻找促进性别平等的新尝试，支持民间团体与个人参与社会变革。募集项目预计于2027年实施，聚焦结构性性别不公与日常实践。",
+            "body": [
+              "韩国女性财团近日宣布启动“2027性别平等社会营造项目”公开征集，面向社会广泛寻找能够推动性别平等的新尝试。征集范围包括但不限于教育、媒体、职场与社区领域，投稿者需提交具体可行的项目方案。财团表示，希望通过开放平台发现未被主流话语覆盖的性别议题与创新实践。",
+              "韩国女性财团长期致力于支持女性权益与性别平等事业，通过资助和孵化项目推动制度改善。近年韩国社会围绕性别冲突与平等立法争议不断，民间基金会的角色日益重要。此类征集通常为小额资助，但能帮助草根组织和个人启动项目，缓解资源匮乏困境。",
+              "公开征集的意义不仅在于资金支持，更在于承认性别平等需要持续的社会实验。它把改变的可能交还给普通人，而非仅依赖政府或大机构。这也反映出官方政策与民间诉求之间的落差，民间力量正在寻求自己的路径。"
+            ],
+            "why": "一个民间基金会用公开征集的方式寻找性别平等方案，说明资源与渠道仍稀缺。",
+            "en": {
+              "t": "Korean Women's Foundation launches call for gender equality projects",
+              "d": "The foundation invites public proposals for innovative initiatives to promote gender equality, supporting grassroots organizations and individuals to drive social change. Projects are expected to be implemented in 2027.",
+              "body": [
+                "The Korean Women's Foundation has announced an open call for '2027 Gender Equality Society Projects', seeking new approaches to advance gender equality. Submissions may cover education, media, workplace, and community fields, with applicants required to propose practical plans.",
+                "This call highlights the role of civil society in addressing gender inequality amid ongoing social debates. Small grants can empower grassroots initiatives that often lack stable funding and institutional support."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "더나은미래",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RbnA5dDBuOTVyamJzdEhNbWRxWU5ESEY3bWFqYl9EaWowcXMwWU93LXpxZDBHVXdFS09kSWdLQklxTmlnYXFMaVR0dVR6YXRhX3c?oc=5",
+            "region": "东亚"
+          },
+          {
+            "id": "011-2",
+            "t": "叙利亚会议呼吁共同责任以结束对妇女暴力",
+            "d": "一场聚焦妇女权益的会议在中东地区召开，与会者强调结束针对妇女的暴力需要全社会共同承担责任，并呼吁加强法律保护与社区干预。会议涉及冲突后地区妇女安全议题。",
+            "body": [
+              "中东地区近日举行一场以“结束对妇女暴力”为主题的会议，与会者包括地方组织与妇女代表。会议强调，家庭暴力、冲突性暴力与制度性歧视相互交织，需要政府、社区与民间团体共同行动。会议呼吁落实保护妇女的法律与政策。",
+              "中东多国长期受冲突影响，妇女在流离失所与安全危机中承受更高暴力风险。同时，法律体系对家庭暴力惩治不足，传统观念常将暴力归为私事。此次会议将焦点从“受害者责任”转向“共同责任”，试图改变归因方式。",
+              "共同责任框架的提出，意味着结束对妇女暴力不是妇女自身的问题，而是整个社会的义务。在冲突后重建中，妇女安全直接关系到和平与稳定的可持续性。会议成果能否转化为实际行动，仍有待观察。"
+            ],
+            "why": "一场会议明确使用“共同责任”来定义结束对妇女暴力，突破了个人归因。",
+            "en": {
+              "t": "Conference in Syria calls for shared responsibility to end violence against women",
+              "d": "Participants at a Middle East meeting emphasized that ending violence against women requires collective action from governments, communities, and civil society, with stronger legal protections.",
+              "body": [
+                "A conference in Syria focused on ending violence against women brought together local organizations and women's representatives. It stressed that domestic and conflict-related violence are interconnected and demand joint responsibility.",
+                "The framework shifts the burden from individual victims to society as a whole. In conflict-affected regions, women's safety is critical for sustainable peace, but legal enforcement remains weak."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "ANHA",
+            "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE44STVTeUdtZXY1QV9pSmgtMVRKTm1SOVpVXzNmUnVQTDYtNnZuNVVUN3BUcW5oR0RyTnA4YS1ROGN0MU9sZmc?oc=5",
+            "region": "中东"
+          }
+        ]
+      },
+      {
+        "cat": "政策与法律",
+        "en_cat": "Policy & Law",
+        "items": [
+          {
+            "id": "011-3",
+            "t": "日本作家就旧宫家养子制度提起诉讼 称构成女性歧视",
+            "d": "作家小林善范向国家索赔100万日元，主张旧宫家养子制度本质上是对女性的歧视，并质疑现行皇室继承规则排除女性皇族继承权。诉讼引发对皇室制度与性别平等的讨论。",
+            "body": [
+              "日本作家小林善范近日向法院提起诉讼，要求国家赔偿100万日元，认为旧宫家养子制度涉及血统与女性歧视。他主张应恢复女性皇族的继承权利，并批评现行制度将女性排除在皇位继承之外。案件已进入司法程序。",
+              "日本皇室典范规定皇位仅由男性继承，女性皇族婚后必须脱离皇籍。近年日本社会对女性天皇的讨论逐渐升温，但保守势力仍以传统为由反对改革。小林善范的诉讼试图通过法律途径挑战这一性别不平等的制度安排。",
+              "该诉讼若被受理，将迫使司法系统回应皇室制度中的性别歧视问题。它不仅是个人维权，更触及国家象征与性别平等的张力。在宪法保障男女平等的背景下，皇室继承规则的特殊性受到拷问。"
+            ],
+            "why": "一位男性作家为女性皇族继承权提起诉讼，挑战被默认的性别规则。",
+            "en": {
+              "t": "Japanese writer sues government over imperial succession gender bias",
+              "d": "Writer Yoshinori Kobayashi seeks 1 million yen in damages, arguing the old imperial branch adoption system discriminates against women and excludes female members from succession.",
+              "body": [
+                "Yoshinori Kobayashi has filed a lawsuit against the state, claiming the old imperial branch adoption system is discriminatory and demanding 1 million yen. He contends that female imperial members should have equal succession rights.",
+                "Japan's Imperial Household Law restricts the throne to males, and women lose royal status upon marriage. This case challenges that gender inequality through the courts, reflecting broader public debate over female emperors."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Yahoo!ニュース",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KTWFJV2F4a0cyTVV0ZnpPUmVWTkxRY0x5MEllWHRaLW9FaFB4aFJSOWtkay1Ubk9YeVdob0Z6d2dzZEFBQndxZEVYbmoxZ3VZVlMxeW1sMHNPUmxIN1dRS2xEdjdLUmZsVmlEN25hSVVCbWZaanFoUVlXVm80Y0U?oc=5",
+            "region": "东亚"
+          },
+          {
+            "id": "011-4",
+            "t": "新西兰法院裁定政府薪酬公平改革侵犯女性权利",
+            "d": "高等法院认定政府推行的薪酬公平调整方案非法损害了女性权益，特别是低薪女性主导行业的薪酬评估与补偿机制。该裁决被视为历史性胜利，要求政府重新制定公平标准。",
+            "body": [
+              "新西兰高等法院近日作出判决，确认政府在薪酬公平改革中的某些调整非法侵犯了女性权利。法院认为，政府对低薪女性主导行业的薪酬评估方法存在缺陷，导致补偿不足。该裁决具有历史意义，迫使政府重新审视相关立法。",
+              "新西兰长期存在性别薪酬差距，女性多集中于护理、教育等低薪行业。薪酬公平制度旨在通过跨行业比较，纠正女性主导行业系统性低估。然而政府此前的调整被指削弱了机制效力，引发工会和妇女组织诉讼。",
+              "法院裁决重申了同工同酬原则的宪法地位，表明薪酬公平不是可以随意缩水的政策选项。它也提醒其他国家，法律承诺若不落实为具体机制，女性仍将承受结构性不公。后续政府的执行态度是关键。"
+            ],
+            "why": "法院罕见地裁定政府薪酬政策本身违法，而非仅处理个案歧视。",
+            "en": {
+              "t": "New Zealand court rules government pay equity changes breached women's rights",
+              "d": "The High Court found the government's adjustments to pay equity legislation unlawfully harmed women, especially in female-dominated low-paid sectors. The ruling is hailed as historic.",
+              "body": [
+                "New Zealand's High Court has ruled that the government's changes to pay equity provisions unlawfully breached women's rights, particularly affecting those in female-dominated low-paid jobs. The decision requires the government to revisit its approach.",
+                "This ruling reinforces equal pay principles and challenges the tendency to weaken pay equity mechanisms. It has significant implications for how governments value work traditionally done by women."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "1News",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMHBvRmQzdXlmcTQ3OGxURXNZZ2hfRHE1RkpENENKaVRhajM4b1NEZXFkeTRLZS1YVl9lMW5VVTlxSjNJWDg1N2xBSmwwY0x6WDN6S2lPWjB6MzFLZGJxVmwteWtXa2RDU2xtZHJNV3dJSmdxMHZSYTNXbHNsOVBVOWs3SUk0RTlHNEk4bjdTT00yd21Ja2JrS2I3bVV0eXV6UVE?oc=5",
+            "region": "大洋洲"
+          },
+          {
+            "id": "011-5",
+            "t": "墨西哥农业部门称妇女土地权利仍是重大挑战",
+            "d": "墨西哥农业检察官办公室指出，农村妇女获得土地所有权与使用权的比例显著偏低，土地权利不平等阻碍女性经济独立与农业生产。机构呼吁改革土地分配与继承制度。",
+            "body": [
+              "墨西哥农业检察官办公室近日表示，保障妇女土地权利仍是农村领域的重大挑战。数据显示，女性在土地所有权和使用权中的占比远低于男性，且在继承和分配中常被排斥。官方呼吁采取措施矫正这一不平等。",
+              "在墨西哥农村，土地是生产与生计的核心资源，但传统习俗和法律实践倾向将土地传给男性。妇女即使参与农业劳动，也缺乏正式权利，难以获得贷款与技术支援。这加剧了农村贫困的女性化。",
+              "土地权利不仅关乎经济，也关乎女性在家庭与社区中的议价能力。拥有土地的女性更能抵御暴力、保障子女教育。墨西哥的挑战反映出全球南方国家普遍存在的性别与土地结构问题。"
+            ],
+            "why": "官方机构公开承认妇女土地权利不平等，并将之列为重大挑战，并不常见。",
+            "en": {
+              "t": "Mexico says women's land rights remain major challenge in agriculture",
+              "d": "The Agrarian Prosecutor's Office states that women's access to land ownership and use is significantly lower than men's, hindering economic independence. Reforms in distribution and inheritance are urged.",
+              "body": [
+                "Mexico's Agrarian Prosecutor's Office has identified women's land rights as a major challenge, noting that women hold a much smaller share of land ownership and use. Official data shows persistent exclusion in inheritance and allocation.",
+                "Land is critical for rural livelihoods, yet traditional norms favor male heirs. Without formal land rights, women face difficulties accessing credit and agricultural support, deepening feminized poverty."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "La Jornada",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdU91cXd5cDhSdnVpSll3Ni1vRVBEVUExakFOMXh6eGd5aEc0Tjh0QXg5VzhvUkNmbGUyN2hnY0NGSHVQazJSdk9IOExNS2g1VW9VSUM5LU4yakN4MHFacTFVNXJYcE85QkZTOEI1RG83WUl5YWpsU095d0xNWXR0QjJtcEU2MkhSNkpPS1J4UVl2N3pEZ25LU0Rfdl9VYzkyMXZldlM0enAtY3NDUWx0WXdKdEdyNkZOb1h0UE9BdU5BN2NFamNUTHh2TjF6VkpxNmwtMlRjODhFWUpQSWV3b2xhRF9UQ19IMjJyQ0YyRUJJaGlnMDdv?oc=5",
+            "region": "拉美"
+          }
+        ]
+      },
+      {
+        "cat": "职场平等",
+        "en_cat": "Workplace Equality",
+        "items": [
+          {
+            "id": "011-6",
+            "t": "越南宁平电力公司推动性别平等与女性职业进步",
+            "d": "该公司在运营中引入性别主流化措施，提升女性员工参与决策与技术岗位的比例，并开展专项培训与晋升支持。此举被视为国有企业推进职场平等的实践样本。",
+            "body": [
+              "越南宁平电力公司近期推出系列措施，旨在提高性别平等并促进女性员工职业发展。具体包括增加女性在技术与管理岗位的比例、提供针对性培训以及建立公平晋升机制。公司表示，将性别平等纳入企业日常运营。",
+              "能源与电力行业长期以男性为主导，女性多集中在行政或后勤岗位，职业天花板明显。越南政府近年来倡导性别主流化，要求国有企业在用工和晋升中消除性别歧视。宁平电力公司的做法顺应这一政策方向。",
+              "企业层面的性别平等实践比法律条文更贴近日常，它直接改变女性员工的经济地位与职业预期。如果此类措施能持续并推广，可能带动整个行业的文化转变，让更多女性进入技术核心领域。"
+            ],
+            "why": "一家电力公司主动推进性别平等，在男性主导行业里显得反常。",
+            "en": {
+              "t": "Vietnam's Ninh Binh Power Company promotes gender equality",
+              "d": "The company implements gender mainstreaming measures to increase women's representation in technical and managerial roles, offering training and fair promotion opportunities.",
+              "body": [
+                "Ninh Binh Power Company in Vietnam has introduced measures to advance gender equality and women's career growth, focusing on technical and management positions. It provides targeted training and equitable promotion pathways.",
+                "The energy sector has long been male-dominated. By embedding gender equality into operations, this state-owned enterprise aligns with national policies and challenges occupational segregation in a traditionally masculine industry."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "Vietnam.vn",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRktjY3NlU1RkY2xfYnc3cHZUcEZsVVhnWTU1RU04d3JiMWt6TUZmdnR0ZkdabTFSQjZYejNhNDJPZHk4LUNsX1R4VzZTdllkMW9ybmhtM1lLWEhaTU02dmk4b2ZTZm9VdEQ0bTdmTG02TXdrNjUtSVg4bDYzY1RSSlhYcW9CdmpucVVIYUU3OFBKMzVxR28wbEFmU1ZNMGVtZmVfazluQmRpYkhNdFN2M3A3VQ?oc=5",
+            "region": "东南亚"
+          },
+          {
+            "id": "011-7",
+            "t": "澳大利亚性别薪酬差距首次降至20%以下",
+            "d": "最新数据显示澳大利亚全国性别薪酬差距降至20%以下，创历史新低。改善主要来自低薪女性行业薪酬调整与政策推进，但女性仍比男性平均收入低近两成，结构性差距犹存。",
+            "body": [
+              "澳大利亚统计局公布的最新数据显示，全国性别薪酬差距首次降至20%以下，这是自记录以来的最低水平。性别薪酬差距衡量男女全职平均周薪的差异，下降意味着女性相对收入有所改善。",
+              "推动差距缩小的因素包括低薪女性主导行业的薪酬调整、提高最低工资以及企业薪酬透明化措施。不过，行业性别隔离依然严重，女性在兼职和临时岗位中占比过高，抵消了部分进步。",
+              "突破20%的心理关口具有象征意义，但距离真正同工同酬仍有很长的路。薪酬差距不仅是数字，它累积成女性一生的收入劣势，影响退休储蓄与经济安全。持续的政策关注不可或缺。"
+            ],
+            "why": "首次跌破20%看似进步，但女性仍平均少拿近五分之一的收入。",
+            "en": {
+              "t": "Australia's gender pay gap drops below 20% for first time",
+              "d": "New data shows Australia's gender pay gap fell below 20 percent for the first time, aided by pay adjustments in female-dominated low-paid sectors, though structural gaps remain.",
+              "body": [
+                "Australia's national gender pay gap has dropped below 20 percent for the first time on record, according to official statistics. The improvement reflects pay rises in low-paid female-dominated industries and minimum wage increases.",
+                "Despite this milestone, occupational segregation and overrepresentation of women in part-time roles continue to drive the gap. Continued policy efforts are needed to address long-term income inequality."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "The West Australian",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTExlb1VJZjJheTlCaUVsdDZWV3pYaWoyaW9rdXRTZUNkN2c5Y0FZNVpRbmJjNlB6Vk9td0VSVzRJaU11MnNrOFlOR2d1Z1VVMnZ3ZjhZSDNvRUt6cC1aRTB6OU1sQWxMRm42TUZpbE5xWm1GQUtHbC04T0FjSGFMek01Q190ZGZRYnRtRXVRMmlyS1REOWVzV3FMQXoyak9QMjA2RWJpaGNCYkxZcVJ1eFd3ZWlpNWl5YUViSVM4bm1SZkx6WVBQUXNrLVlfenhLakc1QWh3RWRZWjdxQmtGY0M4N3h3VzFyV3RJdFpoQTBsU0JYNF92MTVLSmc?oc=5",
+            "region": "大洋洲"
+          }
+        ]
+      },
+      {
+        "cat": "科技与公益",
+        "en_cat": "Tech & Philanthropy",
+        "items": [
+          {
+            "id": "011-8",
+            "t": "巴西政府发起保护数字环境中女性安全的运动",
+            "d": "巴西政府启动专项运动，旨在防范网络暴力、未经同意传播私密影像与数字跟踪等侵害女性行为。运动将通过宣传、举报渠道与法律支持，提升女性在数字空间的安全感。",
+            "body": [
+              "巴西政府近日发起一项全国性运动，重点保护女性在数字环境中的安全。运动针对网络骚扰、仇恨言论、未经同意散布私密影像及跟踪等行为，提供举报指引与法律援助。官方表示，数字暴力同样构成对女性权利的侵犯。",
+              "随着社交媒体普及，针对女性的网络暴力日益严重，巴西女性常成为攻击目标。现行法律虽有处罚条款，但执行滞后，受害者往往面临二次伤害。新运动试图通过公共教育和技术手段降低风险。",
+              "数字空间并非法外之地，对女性的网络暴力会延伸至现实生活，造成心理与人身安全威胁。政府行动表明，保护女性权益必须适应技术变迁，同时需要平台、司法与社会协同应对。"
+            ],
+            "why": "政府专门针对数字暴力发起运动，说明线上侵害已被视为公共安全问题。",
+            "en": {
+              "t": "Brazil launches campaign to protect women in digital spaces",
+              "d": "The Brazilian government has started a national campaign to combat online violence against women, including harassment, non-consensual image sharing, and digital stalking.",
+              "body": [
+                "Brazil's government launched a campaign to protect women in digital environments, addressing online harassment, hate speech, and unauthorized sharing of intimate images. It includes reporting channels and legal support.",
+                "Digital violence has become a major threat to women's safety. This initiative recognizes that online abuse is a form of gender-based violence requiring coordinated action from state, platforms, and civil society."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "Agência Brasil",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXd1Z2hwaWZCWlRzamVkZ0ZzMTRUX0N6Y1dzZGg2REd4TGh2TnJYNHlOazFkV3VuaDdKYWl4ajlYVE1CcGlfcWR0a3lZNENvNnR3S0g3SnRoSnU2QWdjaHRnZjJKOWY1dGU3d21lUDR6MHE1b05HRjdlR2RNQWNrTk9mdzkwM3dvY1VmaGtudWlhQmJnaE1mYXdvXzdRc1prNlRzWWhqekpMX1pYUEdPWURmYWsxV2M1M3MxamNXaVZMZEpUa0E?oc=5",
+            "region": "拉美"
+          }
+        ]
+      },
+      {
+        "cat": "文化",
+        "en_cat": "Culture",
+        "items": [
+          {
+            "id": "011-9",
+            "t": "阿富汗女性通过议会大厦外艺术展呈现塔利班统治下的现实",
+            "d": "阿富汗妇女与女孩在议会大厦外举办艺术展示，以绘画、摄影等形式表达塔利班统治下的生活经历，揭露系统性歧视与性别隔离。活动由国际特赦组织支持，呼吁国际社会关注。",
+            "body": [
+              "阿富汗妇女与女孩近日在议会大厦外举办艺术展示，通过绘画、摄影和装置等形式，呈现塔利班统治下的真实生活。作品内容涉及教育限制、行动自由受限与家庭暴力等议题，直接呈现她们的日常困境。活动由国际特赦组织支持。",
+              "自塔利班重新掌权以来，阿富汗女性被系统性排除在公共生活之外：中学教育被禁止，工作机会大幅减少，外出需男性陪同。艺术成为她们发声的少数渠道之一，既能绕过封锁，又能触动国际受众。",
+              "这场展览将阿富汗女性的处境从新闻标题带到公共空间，迫使观众面对具体的人与故事。它也挑战了“受害者无声”的刻板印象，展示女性的主体性与创造力。国际社会的回应将影响未来的支持力度。"
+            ],
+            "why": "阿富汗女性用艺术在议会外亮相，把被禁止的声音变成可见的图像。",
+            "en": {
+              "t": "Afghan women use art outside parliament to show life under Taliban rule",
+              "d": "Afghan women and girls held an art display outside parliament, using paintings and photos to reveal daily realities of systemic discrimination and gender apartheid under Taliban rule.",
+              "body": [
+                "Afghan women and girls organized an art exhibition outside the parliament building, showcasing works that depict restricted education, limited mobility, and domestic violence under Taliban rule. Amnesty International Australia supported the event.",
+                "Art has become one of the few available channels for Afghan women to speak out. The exhibition brings their individual stories into the public sphere, pushing back against the erasure of women's agency."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Amnesty International Australia",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZk9UWHpyMjRicFZsS01ud0ZpekRTbTdfbmsyRUZTMWNVMGN4cndWVkFsS0E1djhPN2laSlJuQ3dVLU5OeVdMUm5qMm9NbmFGS3pOOE9jdV9zSDB6MWFVUHdPNXhiRmZvM0RtRjIyQ3pUMzdPX2l1N1NUbnRoel9RR0pHa2RHQi1sM01zaEpGSGhrQi1HeUNqenhvYXBpUHJTeUxQVFd5aTgyMV9QQWVibWhmbmpwSE5iZHRQTmwyQTA5VDR6Q2p1WDNB?oc=5",
+            "region": "南亚"
+          },
+          {
+            "id": "011-10",
+            "t": "波特兰揭幕纪念十位妇女参政论者的壁画",
+            "d": "美国波特兰市揭幕一幅公共壁画，纪念十位为女性投票权斗争的先驱。壁画位于公共场所，旨在让公众记住女性参政运动历史，并激励当代性别平等行动。",
+            "body": [
+              "美国波特兰市近日揭幕一幅大型壁画，纪念十位在妇女参政运动中作出贡献的女性。壁画描绘了这些活动家的肖像与标语，安装在城市公共空间，向路人展示争取女性投票权的历史。",
+              "美国妇女在1920年获得宪法保障的投票权，但运动历经数十年，许多有色人种女性直到更晚才真正享有此权利。波特兰壁画的十位人物来自不同背景，反映了运动的多元性。此类公共艺术常被用作历史教育工具。",
+              "壁画不仅是纪念，也是对当下的提醒：投票权并非天然赋予，而是抗争结果。在部分国家与地区，女性仍无法平等参与政治。公共艺术让历史走进日常，激发对民主与平等的持续讨论。"
+            ],
+            "why": "壁画选在公共场所，让被历史课本简化处理的女性抗争变得可见。",
+            "en": {
+              "t": "Portland unveils mural honoring ten suffrage women",
+              "d": "A public mural in Portland, USA, commemorates ten women who fought for women's voting rights, bringing their stories into everyday public space.",
+              "body": [
+                "Portland has unveiled a large mural honoring ten women who played key roles in the suffrage movement. The artwork features their portraits and slogans, placed in a public space for passersby.",
+                "The mural reminds viewers that voting rights were hard-won and that the movement was diverse, though many contributions remain underrepresented. Public art serves as a living history lesson."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Wisevoter",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkZwZWR4RzhEYlNiMkVlbkZNRF9jbDNNOTExZUx3WGNodWdkandhNnBaa0NiaTFoeU9DejFUbzhUVFdiSnRRLXBZVWxxUlg4WmQtZjhtbmYtRUR4MmhyUW5NY3ZoWEMyU3I3TVpnVzFocHlTemZIMDJxS01hdzJ1QWJOZGMzeGJoOWRQZ2NLTzJ6aElxSWdmWW50cmtYMjg?oc=5",
+            "region": "北美"
+          }
+        ]
+      }
+    ]
   },
-  "sections": [
-    {
-      "cat": "国际",
-      "en_cat": "International",
-      "items": [
-        {
-          "id": "013-1",
-          "t": "最新报告：按当前速度全球性别平等还需171年",
-          "d": "一份全球性别差距报告显示，按照目前趋势，实现全面性别平等需要171年。报告覆盖教育、健康、经济参与和政治赋权等领域。",
-          "body": [
-            "一份全球性别差距报告显示，如果保持当前趋势，全球范围内消除性别差距需要171年。该报告综合教育、健康、经济参与和政治赋权等指标，显示多个领域进展缓慢甚至倒退。",
-            "经济参与和政治赋权仍是最大短板。疫情、冲突和气候变化对女性的影响不成比例，进一步拉大了差距。报告指出，仅靠时间推移无法自动实现平等，需要针对性的法律和预算投入。",
-            "171年是一个令人警醒的数字，它提醒我们性别平等不是理所当然的进步方向。若缺乏持续压力和制度变革，今天取得的成果也可能被逆转。每个人都应看到自己与这个遥远年份之间的距离。"
-          ],
-          "why": "171年意味着今天出生的女孩可能几代人都看不到完全平等，这打破了缓慢进步终会抵达的幻觉。",
-          "en": {
-            "t": "Global gender equality 171 years away at current pace, report says",
-            "d": "A global report estimates it will take 171 years to close gender gaps without accelerated action.",
-            "body": [
-              "A global gender gap report finds that at the current pace, achieving full gender equality will take 171 years. Economic participation and political empowerment are the slowest areas.",
-              "The report warns that crises disproportionately affect women and that deliberate policy changes and investment are needed to accelerate progress."
-            ]
-          },
-          "img": "assets/img/podium.png",
-          "src": "Sri Lanka Guardian",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FTFhoWjIxRGVWUjhCSXJZYkFfOHlkWFN5WFQ4Tmlxc3V3VUV1T0ZtcXpRSnhldmNwd3JIajdWM1h4c1hvdThGdjN5RTdCNHdNbnNvcmVHaEhHZXZZNEd4UndPc3hqb1NkaVp2VExNSFFyTk00c2c?oc=5",
-          "region": "全球"
-        }
-      ]
+  {
+    "id": "010",
+    "date": "2026-11-13",
+    "period": "2026.11.09 – 2026.11.15",
+    "title": "全球女性权益周报：政策突破、健康风险与基层反抗",
+    "summary": "本期聚焦匈牙利批准《伊斯坦布尔公约》、英国年轻群体暴力风险评估、美国女性长途行走，以及非洲、东南亚、中东等地的性别平等行动，呈现制度推进与日常挑战并存的复杂图景。",
+    "en": {
+      "title": "Global Gender Equality Digest: Policy Progress, Health Risks, and Grassroots Resistance",
+      "summary": "This week covers Hungary's move to ratify the Istanbul Convention, a UK risk assessment on violence against young people, a women's rights walk in the US, and gender equality actions across Africa, Southeast Asia, and the Middle East."
     },
-    {
-      "cat": "政策与法律",
-      "en_cat": "Policy & Law",
-      "items": [
-        {
-          "id": "013-2",
-          "t": "神户地方法院认定酒店拒绝在日女性住宿构成歧视并达成和解",
-          "d": "日本神户地方法院就一家酒店拒绝在日女性住宿一案作出歧视认定，双方达成和解。该案引发对日常歧视与司法救济的关注。",
-          "body": [
-            "日本神户地方法院近日认定一家酒店以“安全考虑”为由拒绝在日女性住宿的行为构成歧视，并促成原告与酒店方面达成和解。案件源于一名在日女性通过网络预订房间后被酒店单方面取消，理由涉及国籍与性别。法院认为该做法缺乏合理依据，违反了平等对待原则。",
-            "在日外国女性长期面临租房、住宿等领域的隐性排斥。日本虽有反歧视相关法律，但住宿设施作为公共场所的平等准入标准仍不明确。此案中，原告并未要求高额赔偿，而是希望以司法确认方式推动行业正视偏见。法院的认定虽非判例，但传递出法律不纵容基于身份差异的拒绝服务行为。",
-            "此案的意义在于将日常生活中的歧视置于法律框架下审视。它提醒公众，歧视往往以“安全”“卫生”等借口出现，却对边缘群体造成真实伤害。若司法机关能够持续回应此类个案，将有助于形成更明确的平等规范，促使服务业者改进内部审核与员工培训。"
-          ],
-          "why": "原本以为酒店拒绝住宿是个案，但法院明确认定为歧视，显示日常排斥有了司法定性。",
-          "en": {
-            "t": "Kobe court finds hotel refusal to host resident woman discriminatory, settlement reached",
-            "d": "A Japanese court ruled that a hotel discriminated against a resident woman by cancelling her booking, and the parties agreed to a settlement.",
-            "body": [
-              "A district court in Kobe, Japan, found that a hotel discriminated against a woman of foreign descent by cancelling her reservation, citing 'safety concerns.' The court ruled the cancellation lacked reasonable grounds and violated the principle of equal treatment. The parties reached a settlement.",
-              "The case highlights the everyday barriers faced by foreign-born women in Japan, where housing and accommodation discrimination remains under-addressed. The ruling may encourage stronger enforcement of anti-discrimination norms in the hospitality sector."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDODMxcjM3dm9ZNExzeGZteExEZnF0TFNfeFlOc3lSV2xQUzFsVldXSUhLTThZZVdLNF9BV3NMNmRnZzZoZTZucXBpZ3RQTHJGcWVXMWZIRnJtSVIzQWJYZHh1UWREV3dyTUJZc092UWNWUHJucmxWbkxXWjFOaGs?oc=5",
-          "region": "东亚"
-        },
-        {
-          "id": "013-3",
-          "t": "英国多塞特警方从内部着手应对针对女性暴力",
-          "d": "英国多塞特郡警方启动内部改革，处理警务系统中的性别暴力问题，以更好回应针对妇女和女孩的犯罪。",
-          "body": [
-            "英国多塞特郡警方宣布一项内部行动计划，旨在应对警察队伍中存在的针对妇女和女孩的暴力行为。该计划包括加强投诉机制、培训警员识别受害者，以及审查涉及家庭暴力的案件处理流程。",
-            "英国警方长期面临信任危机，多起案件显示警员自身卷入性别暴力或对受害者报案处理不当。多塞特郡的举措借鉴了全国性审查建议，试图从组织文化上消除性别偏见，重建公众信任。",
-            "警务机构内部的性别暴力不仅损害执法公正，也影响外部受害者报警意愿。这一尝试的意义在于承认权力机构本身可能是问题的一部分，并开始系统性地纠正，而非仅做表面承诺。"
-          ],
-          "why": "通常警方是打击暴力的角色，但这里警方承认自身内部也存在问题，这种翻转值得关注。",
-          "en": {
-            "t": "Dorset Police tackle violence against women from within",
-            "d": "The force is reforming internal procedures to address gender-based violence and rebuild trust.",
-            "body": [
-              "Dorset Police in England has launched an internal initiative to address violence against women and girls, including improved complaint mechanisms and officer training. The plan follows national scrutiny of police handling of gender-based violence.",
-              "The force faces a crisis of public trust after incidents involving officers. This reform aims to change organizational culture and ensure victims are treated seriously."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Bournemouth Echo",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2xLZEtjbkx1NHYyMkk1OWJuNHNvLXZObTg2MmhoRFNBbUp5SDctWUVuRlNkRm1CZVdEYXE3YjVrQzZ3VW5iTDhKTDhZdFJMdGZmNEtQSllvdHVPQmtHM0xDWHFvdk50Y3NWbFBfdU9rMEt6V2liLU93c1p1XzZjaHNTNkhRcWhNUTRTd0NjbHdHT3lOakJ2bUpXUDU1U3VmdDNBVg?oc=5",
-          "region": "欧洲"
-        },
-        {
-          "id": "013-4",
-          "t": "西班牙极右翼接近掌权，女性选民能否再次帮助执政党？",
-          "d": "西班牙极右翼政党支持率上升，分析称女性选民的投票倾向可能影响选举结果，成为执政党能否继续执政的关键。",
-          "body": [
-            "随着西班牙极右翼政党在民调中支持率上升，其进入政府的可能性增加。舆论关注女性选民是否会像以往选举那样，倾向于支持中左翼政党，从而阻止极右翼获得执政权。",
-            "西班牙极右翼在性别议题上持保守立场，反对全面堕胎权、削减性别暴力保护预算。与此同时，执政的社会党政府近年来推动多项女性权益立法，包括月经假和更严格的同意法律。女性选民因此可能成为关键力量。",
-            "女性作为独立政治力量的角色日益凸显，但性别并非唯一决定因素。经济、移民等问题同样影响投票选择。该事件提醒人们，女性不是铁板一块，但争取女性支持确实是遏制极右翼的重要策略之一。"
-          ],
-          "why": "极右翼崛起通常伴随性别议题倒退，西班牙选举因此成为观察女性政治影响力的窗口。",
-          "en": {
-            "t": "Spain's far right on cusp of power; can women voters rescue Sanchez?",
-            "d": "As far-right support grows, analysts debate whether women's votes will again block a right-wing government.",
-            "body": [
-              "Spain's far-right party is gaining momentum, and its entry into government could threaten recent gender equality advances. Women voters, who have previously leaned toward the ruling Socialists, are seen as crucial.",
-              "The far right opposes abortion rights and has questioned gender violence protections. The government's feminist agenda may mobilize women to vote against the far right, but economic concerns also shape outcomes."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOEI5dDliOWRtN3ROTjVLTEs1TDBYRHJRVUdlMzl5V3IxQ2RrYkpZNlh2Ykg1bEpwNnl2ODI4QW5zTDZ6MHp1WXBXZHBScG9QT0NkWFdrYU5qTldQTTlhVmtmRDYyck5GVi1DVFBPYWZlQXhLM3dLekcxbUNobUdJd0lUZ0xHMVI1VnlyZjZCcjFHejY3b2tNYkNoeklZaHc5RzdjbTBYM0s2cWtFNDc5YU9MeEo?oc=5",
-          "region": "欧洲"
-        },
-        {
-          "id": "013-5",
-          "t": "BBC：塔利班未禁女性名字，但女性在公共领域仍在被抹去",
-          "d": "BBC报道指出，塔利班并未正式禁止使用女性名字，但一系列限制措施正在从公共生活中抹去女性存在。",
-          "body": [
-            "BBC近日报道，关于塔利班禁止使用女性名字的说法并不准确。塔利班没有发布这样的正式法令。然而，女性名字在许多公共场合和官方文件中被避免提及，形成事实上的隐去。",
-            "自塔利班重新掌权以来，阿富汗女性被禁止接受中学教育、进入大多数工作场所，并须遵守严格着装和出行限制。名字的消失是这些限制的延伸，它试图将女性完全排除在公共生活之外。",
-            "区分“没有禁令”与“实际抹除”很重要。前者可能被用来淡化压制，后者才是女性日常经历的现实。国际社会需警惕语言游戏，关注系统性性别隔离的实质。"
-          ],
-          "why": "“未禁止”与“实际消失”之间的差距，暴露了用法律文本掩盖系统性压迫的话术。",
-          "en": {
-            "t": "Taliban didn't ban women's names, but erasure is real, BBC explains",
-            "d": "While no formal decree bans women's names, public usage has dwindled under Taliban restrictions.",
-            "body": [
-              "BBC reports that the Taliban has not issued a formal ban on women's names. However, in practice, women's names are increasingly avoided in public and official contexts.",
-              "This reflects broader restrictions that exclude women from education, work, and public space, effectively erasing them from social life."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DcGoySmswQ1FEb25XUmFHTGk5cGZJNTZMczBjT3VtSUQ1ZGttN1AzNWhKOHNyVUtTcXdvZXJKai0ybWcyTDZ0azhaTU1rY1BrVkNmdkZ2LVhCOGM?oc=5",
-          "region": "南亚"
-        },
-        {
-          "id": "013-6",
-          "t": "摩洛哥加强协调以完善妇女保护机制",
-          "d": "摩洛哥采取措施加强多部门协调，以改善对妇女的保护，涉及反暴力和法律援助等方面。",
-          "body": [
-            "摩洛哥有关部门正在加强跨部门协调，以提升妇女保护工作的效率。新举措包括整合警察、司法、社会服务和医疗资源，为遭受暴力的妇女提供一站式支持。",
-            "摩洛哥近年来通过法律改革强化性别平等，例如修订家庭法和反暴力法。然而，服务碎片化、基层执行不力等问题依然突出。协调机制的建立旨在弥补制度缝隙，确保法律落地。",
-            "妇女保护不能仅靠单部法律，需要整个支持系统的有效运转。摩洛哥的尝试为其他中东和北非国家提供了参考，也表明制度化协作是消除性别暴力的关键环节。"
-          ],
-          "why": "法律存在不等于保护到位，摩洛哥抓的是部门协调这个常被忽视的执行环节。",
-          "en": {
-            "t": "Morocco steps up coordination to protect women",
-            "d": "The country is integrating services across sectors to improve support for women facing violence.",
-            "body": [
-              "Morocco is strengthening coordination among police, justice, social services, and health systems to better protect women from violence. A one-stop support model is being developed.",
-              "Recent legal reforms have advanced gender equality, but implementation gaps remain. The coordinated approach aims to ensure laws are enforced and survivors receive timely help."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "The Arab Weekly",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbG5ROV93QnN3VlRmODJxaTMwNWt0RjJkb0RHZFA5V250aTFqcXpuNGt2clF4YlJ3ZV9XdkZuMmdya2p2SDUxRFlCa0VBVmphcm5KWFJfQ2cxS2E5bHpJT20xbEhDdEp1b0hfSzZBN2pldUFQV0JsaHA0Y3Yxb1RiSA?oc=5",
-          "region": "非洲"
-        }
-      ]
+    "img": "assets/img/womens-rights.png",
+    "watch": {
+      "name": "Marcela Lagarde",
+      "name_en": "Marcela Lagarde",
+      "role": "女性主义学者/行动者",
+      "role_en": "Feminist scholar and activist",
+      "region": "拉美",
+      "why": "她长期参与墨西哥女性主义运动，推动将杀害女性纳入刑法，并提出“女性杀害”概念，使性别暴力获得法律命名，影响拉美多国立法与公共讨论。",
+      "why_en": "She has long worked in Mexico's feminist movement, helping to criminalize femicide and giving legal language to gender-based killings.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSzItTXYzNHczVm5WMFBhM3BvTWlwRzVwY0MxdU5weUVaaS01UDhoS1ZYUjluZFpOdDU2RlYxMTNFVU1sei1XYlJyZG1oZ2I5SGJGR3JJSTZON3huMEc0OW1VZmN6WnhzcXo3S3pEZXdGcnRlMnNNVG54b1hyc1hXeE9pMEo3cUVEd0luZnUzeFMwanFTaTBYRjF1OTRRSC0wdWh0WkNzTHdSNm1ZTzZLUnJjM3dzZWEzV1pV?oc=5",
+      "img": ""
     },
-    {
-      "cat": "健康与权益",
-      "en_cat": "Health & Rights",
-      "items": [
-        {
-          "id": "013-7",
-          "t": "肯尼亚巴林戈郡启动卫生巾计划应对经期贫困",
-          "d": "肯尼亚巴林戈郡推出卫生巾供应计划，以解决经期贫困问题并保护女童受教育权利，减少因月经导致的缺课。",
-          "body": [
-            "肯尼亚巴林戈郡政府启动一项卫生巾供应计划，旨在为当地女学生提供免费或低价的经期用品。计划同时包含月经健康教育，以减少因经期贫困造成的缺课和辍学现象。",
-            "在撒哈拉以南非洲，许多女孩因买不起卫生用品而在月经期间无法上学，甚至被迫使用不卫生的替代品，导致感染风险。巴林戈郡的举措响应了国家层面对经期健康管理的重视，也尝试打破围绕月经的禁忌。",
-            "该计划的意义在于将经期贫困纳入公共卫生和教育公平框架。它不仅提供物质支持，更通过教育改变社区对月经的负面认知，帮助女孩持续就学，从而改善她们的长期发展机会。"
-          ],
-          "why": "经期贫困很少进入公共政策议程，一个郡级计划直接回应了女童无法上学的具体障碍。",
-          "en": {
-            "t": "Baringo County launches sanitary pad initiative to tackle period poverty",
-            "d": "The program distributes menstrual products and provides education to keep girls in school.",
-            "body": [
-              "Baringo County in Kenya has launched a sanitary pad initiative to address period poverty among schoolgirls. The program provides menstrual products and hygiene education to reduce absenteeism and dropout rates.",
-              "Period poverty remains a major barrier to girls' education in sub-Saharan Africa, where many cannot afford sanitary products. The initiative seeks to normalize menstruation and improve health outcomes."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "Education News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUktkYk14NG1LRDQwMmFwb3J2N3VfQ2pyYjA5WTlOU1FtekpVS29zcnNXeFZlWUlLNUFJSG8tazAxWW8xSmZRUjV5ZTFvdTBsTGJ2NndGSERIWTJucm5KaHU3WjFBbDk3ZFg4M0tocjNTOW1pN0lGbXJfYm1mc2owcnM2b3gteE1UNldSby1yVXN4ODcyUktPank3TUZ2a1VtSjljcWRNN0VtdENVckJBaWhKTjdkVmM?oc=5",
-          "region": "非洲"
-        }
-      ]
+    "picks": {
+      "film": "正发生",
+      "book": "使女的故事",
+      "art": "乔治亚·欧姬芙"
     },
-    {
-      "cat": "社会",
-      "en_cat": "Society",
-      "items": [
-        {
-          "id": "013-8",
-          "t": "埃及全国妇女委员会持续推进16天反性别暴力运动",
-          "d": "埃及全国妇女委员会在各省继续开展“反对暴力侵害妇女16天行动”系列活动，以提高公众意识并推动保护机制建设。",
-          "body": [
-            "埃及全国妇女委员会正在全国各省开展反对性别暴力的16天行动，活动包括社区宣讲、法律咨询和媒体宣传。该运动与国际社会同步，旨在引起公众对家庭暴力、性骚扰等问题的关注，并鼓励受害者寻求帮助。",
-            "埃及近年来多次修订法律以加强对妇女的保护，例如将性骚扰定为犯罪、加重婚内暴力处罚。然而，执法与社会观念仍存在差距，许多妇女因害怕污名化而不愿报案。16天行动试图通过基层动员减少这种沉默文化。",
-            "此类运动的意义不仅在于短期曝光，更在于推动制度性改变。通过持续、系统的公共教育，国家机构能逐步建立对性别暴力零容忍的社会共识，并促使执法部门更积极介入。"
-          ],
-          "why": "16天运动不是临时作秀，而是连续多年推进，说明国家层面对性别暴力的持续投入。",
-          "en": {
-            "t": "Egypt's National Council for Women continues 16-day anti-gender violence campaign",
-            "d": "The campaign across governorates includes community outreach, legal aid, and media awareness to combat violence against women.",
+    "sections": [
+      {
+        "cat": "政策与法律",
+        "en_cat": "Policy & Law",
+        "items": [
+          {
+            "id": "010-1",
+            "t": "匈牙利将批准《伊斯坦布尔公约》打击对女性暴力",
+            "d": "匈牙利政府宣布将批准欧洲委员会《伊斯坦布尔公约》，该公约旨在预防和打击暴力侵害妇女和家庭暴力，此前匈牙利曾长期拒绝。",
             "body": [
-              "Egypt's National Council for Women is running a 16-day campaign against gender-based violence across governorates. Activities include community education, legal clinics, and media campaigns to encourage reporting and support survivors.",
-              "Despite legal reforms criminalizing sexual harassment and domestic violence, social stigma and inconsistent enforcement remain major barriers. The campaign aims to shift public attitudes and strengthen protection systems."
-            ]
+              "匈牙利政府近日表示将批准《伊斯坦布尔公约》，这是欧洲委员会为预防和打击暴力侵害妇女及家庭暴力制定的法律文书。此举意味着该国将接受公约设定的预防、保护、起诉和协调政策框架。",
+              "此前匈牙利是少数尚未批准该公约的欧盟成员国之一，国内保守派曾以“破坏传统家庭价值观”为由反对。公约要求缔约国建立庇护所、强奸危机中心和免费热线等服务，并推动警察与司法系统改革。",
+              "批准公约将有助于把性别暴力纳入匈牙利法律优先事项，但执行效果仍取决于资源投入与政治意愿。舆论认为这是回应欧洲压力与国内妇女运动的结果，能否真正改善受害者处境有待观察。"
+            ],
+            "why": "匈牙利曾是欧盟中拒绝《伊斯坦布尔公约》的少数国家，此次转向出人意料。",
+            "en": {
+              "t": "Hungary to Ratify Istanbul Convention Against Violence Toward Women",
+              "d": "Hungary has announced it will ratify the Council of Europe's Istanbul Convention on preventing and combating violence against women and domestic violence. The move follows years of resistance.",
+              "body": [
+                "Hungary's government said it would ratify the Istanbul Convention, a legal instrument designed to prevent violence against women and domestic violence, and to hold states accountable for protection and prosecution.",
+                "The decision marks a reversal after years of conservative opposition. Implementation will require funding for shelters, hotlines, and law enforcement training; rights groups urge attention to enforcement beyond formal approval."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "franceinfo",
+            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcW15d2dobGxfTXJfRUpRTzdvY1ZtTDR2cFNvZGhlSHVNdWEwU3pVcGtpb3FnSjJMNDJtWXZBSUFVS0MtaWFETUIwdVA1el95Z2xNc3pnRWcxYkRHTW8wLVFINE83X2hYa0hiNE9WLTZxaHdGM1VOT0FUcjk4cTZkcW5yTWRCckFvd012TV9mc01vRGN0QnVSV2VBR3FFcTViLXFHSXVUUGFCOEVidXNmRm9Sb0tkeXk5d1JRVlhfM00ydG5OTG1Kek9EN1RMTjM5QVVra2JEMkVESWVOb1VTTXlDejVrM0xUWExibkV0a0lmMFU?oc=5",
+            "region": "欧洲"
           },
-          "img": "assets/img/women-power.png",
-          "src": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPSFpvbDcxNmhyVHBpa1JMZkVSNXREN0dtV3QxWk5pY2RwYzFqd1FIRDVjdTlHWGo4cGtJb0tlc01BZzM3Mkl3aG8xd21WSWNwbWVOcXZ3eWlPcVRyNUwzQU9ienBoanpFalBnMWM2Mktxa0xFZW14RFowNWctbGpOX3pYUk8xRnhPaDczQmlDb3lXT0p2M2xNMTdSQUVpc0ZuaGtBelc4S3UyWGZjLVNoR245b1MxTW5rT2ltU010ZHRBUzEtR2FUcUZxay1CSXZjRlVDdjY0OEgweTJFb3FwSF9JVzJlUFFkQWhrd2hsRGo1VlBZLTY2WENkazFHYnkyR0lUbzc1UXB6QVl6WDV5RGFMbHAzTGxMRG5FUUlvR0NGN3d4M2Z6cU1yQ3M0SHlBLTJRNnllOS1TTzBZRGFKSmFYWDdyUG1oRnFBR2pURXJFT0lDX1NkX09RS0ExOGpiV0VlZzZZdEFDalZNclhaMTZUWDVvY01HQzhnaWZYaUdpaEhuN0VURVcwSEI5Z21HN3RNOHZQVHhKMjB4V25HSU1WQmk3R19VZW1FQ3ktLTF4STZYRlVMTmdrX1ZLci1qZU9CdWFSU1BFZy1RaUFfM3dSeG9OdmN6cFlTMFBzbWhETzdHdXZuWkg3XzZ4SE1G0gHrA0FVX3lxTE9iSmctMlBFZW9Da2w3ZlR5bU5NXzBzZ08yT2l4TDlobFVsYWpwOGJsbVB0NF9rMzZOSXpzMUN0WUlZOTFBX1FpU2Q2UUxsb0tVZS01SEpFaVcxYXVIVG95Z1dERjB5Q3dwYXE1WmpKVjFxX2RSRGNTa3BaM19lcVNod1Nxc2dBaXJHUXFqRkoxTjN2ZjNLV3JqNGI1X3BYaXlBWjV5R2xYVXpWbGFZbzg3dzhDWU55c09CR3dEYUZPczBiREFVcHFMSE9tZm0zMW41eXFtaGNlMHJ3SWpzQUd3WTJuTlA5c2hweUVVTGhBMWt3czNvclNPRnRKdEt1S1JWU1dGQnVRLS1Jc18xNDM5OWFfVkh4b3dVV3lRQlFTR01mNC1ra3FLb21VdUxNMk5jYzN5eFlGLWRoOXd3VURHQ2ZpTzdlVTM3aFhsdDV0ZEZNMF9ESzl5eW9Oc25TRmlkY0lOZFJoTFF3RzM5Vk4wa0hvOXlBdXJHSDFsMGRzR2VBVlFOeURHaHF5dzd4SEVQa1EtZXBoQjd1QWZCNGg3NDliM180UHQ4RmQ5by1nN2tqcWM4amt3WThWLW1wR050R0VGUWVZaDY2OVlRMFU2RXYzQ3R2dE4zQTNlZkc4NGdKSW5mYmpGSmxn?oc=5",
-          "region": "中东"
-        },
-        {
-          "id": "013-9",
-          "t": "印度媒体：女性为何在家庭的悲伤叙事中缺席？",
-          "d": "印度媒体刊文反思，在家族哀悼和纪念活动中，女性的名字与贡献常被忽略，折射出性别不平等的深层文化。",
-          "body": [
-            "印度快报刊登一篇评论文章，作者观察到在自己的家族悲伤记忆中，女性的名字和故事往往不被提及。无论是讣告、纪念仪式还是口头叙事，女性似乎消失在家庭的历史里。",
-            "这种现象并非个案。在许多南亚家庭中，女性的社会身份依附于男性亲属，她们的生命经历不被单独记录。即使在死亡与哀悼这样的终极时刻，性别等级依然决定谁被记住、谁被遗忘。",
-            "文章引发对日常性别不平等的反思：如果女性在家族记忆中都难以留下痕迹，那么在公共历史、政治叙事中的缺席就更不意外。记住女性，是承认她们完整存在的一部分。"
-          ],
-          "why": "哀悼本应最平等，但连死亡仪式都排除女性，说明性别等级渗透到私人领域的最后角落。",
-          "en": {
-            "t": "Why are women missing from family grief? Indian essay raises question",
-            "d": "An Indian newspaper essay notes women's names and stories are often left out of mourning and memory.",
+          {
+            "id": "010-2",
+            "t": "尼日利亚女性要求土地财产政策更多参与",
+            "d": "尼日利亚女性权益组织呼吁政府在土地与财产权政策制定中增加女性代表，指出现行规则常忽视女性在农业生产和家庭资产中的实际贡献。",
             "body": [
-              "An essay in The Indian Express observes that in family grief and remembrance, women's names and contributions are frequently omitted. The author reflects on how women vanish from obituaries, rituals, and oral histories.",
-              "This absence reflects broader gender hierarchies that subordinate women's identities to male relatives. Recognizing women's lives in family memory is a step toward addressing their erasure in public history."
-            ]
+              "尼日利亚多个女性团体呼吁国家在土地与财产权利政策中给予女性更大参与空间。她们指出，现有决策过程常由男性主导，导致女性难以在土地分配、继承和登记中获得公平对待。",
+              "在尼日利亚许多地区，女性承担大部分农业生产，却因习俗和法律障碍无法拥有土地。数据显示，女性获得土地所有权的比例远低于男性，这限制了她们获取贷款和改善生计的机会。",
+              "政策制定若继续忽视女性声音，不仅加剧经济不平等，也削弱减贫与粮食安全目标。分析人士认为，提高女性在土地治理中的代表性是打破贫困循环的关键步骤。"
+            ],
+            "why": "女性承担大部分农业劳动却很少拥有土地，这是长期被忽略的统计反差。",
+            "en": {
+              "t": "Nigerian Women Demand Greater Voice in Land and Property Policy",
+              "d": "Women's groups in Nigeria are urging the government to include more women in land and property rights policy-making, saying current rules overlook women's contributions.",
+              "body": [
+                "Nigerian women's organizations are calling for greater participation in land and property policy. They argue that male-dominated decision-making often excludes women from land allocation, inheritance, and registration.",
+                "In many parts of Nigeria, women do most agricultural work but face legal and customary barriers to owning land. This limits their access to credit and economic independence, and undermines food security."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Punch Newspapers",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ25nV3BFWUtVYWVCZS05UFFFSVhmMzM1d2F6WG5xTEhIRkhjNkV5RmhJd0FCVUg0Q082UG5hcUhGNEVmN3Y3Rks1cVR3VlZPNkx3czZzVnVoemtXMUJobnVxWExDRUlJYklibjZkMTF2Wk9KRnV1dzdkQ3N0bzZCQjFaMWI?oc=5",
+            "region": "非洲"
           },
-          "img": "assets/img/women-power.png",
-          "src": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeklDMjdfRlhZczhoNUpjUUx5cFF2M1JiY3RLV0s3RUVkWEdsTjFVLXdYN0JoRWYzYVdzalVWdV9xOEQ1eWJSSlBHVUZCa1hZc2sybkxZT1hTWDBZV1RuaGZOZjJZY18wS1VHZDI0WU1RUURNU1o5Sng1Nm1CWEdqYmJOM2FzbEM2TXBiU0lWVzl3a1gwb0Rac2dXZmlIMEpvdklLYVg1Slg2ZmlfYV9pVDNudmFTUdIBvAFBVV95cUxQam5zeTVxcGFhb2dTa0lEU2pLZF9TV1hWck1LUC1xS0NQX0JYRDFwM3hUd3I1eFh6ZVl2aWFndTEyck8tQWVvdkdwbld4UzVwamozR0lNV3VRV3RXMmFsREt4eEZFVzQzb0p4VGJ1Ml94Um82WDVuRmtwM0x0V2ZpcklNc1dvYkVnQzVqcG1zUHBwZ19EbjZxc0VqcGk5bVpTVWpuOXg4YzBYZW1Yd2xfVGhlTmxfb2pybWRsNA?oc=5",
-          "region": "南亚"
-        },
-        {
-          "id": "013-10",
-          "t": "毛里塔尼亚女性活动人士持续打击性别暴力并声援受害者",
-          "d": "毛里塔尼亚女性活动人士继续开展反性别暴力行动，为受害者提供支持并呼吁法律改革，以改变社会现状。",
-          "body": [
-            "毛里塔尼亚的女性活动人士近日持续开展反对暴力侵害妇女的行动，包括为受害者提供法律咨询、心理支持，并组织社区宣传。她们还呼吁当局严格执行现有法律，并修订不完善条款。",
-            "毛里塔尼亚的性别暴力问题长期严重，童婚、家庭暴力等普遍，但报案率极低。女性活动人士填补了官方服务的空白，她们往往在资源匮乏的情况下坚持工作，面临社会压力和威胁。",
-            "基层女性团体的韧性是推动变革的核心力量。它们不仅提供直接服务，还在构建对性别暴力的社会敏感度。支持这些活动人士，是对整个地区女性权利运动的重要投资。"
-          ],
-          "why": "在官方保护几乎缺位的地方，女性活动人士自己成了受害者的第一道防线。",
-          "en": {
-            "t": "Mauritanian women activists fight violence against women, support victims",
-            "d": "Activists in Mauritania are providing services and advocating for legal reform to combat gender-based violence.",
+          {
+            "id": "010-3",
+            "t": "阿拉伯多国仍拒绝母亲传递国籍",
+            "d": "中东多个阿拉伯国家的女性无法将国籍传给子女，而男性可以，导致无国籍风险、教育和医疗受限。妇女权利活动者呼吁修改国籍法消除歧视。",
             "body": [
-              "Women activists in Mauritania are continuing their work against gender-based violence, offering legal aid, psychosocial support, and community education. They urge authorities to enforce laws and close legal gaps.",
-              "Despite limited resources and social pressure, these activists serve as a frontline response, building awareness and pushing for systemic change."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "Medi1 News",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IQWt1eGZQcHBMUkZZcndQRDNldjlOS1RtdXN2akpKaVBMcHJLcHY5Uy00NG5NUGtKWlh2RzAtUnctM0dCWGtha3l3bzZYNTB6VFRrSUFSc0R1ZmZo?oc=5",
-          "region": "非洲"
-        }
-      ]
-    },
-    {
-      "cat": "文化",
-      "en_cat": "Culture",
-      "items": [
-        {
-          "id": "013-11",
-          "t": "巴西圣埃斯皮里图联邦大学接收女性故事地图集",
-          "d": "巴西圣埃斯皮里图联邦大学副校长接收一份记录当地女性故事的地图集，旨在保存和传播女性历史经验。",
-          "body": [
-            "巴西圣埃斯皮里图联邦大学（Ufes）副校长近日接收了一份“女性故事地图集”。该地图集汇集了圣埃斯皮里图州各地女性的口述历史、照片和个人经历，展现她们在社区建设中的角色。",
-            "巴西女性在公共历史中长期被边缘化，尤其在地方叙事中，她们的贡献常被简化为家庭角色。该地图集通过社区参与方式收集素材，让普通女性成为历史书写的主体。",
-            "这一项目不仅是档案保存，更是文化赋权。通过让女性讲述自己的故事，它挑战了传统史学男性中心视角，也为年轻一代提供了可追溯的榜样。"
-          ],
-          "why": "历史记录很少由普通女性自己书写，这份地图集把话语权交给了被忽略的讲述者。",
-          "en": {
-            "t": "Brazilian university receives atlas of women's stories from Espírito Santo",
-            "d": "The collection documents local women's oral histories and their contributions to community life.",
+              "在中东多个阿拉伯国家，母亲仍无法将本国国籍传给子女，而父亲却享有这一权利。这种性别歧视使许多儿童陷入无国籍状态，影响其获得教育、医疗和合法居留。",
+              "联合国和多个非政府组织长期呼吁修改国籍法，强调国籍权是基本人权。约旦、黎巴嫩等国的妇女运动持续施压，但改革进展缓慢，一些政府以国家安全或人口结构为由拒绝。",
+              "国籍不平等不仅剥夺女性公民身份完整法律地位，还使整个家庭面临行政壁垒。改变这一现状需要立法机关正视性别平等，并回应日益增长的国际人权监督。"
+            ],
+            "why": "父亲和母亲在法律上不对等，这种差别直接制造无国籍儿童。",
+            "en": {
+              "t": "Many Arab Countries Still Deny Mothers the Right to Pass Nationality",
+              "d": "In several Middle Eastern countries, women cannot transmit citizenship to their children while men can, leaving many children stateless and without basic rights.",
+              "body": [
+                "Women in several Arab states are denied the right to pass nationality to their children, unlike men. This gender-based legal gap creates statelessness and limits access to education, healthcare, and legal residence.",
+                "Rights groups and UN bodies have long urged reform, but governments often resist, citing security or demographic concerns. Activists continue to press for equal nationality laws as a fundamental human right."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "L'Orient Today",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUW5waXB3RnVmc3FlbnNUWDVVQVVxSUdsUGVvMVg2MHpIR0RFbGpSOC1kQUdkMUt4eTlDWV9RdTVia0kzVm5PcWZhMFpXeDR1TkI3cHN4eEgwWFBUZ2J2QkVZdFdycXluZVpCZWJueVlQY1M5SEY4LW9tc0lTZVdlSWRFNG5CNmJtSTIxTE56eUJGdHpLWEJQU0J2OVZBN0RMS1RlbVc1QnMyc3JyMUlTSk9yc05UZWxqNnlvdVdLbkxVZWhISXhQYW93S3RqX0s1RGpxNnFaUHZOQQ?oc=5",
+            "region": "中东"
+          }
+        ]
+      },
+      {
+        "cat": "健康与权益",
+        "en_cat": "Health & Rights",
+        "items": [
+          {
+            "id": "010-4",
+            "t": "英国首份VAWG风险评估：年轻人受虐风险高",
+            "d": "英国发布首份全国性暴力侵害妇女女童战略风险评估，指出年轻群体面临最严重的虐待风险，需要更有针对性的预防和干预。",
             "body": [
-              "The Federal University of Espírito Santo has received an atlas compiling stories of women from the state, including oral histories and photographs. The project aims to preserve women's experiences.",
-              "By centering ordinary women's voices, the atlas counters male-dominated historical narratives and offers role models for younger generations."
-            ]
+              "英国发布首份全国性暴力侵害妇女和女童战略风险评估，结论显示年轻人处于虐待风险的最前沿。评估呼吁政府与地方机构调整资源，优先保护这一群体。",
+              "这份风险评估是英国制定打击性别暴力国家战略的一部分。此前政策多关注家庭暴力和性侵，对青少年遭受亲密伴侣暴力、网络骚扰等关注不足。",
+              "报告指出，年轻女性更容易因经济依赖、社交压力和数字环境而陷入虐待关系。若不采取行动，早期伤害可能影响终身健康与社会参与。"
+            ],
+            "why": "年轻人常被视为“风险较低”的群体，这份评估推翻这一假设。",
+            "en": {
+              "t": "UK's First VAWG Risk Assessment Finds Young People at Sharp Edge of Abuse",
+              "d": "The UK has published its first national strategic risk assessment on violence against women and girls, finding that young people are at the sharp edge of abuse.",
+              "body": [
+                "The UK's first national strategic risk assessment on violence against women and girls concludes that young people face the highest risk of abuse. It calls for targeted prevention and support.",
+                "Previous policies have focused on domestic violence and sexual assault, but the assessment highlights gaps for adolescents facing intimate partner violence and online harassment, urging early intervention."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "End Violence Against Women",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbWstNUM2VEtqWTc0NnFCVmhlMWoxTzJJbERiYlc1OEZpYzJDSDdTQ2c4OU1hdDVTS0R1SDhSeTB6SjkwSGNzUVI3MFhvV2dyc0EzSThyNGlxRnhlNUQ0WFItQ2FBQXpGNXBzWmVKcWthdDVsWXhWRnliTUFPZE9wOHZteVpLQ1h2bDBfdndhMGRMcVc3S2o4cFhDclQ2TjRDZHBlSDJBT04tanhDMFRQT1U1d24yNnRCOEs1VDlTbXVGRFhqTXV4WXJjZHdIZkk?oc=5",
+            "region": "欧洲"
           },
-          "img": "assets/img/womens-rights.png",
-          "src": "Grafitti News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdXdLcnlPMzQwTXBNeXNwMEZnbEhER2t5cWNBUzltZGZlV3g5TUtlUVFhX0ZQTDd3TGJ3ZGpuRVp6TzV1Wi1mdkdvQ0hLLWNRa05ZVThKVFg3VTFQVlNtSGdraTNtQlE4RTRFZEljZHpaWnd2V1NEanRUUWx0SFg5UFozQjhPdEgtNHZlVkhTYTc0dlh3TllycEh4RVFNeUlmSGs4NXJ3YXRtQQ?oc=5",
-          "region": "拉美"
-        }
-      ]
-    }
-  ]
-},
-{
-  "id": "012",
-  "date": "2026-11-27",
-  "period": "2026.11.23 – 2026.11.29",
-  "title": "全球女性议题周报：从法律倒退到医疗限制，行动仍在继续",
-  "summary": "本期聚焦12条新闻：南亚婚内强奸法律保护缺失、阿富汗女性医疗受限、个人身份法遭遇反弹、体育界反暴力行动等，覆盖8个地区与7个分类，记录制度性倒退与民间反弹。",
-  "en": {
-    "title": "Global Women's Issues Weekly: Legal Backlash, Healthcare Restrictions, and Ongoing Action",
-    "summary": "This edition highlights 12 stories across 8 regions and 7 categories, from lack of marital rape protection in South Asia to healthcare restrictions in Afghanistan and grassroots actions in sports and land rights."
+          {
+            "id": "010-5",
+            "t": "津巴布韦干旱加剧女孩安全与健康风险",
+            "d": "一项研究发现，干旱导致津巴布韦女孩面临安全、教育和生殖健康威胁，学校停课、家庭生计崩溃使女孩更易辍学和早婚。",
+            "body": [
+              "一项最新研究发现，干旱正在威胁津巴布韦女孩的安全、教育和生殖健康。缺水导致学校关闭、家庭农业歉收，迫使女孩承担更多取水与家务劳动。",
+              "在气候危机背景下，女孩遭受的冲击往往被忽视。经济压力促使家庭减少对女童教育的投入，或安排早婚以减轻负担，同时性暴力风险在流离失所和资源争夺中上升。",
+              "该研究强调，应对气候灾害必须纳入性别视角，提供安全的取水点、教育支持与生殖健康服务。否则，气候适应措施可能进一步边缘化最弱势群体。"
+            ],
+            "why": "气候报道很少追问“谁受影响最重”，而这项研究把女孩置于中心。",
+            "en": {
+              "t": "Drought Threatens Girls' Safety, Education and Reproductive Health in Zimbabwe",
+              "d": "A new study finds that drought is worsening safety, education, and reproductive health risks for girls in Zimbabwe, as water scarcity disrupts schooling and household livelihoods.",
+              "body": [
+                "A study warns that drought in Zimbabwe is threatening girls' safety, education, and reproductive health. Water shortages close schools and force families to cut spending on girls' schooling.",
+                "Economic stress pushes some families into early marriage for daughters, while displacement and resource competition raise sexual violence risks. The study calls for gender-responsive climate adaptation."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "263Chat",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyOWhpVnNoUmtKYXJpTGtxLXliZGN2UWlSMGVETVJPWEtfZC1aZzUwZVg3OXJVYkhXSkZOUV9iUmNTLWVwMlQtMnZLZlV3Z1JzQ01uUE9HdlFLc2N0MFNmT0g0OEZNRFVPYWpaVA?oc=5",
+            "region": "非洲"
+          },
+          {
+            "id": "010-6",
+            "t": "印尼媒体：月经贫困是性别平等议题",
+            "d": "印尼媒体分析月经贫困如何体现性别不平等，包括卫生用品负担、月经污名、女孩缺课等，呼吁政策制定者正视这一被忽视的健康权益。",
+            "body": [
+              "印尼媒体刊文指出，月经贫困是一个被长期忽视的性别平等议题。许多低收入女性无力购买卫生巾等基本用品，不得不用旧布或树叶替代，导致感染风险增加。",
+              "月经污名使女孩在学校和社会中遭受羞辱，部分女生因缺乏卫生用品而每月缺课数日，学业落后。经济压力还迫使女性在购买食物和经期用品之间做出选择。",
+              "文章认为，解决月经贫困需要税收减免、免费供应和安全教育等多重手段。只有将经期卫生纳入公共健康与教育政策，才能减少此类性别不平等。"
+            ],
+            "why": "卫生用品被当作奢侈品征税，而它关乎每月数天的基础生活。",
+            "en": {
+              "t": "Indonesian Media: Period Poverty Is a Gender Equality Issue",
+              "d": "Indonesian media analysis argues that period poverty reflects gender inequality, citing unaffordable hygiene products, stigma, and girls missing school.",
+              "body": [
+                "An Indonesian media article explains why period poverty is a gender equality issue. Many low-income women cannot afford sanitary products and face health risks from makeshift alternatives.",
+                "Menstrual stigma leads to shame and school absenteeism among girls. The article calls for tax reduction, free supplies, and health education to address the overlooked problem."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "IDN Times",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOHJGLWFkR1gtWGFyOEdPVlg5ZGFyb3Z6QjREajluQnU0cTdkTTFsSHRLNlluQm9TVkhoMFdLa1pEamhrTUM3ekhmLUZuNkFJRWdXajVPaVo3c0w5OGIwdTRua2EzNjBsakJicUpET1U0bzFST3pCeDR6bk1qQzhUWm1fU3hfQkNCSlVxQkg3eC1QbjRZWHN6VmdaeDJhMEJRMVN6eTZwYmhvN3R6QnfSAbMBQVVfeXFMT3RzZXVWUkltTnU0YW1ncEptcjFBWXYwX3VQUzFvLXBLbWZvb2V2ZmNrQURKZGhfQmMwVl9TMWEySnlRbU0xMGtzN3hnQkJkdzNsVGU0YXZmV200aU9kdGVNdmozWlppYjhYa2pZcFV4Zm5kR1ZKV2sxVVpLRDJoOVgwX0ktQm1HdWFXUERwZ3VIQVc0MEtFNDhSOVVqMUp3a0ZrT1RQM1RvNVVLTDJMUXRROEk?oc=5",
+            "region": "东南亚"
+          }
+        ]
+      },
+      {
+        "cat": "社会",
+        "en_cat": "Society",
+        "items": [
+          {
+            "id": "010-7",
+            "t": "美国女性权利长途步行抵达华盛顿集会",
+            "d": "美国一场从俄勒冈州出发的女性权利长途步行活动抵达华盛顿特区，在集会中呼吁关注女性权益，展现基层动员的持续力量。",
+            "body": [
+              "一场始于俄勒冈州、横跨美国多地的女性权利长途步行活动近日在华盛顿特区结束，参与者举行集会，呼吁保障女性权利。这场行动历时数月，吸引众多支持者沿途加入。",
+              "长途步行是美国社会运动传统之一，象征通过身体力行表达政治诉求。参与者用脚步串联不同社区，把女性在医疗、就业、安全等方面的议题带入公共讨论。",
+              "分析认为，此类草根行动虽难以立即改变政策，却能够维持议题热度并建立跨地域网络。在政治极化背景下，它展示了公民参与和集体表达的可能。"
+            ],
+            "why": "从西海岸走到首都，用身体距离丈量制度回应之间的距离。",
+            "en": {
+              "t": "Cross-Country Walk for Women's Rights Ends with D.C. Rally",
+              "d": "A long-distance walk for women's rights that began in Oregon concluded with a rally in Washington, D.C., drawing attention to women's issues across the US.",
+              "body": [
+                "A women's rights walk that started in Oregon ended in Washington, D.C., with a rally calling for protections and equality. Participants traveled for months, building support in communities along the way.",
+                "The walk follows a tradition of using physical endurance to draw attention to political demands. It focused on healthcare, employment, and safety, keeping gender issues in public view."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "Daily Kos",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlg4U0dONkU1WnVraGhEVFNOVV9ZWUhvMmxoYnNkeGlSOWNNQTlVc1Z1SkhYS1ZFVzRjWFN5aTdNd2hRNWVlY1hjQnpWTWgzNUx1LVJ3Z3BUMC0wSTI3dFpTMGlCVDQtYk9oam16a0hHYXJMYmYxa1g0bW16SVBwUFhRZnNYSG8ydW5nZjRHU0lVWmxIUzJqcHJibTEzb3pQZ2dhWDg2OXp6WHp1RjZ3NW90NE5LWkhyRTh2TVpnT3pGQXpFQi1QRkdEZEtZSFhsd05mSw?oc=5",
+            "region": "北美"
+          },
+          {
+            "id": "010-8",
+            "t": "阿富汗性别暴力与迫害16天行动启动",
+            "d": "国际特赦组织澳大利亚分部发起“16天行动”，关注阿富汗女性面临的性别暴力与系统性迫害，呼吁国际社会采取行动保护。",
+            "body": [
+              "国际特赦组织澳大利亚分部发起“16天反对性别暴力行动”，聚焦阿富汗女性遭受的暴力与迫害。行动旨在唤起国际关注，推动对塔利班政权性别压迫的问责。",
+              "自塔利班重新掌权以来，阿富汗女性在教育、就业和公共活动方面遭受全面限制，许多人被迫留在家中。针对女性权利捍卫者的袭击和任意拘留持续发生。",
+              "国际社会的关注多集中于制裁和人道援助，但对阿富汗女性权利的系统性支持不足。“16天行动”强调保护女性人权是国际法律义务，而非可有可无的慈善。"
+            ],
+            "why": "阿富汗女性被排除在几乎一切公共生活之外，却很少成为头条。",
+            "en": {
+              "t": "16 Days of Activism Against Gender Violence in Afghanistan",
+              "d": "Amnesty International Australia is marking 16 Days of Activism by highlighting violence and persecution against women in Afghanistan, calling for international action.",
+              "body": [
+                "Amnesty International Australia has launched 16 Days of Activism focusing on gender violence and persecution in Afghanistan, urging accountability for abuses against women.",
+                "Since the Taliban regained power, Afghan women face sweeping restrictions on education, work, and public life. Rights defenders are targeted, and the international community must strengthen support."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "Amnesty International Australia",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN1JZTzg0ZEZTU2l1bHZUeHgybmNZc0piTE5neEpJdk9aZjlwR1pOTG9IZ2E1b3NQeV9HaWhodlV1Ylo5M29HNWt4N3lkUWxrX3V6ZkVQbi1YM3dNZHpfc0ZQNC1zTGZYMm0xbFBuY21mb3VhX2Y2R05ybjIxNHlyOGpxSFZrNTZka0tYWV9Nd0RQTXFUMmd3bGdHYjdrZ3BjNVdzVA?oc=5",
+            "region": "南亚"
+          }
+        ]
+      },
+      {
+        "cat": "文化",
+        "en_cat": "Culture",
+        "items": [
+          {
+            "id": "010-9",
+            "t": "日本艺术展“悲之器”触碰性别暴力人生",
+            "d": "日本一场名为“悲之器”的艺术展通过作品呈现性别暴力幸存者的生活，为被忽视的伤痛提供表达空间。",
+            "body": [
+              "日本一场名为“悲之器”的艺术展正在展出，通过绘画、装置等形式触碰性别暴力受害者的生活经验。展览试图将私密伤痛转化为公共对话。",
+              "性别暴力在日本常被视为家庭私事，受害者难以启齿。艺术展为幸存者提供非语言表达出口，也帮助观众理解暴力对心理和身体的长期影响。",
+              "策展人认为，艺术能够打破社会沉默，促进预防教育。此类展览越来越多地出现在美术馆和社区空间，显示文化机构开始回应性别议题。"
+            ],
+            "why": "用“器”隐喻身体与记忆，让难以言说的经验获得形状。",
+            "en": {
+              "t": "Japanese Art Exhibition Touches Lives Shaped by Gender-Based Violence",
+              "d": "An art exhibition in Japan titled \"Vessels of Sorrow\" addresses the lives of those affected by gender-based violence, creating space for expression and dialogue.",
+              "body": [
+                "A Japanese art exhibition uses painting and installation to explore the lives of survivors of gender-based violence. It turns private pain into public conversation.",
+                "Gender-based violence is often treated as a private matter in Japan. The exhibition offers non-verbal expression and aims to break social silence around trauma."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Vietnam.vn",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTVqWS1tcHA4d29RWWVLbi1xMjJfMHZJWTNJVGg4d3BWNmZkVTkyLS1qNGtnTFg0cTBiOVpocy1KUkw5VDVydXdSMjFDa2pJSnljMUk5REhsZ0lRblJ2WWZ6VnN6WDAwNEp4ZTVmNHBPdHJCOElEYjNYLUo1QUoxQWx3UWlXUU5FQ2JJQUdmdUNwNGdyelVDbm5XMGs?oc=5",
+            "region": "东亚"
+          },
+          {
+            "id": "010-10",
+            "t": "拉美女性主义学者Marcela Lagarde遗产",
+            "d": "墨西哥女性主义学者Marcela Lagarde在女性权利建设中的贡献被回顾，她提出“女性杀害”概念并推动立法，影响拉美多国。",
+            "body": [
+              "墨西哥女性主义学者与活动家Marcela Lagarde近日再次成为媒体焦点，她长期参与女性权利运动，并将“女性杀害”概念引入拉美公共讨论与法律实践。",
+              "Lagarde呼吁将杀害女性罪写入刑法，推动墨西哥及多个拉美国家承认这是有别于一般谋杀的性别暴力形式。她的工作也被联合国相关机制引用。",
+              "她的遗产不仅限于法律条文，更在于培养了一代女性主义行动者，让“因性别而被杀害”成为可命名、可追责的社会事实。"
+            ],
+            "why": "“女性杀害”这个词在她推动下才成为拉美法律分类。",
+            "en": {
+              "t": "The Legacy of Marcela Lagarde in Building Women's Rights",
+              "d": "Mexican feminist scholar and activist Marcela Lagarde is being remembered for her role in advancing women's rights and promoting the legal recognition of femicide.",
+              "body": [
+                "Marcela Lagarde, a Mexican feminist scholar and activist, has been central to women's rights movements in Latin America. She introduced the concept of femicide into public and legal discourse.",
+                "Her work led to the criminalization of femicide in Mexico and influenced other countries. Her legacy extends to training generations of activists."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "cimacnoticias.com.mx",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSzItTXYzNHczVm5WMFBhM3BvTWlwRzVwY0MxdU5weUVaaS01UDhoS1ZYUjluZFpOdDU2RlYxMTNFVU1sei1XYlJyZG1oZ2I5SGJGR3JJSTZON3huMEc0OW1VZmN6WnhzcXo3S3pEZXdGcnRlMnNNVG54b1hyc1hXeE9pMEo3cUVEd0luZnUzeFMwanFTaTBYRjF1OTRRSC0wdWh0WkNzTHdSNm1ZTzZLUnJjM3dzZWEzV1pV?oc=5",
+            "region": "拉美"
+          }
+        ]
+      }
+    ]
   },
-  "img": "assets/img/womens-rights.png",
-  "watch": {
-    "name": "Retno Marsudi",
-    "name_en": "Retno Marsudi",
-    "role": "印尼前外交部长、性别平等倡导者",
-    "role_en": "Former Foreign Minister of Indonesia, Gender Equality Advocate",
-    "region": "东南亚",
-    "why": "她公开指出性别平等不能只靠女性推动，要求男性承担支持角色；在外交和国内场合持续为女性争取政策空间。",
-    "why_en": "She publicly argues that gender equality requires men's support, and has used her diplomatic platform to push for women's policy space in Indonesia.",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYXVlcWt6ZDQ3SHRMOWlLRVp6Xy00M2QyR0tEZEZVMzRodkQ5RVh6dFg5TXFobWlMR1IxN3k3eDB0UlNGUWZJZTBFal8tYVNNQ2FhemRaamo2SThIQS1uMTZFWnZHZ1N1UE5tLUlwR3BoYUNuaWZTNGl5STlWSWx1aEFmbG5rYW1QTGJpRTcwTnB6SzRyNWhZZUlHeV9XLXIzR1E?oc=5",
-    "img": ""
+  {
+    "id": "009",
+    "date": "2026-11-06",
+    "period": "2026.11.02 – 2026.11.08",
+    "title": "女性安全倒退与制度缺口：从突尼斯到全球",
+    "summary": "本期关注突尼斯、尼日利亚等地针对女性的暴力上升，英联邦与联合国报告揭示性别平等倒退，同时也有越南数字安全、韩国女农权益、女子体育转播等局部进展与结构困境。",
+    "en": {
+      "title": "Women's Safety Backlash and Institutional Gaps: From Tunisia to the World",
+      "summary": "This issue tracks rising violence against women in Tunisia and Nigeria, reports from the Commonwealth and UN revealing gender equality backlash, and local progress in Vietnam, South Korea, and women's sports."
+    },
+    "img": "assets/img/womens-rights.png",
+    "watch": {
+      "name": "克莱尔·福格斯",
+      "name_en": "Clare Foges",
+      "role": "专栏作家 / 评论员",
+      "role_en": "Columnist",
+      "region": "欧洲",
+      "why": "她撰文指出，进步左翼虽高喊平等，却在具体争议中把女性权利置于最后；其观点在英国舆论场引发讨论，提醒人们关注性别议题内部的复杂张力。",
+      "why_en": "She wrote that the progressive left, while preaching equality, places women's rights last in practice, sparking debate in UK media.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT3BZRHM4MXVhV1ZpV1I1QjJqVWxvVkx5bTMxZWt5QWFIa0FGMEx0RHJUbDJPcnpSYVE5TWkyM2JHTUEtdV9YNVVZNmF4MmU3bXFXclNIWDZGc2E1S3hCUDZFZElNVDJXU1g5VGZyNU5xVFZqR3ROTzV3eFJLYV9HTlRrQUQzcWRkT3FZTXlLTGhZalhoRGEzOGFwZUJmOVBMb0JPTFd6NG5ieFlITmZjZEJ1eGJFcUZHR1FMMlpGTjNQYTFPelJjMU9B0gHPAUFVX3lxTE83eGF1TUs2eGI3VFZkR0ZlUHdLemotMUNFM2pRdHpYRFdyd3huNUN1TXpGUGRULWJPVUQzaXVqWVpQZHJBSnFpOUNFNlh0SHFGVjFGcFNqSDY1cXpxLUdiY3JoU1FTMC1zRk8zelpiVnhicVRfbF9lQWd6TGNaU3ltVFZSWEs4ZVdhYWllU2dReXR4OXdzcW5HMldzSkg1Wl9QTnVUZXd0clhrRTNNb19wZmF6cUFlaUNkNURwYmw3WURFclhlQWpDelFwdzhBNA?oc=5",
+      "img": ""
+    },
+    "picks": {
+      "film": "嘉年华",
+      "book": "82年生的金智英",
+      "art": "阿尔泰米西娅·真蒂莱斯基"
+    },
+    "sections": [
+      {
+        "cat": "国际",
+        "en_cat": "International",
+        "items": [
+          {
+            "id": "009-1",
+            "t": "英联邦报告呼吁抵制性别平等倒退",
+            "d": "一份英联邦报告建议采取行动，应对日益增长的性别平等倒退压力，指出全球女性权益面临多方挑战。",
+            "body": [
+              "英联邦发布报告，建议成员国采取行动，以应对针对性别平等成果的持续反弹。报告指出，在部分国家，女性权利受到立法、宗教保守势力和网络攻击等多重压力。",
+              "近年来，多个地区的性别平等议程遭遇阻力，从生育权、教育机会到反家暴法律都出现倒退迹象。英联邦作为跨区域组织，试图通过政策建议和同行压力推动成员国履行已有承诺。",
+              "报告的警示在于，性别平等并非线性进步，既有成果可能被迅速逆转。它提醒各国政府，保护女性权益不能只靠一次性立法，而需要持续的社会动员和制度防御。"
+            ],
+            "why": "国际组织专门就性别平等倒退发出警告，说明这不是个别国家的局部现象。",
+            "en": {
+              "t": "Commonwealth report urges action against gender equality backlash",
+              "d": "A Commonwealth report recommends coordinated action to counter growing pushback against gender equality across member states.",
+              "body": [
+                "The report warns that progress on women's rights is being reversed in several countries through legal and social backlash.",
+                "It calls on governments to defend existing commitments and strengthen accountability mechanisms against rollback."
+              ]
+            },
+            "img": "assets/img/podium.png",
+            "src": "Scoop - New Zealand News",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmx6a09OdldVcGtnS0lhazdSSWcyMEZMTTE2Nk53R1VDOHJxNURFZE1QQVlKSm9RODJya29RUzNQMnN3RFdmbV9FTE5VQkxsQkNtVjR4dUVOX3Bua3lDY3pmcDBfLVg5Ykd0Mnc4UlJ4dmVKUkFFdWpUcDI1MjJjb3VjRi16Y2JlYmYtakR4MjJwdTZxMUZQRGUzMlpFY3Q4WlVWa1RYZnBDWG4xTDRUZ1Rjakxzb254MmhoTXczQTlTQWx3R1RkMEhZQ3VITHRnMFJrTFRR?oc=5",
+            "region": "全球"
+          },
+          {
+            "id": "009-2",
+            "t": "联合国委员会认定英国侵犯女性权利",
+            "d": "联合国委员会在一宗个案中认定英国侵犯一名女性的权利；该裁决引发对英国法律与实践的进一步审视。",
+            "body": [
+              "联合国一个委员会就一名女性提起的申诉作出认定，认为英国侵犯了她的权利。该案的具体细节尚未广泛披露，但裁决本身表明国际机制对英国国内法律提出了约束性意见。",
+              "英国在性别平等立法上历史悠久，但仍有女性在就业、生育、移民或家庭暴力等场景中遭遇制度性不公。联合国人权条约机构的意见虽不具强制执行力，却能对政策辩论和司法实践产生压力。",
+              "这一裁决使英国政府被迫面对国际法与国内现实之间的差距。它也提醒人们，即使在高收入国家，女性权利也未必得到充分保障，跨国监督机制仍有价值。"
+            ],
+            "why": "一向以法治和人权自居的英国被国际委员会裁定侵权，形成鲜明反差。",
+            "en": {
+              "t": "UN committee finds violation of woman's rights in Britain",
+              "d": "A UN committee has found that the UK violated a woman's rights, adding pressure on British authorities to review relevant policies.",
+              "body": [
+                "The finding, though not legally binding, challenges the UK's record on women's rights and may influence domestic legal debate.",
+                "It highlights that even established democracies can fail to meet international standards in individual cases."
+              ]
+            },
+            "img": "assets/img/podium.png",
+            "src": "UA.NEWS",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjZfSWlnSTVqMVkyNzRDUnVSc2ZOX2NjSndCZ2xwRnVlTDNrZ0ludkphNmUwYUlYczZKVHVJYTkySjZFQ3VZV3RsLTdMT2ZPbGNydThyYTdveHdmUkgyV2h1eVFQS2x4UE9KWEdZWGRCZ3BKV3g3cktjX19jcnl3b1lRRWxNbHluZV9WTDNld3B3TEJYSXpV?oc=5",
+            "region": "欧洲"
+          },
+          {
+            "id": "009-3",
+            "t": "非洲特使促尼日利亚打击杀害女性",
+            "d": "非洲权利特使呼吁尼日利亚采取行动，应对杀害女性和男性暴力侵害妇女问题，强化法律与执法。",
+            "body": [
+              "一名非洲权利特使公开呼吁尼日利亚政府采取行动，打击杀害女性及针对女性的暴力。他强调，女性被杀案增多已经构成严重人权危机。",
+              "尼日利亚部分地区安全形势复杂，家暴、群体暴力和武装冲突中的性暴力并存。女性在冲突和非冲突环境中都面临高度风险，而法律保护与执法资源严重不足。",
+              "国际特使的呼吁将焦点放在政府责任上，要求将反杀害女性纳入公共安全议程。尼日利亚的行动不仅影响本国，也会为非洲其他地区树立先例。"
+            ],
+            "why": "特使点名尼日利亚，说明该国女性被杀问题已严重到引起区域机制介入。",
+            "en": {
+              "t": "African rights envoy calls on Nigeria to act on femicide",
+              "d": "An African rights envoy has urged Nigerian authorities to tackle femicide and male violence against women.",
+              "body": [
+                "The call highlights a serious human rights crisis, with women at risk in both conflict and domestic settings.",
+                "It demands that Nigeria prioritize gendered violence within public security and legal reform."
+              ]
+            },
+            "img": "assets/img/podium.png",
+            "src": "Naija Feminists Media",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa004bGdNT1RRX2VBNlpDdFNYNTRDU0ExVTVfLUZOU1NLR08yQ01zRmZDem5NdWhVeXZrRUxKUU00Zi1LYklhVy04dGZoREpHNGZDQUNwakhEQzFUYjdiLWxRbUJIU0d2Q1YtdEdQTHpORFNvdzJkVTJWZGZ1Sk41TUhWM1g0d0xZMnZmZFRLWFc4emhhXzV5bHpOODExVDRuRDhxSFJ6Mmlfby1NcDFuTWFiYXlNakZpV0loeVZnM2ZpYXFMQ2I0MHByaTBPQQ?oc=5",
+            "region": "非洲"
+          }
+        ]
+      },
+      {
+        "cat": "政策与法律",
+        "en_cat": "Policy & Law",
+        "items": [
+          {
+            "id": "009-4",
+            "t": "埃及国家人权委员会讨论反妇女儿童暴力",
+            "d": "埃及国家人权委员会就打击针对妇女和儿童的暴力举行讨论，聚焦法律执行、社会保护与跨部门协作。",
+            "body": [
+              "埃及国家人权委员会近期召开会议，讨论如何更有效应对针对妇女和儿童的暴力。会议关注现有法律框架的执行情况，以及司法、警务和社会服务之间的协调问题。",
+              "埃及近年多次被曝出性骚扰、家暴和童婚等案件，妇女权益组织持续呼吁改革。国家层面的讨论表明，暴力问题已从边缘议题进入正式政策议程，但资源投入仍待观察。",
+              "这一讨论的意义在于，官方机构开始承认系统性失败，但若仅停留在会议层面，女性受害者的处境难以真正改善。后续是否有具体行动计划，将成为评估诚意的标准。"
+            ],
+            "why": "官方人权机构主动讨论针对妇女儿童的暴力，说明该问题已进入体制视野，但在埃及并不多见。",
+            "en": {
+              "t": "Egypt's national rights council discusses violence against women and children",
+              "d": "Egypt's National Council for Human Rights held discussions on combating violence against women and children, focusing on law enforcement and protection.",
+              "body": [
+                "Egypt's National Council for Human Rights has convened to discuss measures against violence targeting women and children, including enforcement gaps and coordination.",
+                "The move signals official attention to a long-neglected issue, but activists say discussions must lead to concrete protections and resource allocation."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Masrawy",
+            "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxPU1NSZDE1Y050ckpLRDFaZ2VHRGM1ZUJZYnM2TDdyZDd6N285T19YQjNwUF9Fd2R3eTBUZkZzWDg1dExCdEFKTGxEQThMZWhFd0lTOGRTMzdrREFWOGh4M084dWJSc2FVYVlkS3NqeWo2akNBVEJQd2Q1SjZMdFNrMmpyV2doMzhxR1BBSm1DN2pTM3ktOEdMdnZFUXJUSDRRbUJjclNwRHlpVHA4cmstUTBNV29oNGN1NnRUTkdsOWNsVGdPNGl0bkZwWDRsTjhpRXFrXzlROEMwUlZIelNsdDllOWJ0OXRmV0F6MkdVb3p5dDVJa1dGaTJxWmVXXzlhS2JBY3hvd2Q1RXZJNXc3cFEwVDF4RHZiMm9GS1VtTElsOUZ0THZhLUZfVzFMMHFIdWVMb3pYT3BOd3kzbk5SclliaHNOckRfN3hXQ0tCQzlNSi02Q1ROeEZwNlAtQkJuT1EyTkttNFF0T1hNc0d5dVpTbERoTnJJQnc5RGpmWDdBaUcwMjNRTm4zTFFCazRSaFEwUUpzd2tVMUVmUmJkSk5VWS1vd3BSWTQ1WFpjdGtqbkY5RDF2Zk9fVkhnTGdGMlpWWjd1WlZsQUx2VDYwdy1henpJSVRNU0tTSG1wTG1aZzBScmI1d0RPQW5wMDBTNXRtc2d6NGl0TTdwQWl0dUpkNmtqcWhSMkpQR0RSWEFpYXFfbEFaOFhQLW9fLU5McXU2MXBiOG00MXVKUS14VkQ4bVRRU2M2bXBYeU0xenPSAcYEQVVfeXFMUDczWkxCcGZUb2d3V2hDdjB0VFQxeFBpTGlmTXpQZWViMTQ2ZE83V3pDZDkwai1SZURDLXFvRnA1Qmg1ZFhNRkM0NHdMZzNnUWxDMEdJWlowT3JiWXNqcF8xMVNlQlRtNzJXWFR1YlZ6TDNmOXdCQWRYeU5vWUtRRU5IdF8taFdfUTdRcFQycTJNX09LbWdTT0ZaUjFpb1BUTmhxd01YTFJCRk9ieHN1LV95NWZyWjFqWTJkVE9TTF9qaE1Jb2tOWndTeW9QamFXOFVFM2FYeDJYRkFJYlAwOGNjcDZ1WGFPT2g2Vl9aRzdkTEk3U285RGFQcl8wYWs4MEVPOEExbHVGQ1F1TG5kTnVHa3dWUDNGQ0ZVUVpjWUhpVnlNTWpnUGdYai1iaTBQTWNGZnBTM2g5SnhwekRTcEhmNDBNTkk4OFJwakJKSHBlRWhQdGhMVnJIcmlNblVBZ3NuUUxVMlZKMi1hM0RONXJidnA0U3ZZQ2tHNXgzUmlNSkFyOEZUNnBqRW9RMmhROUxZckRuZFVSdUUtS0ZUWDRhbzhmQm5MdmVkU3o5NlFTZWhnUUNDQVdGbTNqeWNoVGRlUjVtX2MxRGZmN3dDdTdTZzQtVmljSC1JOUpGR1Jzd0xLYzZfTXN6bDItaWdLSC1nOE1TTXBUZk9uZzF6b3RKWUJHTWNBYkVNdlVsOW5rOFRoX0JUTEJYbENQckczTkFtUmc3RU5zZkd6eGxoNmEwcUI5QkMxa1Y2WkFydmIzRDVSRDBn?oc=5",
+            "region": "中东"
+          },
+          {
+            "id": "009-5",
+            "t": "韩国推女性农民权益提升与性别平等教育",
+            "d": "韩国高城地区开展女性农民权益提升和性别平等教育，改善农村女性在农业经营与社会保障中的地位。",
+            "body": [
+              "韩国高城地区推出针对女性农民的支持项目，内容包括权益提升培训和性别平等教育，意在改变农村女性在家庭和农业生产中被边缘化的状况。",
+              "在韩国农村，女性承担大量农活却极少拥有土地和经营决策权，社会保障也常依附于男性户主。随着农村人口减少，女性农民的经济角色愈发重要，但制度承认仍然不足。",
+              "将性别平等教育带入农村，是改变传统观念的尝试。若地方层面能持续投入，女性农民有望获得更公平的资源分配和参与机会。"
+            ],
+            "why": "女性在农业中的劳动长期被当作家庭辅助劳动，未进入正式统计和福利体系。",
+            "en": {
+              "t": "South Korea promotes rights and gender equality education for women farmers",
+              "d": "Goseong county in South Korea is running programs to improve women farmers' rights and provide gender equality education.",
+              "body": [
+                "The initiative addresses the undervalued role of women in agriculture, where they work heavily but hold little land or decision-making power.",
+                "It aims to change rural norms and improve women's access to resources and social security."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "고성신문",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ya2pBOExHRTNBOWFwdl9lcHExdTNfT0ZtYURkTjBGb1VZLWRZVUtsU0IyeU9EazRvY0NhN2lrUUU0dkdsWGVuaDRyU2Z4RlQ2RTdEYjBoa2R3VmpaNDA3MFpiYzVsQUJISU5wb2xpbFE2bzhsRHhfbXRiemM?oc=5",
+            "region": "东亚"
+          },
+          {
+            "id": "009-6",
+            "t": "越南国会女议员小组将深入研究性别议题",
+            "d": "越南国会女性议员小组被要求深入研究涉及妇女、儿童和性别平等的议题，以提升立法质量。",
+            "body": [
+              "越南国会中的女性议员小组计划对妇女、儿童和性别平等相关议题开展深入研究。此举旨在使立法过程更充分考虑女性经验和需求。",
+              "女性议员在决策层的比例仍低，性别议题常被简化为福利或家庭事务，缺乏结构性分析。小组的深入工作有助于在法案起草阶段引入性别视角。",
+              "这反映了一种将性别平等嵌入立法程序的尝试。若研究能转化为具体条款，则可能改善越南女性的劳动、教育和社会保障权利。"
+            ],
+            "why": "由女性议员组成的团体主动承担性别议题研究，使立法不再只是男性主导的议程。",
+            "en": {
+              "t": "Vietnamese women parliamentarians to deepen research on gender issues",
+              "d": "The women's parliamentary group in Vietnam's National Assembly plans in-depth research on women, children and gender equality.",
+              "body": [
+                "The initiative aims to bring gender perspectives into legislation, where women are underrepresented.",
+                "Deeper research could help turn equality commitments into concrete legal provisions."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Vietnam.vn",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmpGTkJzTHhhMldZd2JRSXpoTWxwOHJLekpVWk85OUtYcnhiT2llNEs0T1FUNTRRekJfMEtWU3FOb3hXb2NIWXh0bFhNcVRBTkNndThyZU5GdTJHdWtiendhWU5TSXU2RVEzSkFNeHczci1LTGwzczhYM3FVUlFhY2FKTHlTMTlxX0xYR0R6Z2pHbGMtMjJDVWtEYzdfOUFuZkhtdGNuSWRoUQ?oc=5",
+            "region": "东南亚"
+          }
+        ]
+      },
+      {
+        "cat": "健康与权益",
+        "en_cat": "Health & Rights",
+        "items": [
+          {
+            "id": "009-7",
+            "t": "突尼斯杀害女性案增多，家暴问题再受关注",
+            "d": "近期突尼斯多名女性被杀，案件数量上升，家庭暴力重新成为公共讨论焦点。舆论要求政府加强预防和问责。",
+            "body": [
+              "据报道，突尼斯近期出现多起女性被杀案件，数量较以往明显上升。这些事件在社交媒体和媒体上引发激烈讨论，家庭暴力议题再次回到公共议程中心。公众开始追问：为何类似案件反复发生，现有保护措施是否失效。",
+              "突尼斯法律虽然对家庭暴力有禁止规定，但实际执行长期面临警力不足、受害人举报困难等问题。许多女性在经济依赖和社会压力下难以离开暴力环境，村委会和调解机制又常把家暴当作家庭私事处理，干预滞后。",
+              "这一波舆论压力可能促使政府加强执法和庇护服务，但女性权益组织担心，没有系统改革，关注仍会很快消退。家暴是否被当作严肃犯罪对待，是衡量性别平等承诺真伪的关键。"
+            ],
+            "why": "同一时段连续曝光多起女性被杀案，说明实际暴力规模可能远高于公开记录。",
+            "en": {
+              "t": "Femicide rise in Tunisia puts domestic violence back in focus",
+              "d": "Several women have been killed recently in Tunisia, reviving public debate on domestic violence and protection failures.",
+              "body": [
+                "Reports indicate a recent increase in women killed in Tunisia, sparking renewed attention to domestic violence. The cases have triggered public demands for stronger prevention and accountability.",
+                "Tunisia has laws against domestic violence but enforcement remains weak. Many women lack safe options due to economic dependence and social pressure, and authorities often treat such cases as private family matters."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "برلمان.كوم",
+            "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdWtZM1FQd09nQWdkSWpaaHN1azNtM2dWUG9KUkNlWmFRbzBBRDZfQlY0c1RMS1pPNGMxcGVwWjdaR2lXd01xeVFINUpzUGRZZVM4bXU3QU9zaUp2cW14RmpTQnpXak9IVjVxZXRmVm9Ya1RsRWVrT0NQY1dGRjloN01zbFN0TWR3dTFlbWxOZXBxWGVMRlF3MXdBTnR1Q0tOZHJoNjBOWGVLSElQSjRLSmhnMHk4cUVSR3pVdHhKVV8tVjFfZlR5VEVPem9GbzJGQUJvaDhTSkdmci1XNDJ2UTVVRlVJQkxjQXJ1QlZTNWZ5cXI2V2swWkVEM0p0ZEhwdngyU2EtaU5pTlI1dTRLQ20xcHlGQjZOdmkzRnB4ekRRQ1JIOHJiT2ZnWmpqNHo0YW1QakNxTE9XU3hnd1RnUFM3TQ?oc=5",
+            "region": "中东"
+          },
+          {
+            "id": "009-8",
+            "t": "巴西组织要求保护监狱中的女性",
+            "d": "巴西组织“Matria”要求当局采取措施，保护被关押在Colmeia的女性，关注其安全、健康与尊严。",
+            "body": [
+              "巴西组织“Matria”公开要求政府保护被关押在Colmeia监狱的女性。该组织指出，这些女性面临安全威胁和恶劣条件，基本权利得不到保障。",
+              "巴西监狱长期过度拥挤，女性囚犯尤其容易遭受忽视、性暴力和医疗匮乏。许多被监禁女性是贫困人口或家暴受害者，司法系统对其处境缺乏敏感度。民间组织因此扮演了监督和倡导的角色。",
+              "这一呼吁凸显出，女性在司法系统末端也承受着性别不平等的后果。监狱改革若忽视性别视角，就无法真正保护女性人权。"
+            ],
+            "why": "女性囚犯的遭遇很少进入公众视野，此次公开呼吁让监狱内的性别暴力浮出水面。",
+            "en": {
+              "t": "Brazilian group demands protection for women in Colmeia prison",
+              "d": "Organization Matria is calling on authorities to protect women held in Colmeia prison, citing threats to their safety and dignity.",
+              "body": [
+                "The group highlights severe conditions and risks faced by female prisoners, including neglect and violence.",
+                "It calls for gender-sensitive reforms in Brazil's prison system, where women's specific needs are often ignored."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "Diário Causa Operária",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMHVLMGo3M2ZxUnp6YWJidF9jMmVRNWp3QUFyc09yaVhVTEhKcEhYZ2Z6Tlp5TzlSUDRnOWRNa0ZBNXhUNENNUWhWMzZuT2QtTzZpaHphcXRJZVhaSV9hejd3aVNLWi1STVZaY2lmV3MyaEQ2NkNBVDRJT2d2T3dGTGhLZGtCZDFkQzdCZWRqRFJkaVE5Y0E?oc=5",
+            "region": "拉美"
+          }
+        ]
+      },
+      {
+        "cat": "科技与公益",
+        "en_cat": "Tech & Public Welfare",
+        "items": [
+          {
+            "id": "009-9",
+            "t": "玛雅语暴力测量仪助原住民妇女辨风险",
+            "d": "相关方面推出玛雅语版暴力测量仪，帮助原住民妇女识别暴力风险并了解求助电话和权利。",
+            "body": [
+              "在玛雅语地区，一份以玛雅语呈现的暴力测量仪被推广使用，目的是让原住民妇女能够识别多种暴力信号，并掌握紧急求助电话。该工具将复杂的法律概念转译为当地语言。",
+              "许多原住民妇女不熟悉官方西班牙语，也缺乏对权利和救济渠道的了解，导致家暴和性暴力持续隐蔽。服务提供商的法律文本往往没有本土语言版本，使得求助门槛极高。",
+              "语言适配不仅是翻译，更是一种赋权。它使权利信息进入偏远社区，让女性在暴力升级前能够辨认危险并作出反应，也考验地方政府是否真正回应多元文化需求。"
+            ],
+            "why": "用母语制作暴力风险工具，在官方服务普遍使用主流语言的地区很少见。",
+            "en": {
+              "t": "Mayan-language violence meter helps indigenous women know their rights",
+              "d": "A violence meter in the Mayan language has been introduced to help indigenous women identify abuse and access emergency numbers.",
+              "body": [
+                "The tool translates legal and safety information into an indigenous language, addressing a critical access gap.",
+                "Many indigenous women face language barriers that keep them from seeking help, so this initiative can improve early intervention."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "NewsDay Caribe",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwN1htYlRuamFTYzR6TEkxQkJsZEZGaVlIeUQyUEJXbmtnM0ZtR1BTS3lxNFRmSnVndElMQkZhcGstTk5WSTRTQ25la2R5UHpKQ0Jub2lMRFg5a3NaenJraDlsTWhGUQ?oc=5",
+            "region": "拉美"
+          },
+          {
+            "id": "009-10",
+            "t": "越南讨论数字环境中妇女儿童安全",
+            "d": "越南举办活动，呼吁共同合作保护数字环境中的妇女和儿童安全，防范网络暴力与性剥削。",
+            "body": [
+              "越南相关方面发起活动，强调需要多方合作，保护妇女和儿童在数字环境中的安全。网络骚扰、诱骗和未经同意传播私密影像等问题日益受到关注。",
+              "越南互联网普及迅速，但数字素养和执法能力尚未同步。妇女儿童尤其容易成为网络暴力和性犯罪的目标，而举报和处理机制仍不健全。",
+              "数字安全正在成为性别平等的新前线。若网络空间任由骚扰和厌女文化滋长，女性参与公共生活将会退缩。平台责任和公共教育必须跟上技术发展。"
+            ],
+            "why": "妇女儿童在网络空间遭遇的暴力往往被当作“线上摩擦”，未受到和线下犯罪同等重视。",
+            "en": {
+              "t": "Vietnam calls for cooperation on digital safety for women and children",
+              "d": "Vietnamese events have highlighted the need to protect women and children from online violence and exploitation.",
+              "body": [
+                "Digital platforms have created new risks, including harassment and sexual exploitation, with weak accountability.",
+                "The initiative stresses cross-sector cooperation to improve digital literacy and enforcement."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "Vietnam.vn",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGNmN0FrWmJGbWNENlhCVThyZGc4dWctbzdISjZJY3FmaGQ3ZDA2amtqRFoweG5tWmp4cFpVT24tZ2FXNFN1eXNXUkRGU2FwRmNGeUVielVodFRTQTVWOHJmLUJ2dUJyMEtINEllQzRMelEtRFM2X1BfbE5oZHBsbldWSUw?oc=5",
+            "region": "东南亚"
+          }
+        ]
+      },
+      {
+        "cat": "职场平等",
+        "en_cat": "Workplace Equality",
+        "items": [
+          {
+            "id": "009-11",
+            "t": "性别平等有回报，但企业行动不足",
+            "d": "分析指出，推进性别平等能为企业带来经济回报，但许多公司在承诺之后实际投入反而减少。",
+            "body": [
+              "商业分析显示，性别平等对企业绩效有正向影响，包括创新、人才留存和市场表现。然而，不少企业近期在相关项目上的投入却在收缩，承诺多于行动。",
+              "过去几年，企业纷纷发布多元与包容报告，设立相关岗位。但经济压力下，这类部门常被优先裁撤，性别平等目标成为声明而非运营指标。",
+              "若企业只把性别平等当作品牌形象，而不嵌入招聘、晋升和薪酬机制，回报将无从谈起。投资者和公众日益关注实际行动，而不是年度报告里的漂亮措辞。"
+            ],
+            "why": "声称重视平等却在削减投入，这种言行差距在企业界比想象中更普遍。",
+            "en": {
+              "t": "Gender equality pays off, but businesses are doing less",
+              "d": "Analyses show gender equality brings business benefits, yet many companies are reducing action despite public commitments.",
+              "body": [
+                "Firms often treat equality as branding rather than operational practice, cutting diversity budgets under pressure.",
+                "To realize gains, companies need to embed gender targets in hiring, pay and promotion systems."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "thephilbiznews",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUkM5SW5jZmxWV2RZZ2FTbk1zVHRBOUpjbHJXUk9JZUVsLUtQdUVRVFVsYXJiY2FSSkJJeU1CM0tPYmRZWF9IQXJkVmlqc1JhVmQ5U3lIWmlKSnJ4YWJTQU1YRGNNNk50cjVuQUp1MElCbF9ubC1iaDhMa1ZxaFdWcmFSNTFvaEtmZ3RQeUxsRExCU2M?oc=5",
+            "region": "全球"
+          }
+        ]
+      },
+      {
+        "cat": "体育",
+        "en_cat": "Sports",
+        "items": [
+          {
+            "id": "009-12",
+            "t": "天空体育获女子高尔夫联赛转播权",
+            "d": "天空体育获得首届女子TGL在英国和爱尔兰的独家转播权，为女子高尔夫赛事带来更高曝光。",
+            "body": [
+              "天空体育宣布获得首届女子TGL高尔夫联赛在英国和爱尔兰的独家转播权。这一合作使女子高尔夫赛事能够进入更广泛的电视观众视野，提升商业价值。",
+              "女子运动长期面临转播时间不足、赞助稀少的困境。男子赛事占据主要频道和黄金时段，女子赛事常被安排在边缘时段或仅网络播出。此次独家协议是一剂强心针，体现了媒体对女性体育市场的信心。",
+              "转播权的授予不仅关乎商业利益，也影响年轻女孩对运动的参与和职业想象。当女性运动员获得同等曝光，性别刻板印象和平等薪酬议题也会随之获得更多推动力。"
+            ],
+            "why": "女子高尔夫联赛获得主流体育频道独家转播，意味着市场开始正视女子赛事价值。",
+            "en": {
+              "t": "Sky Sports secures exclusive rights to inaugural Women's TGL",
+              "d": "Sky Sports has acquired exclusive UK and Ireland broadcast rights for the first Women's TGL golf league.",
+              "body": [
+                "The deal gives women's golf a prominent platform, addressing long-standing gaps in coverage.",
+                "Increased visibility can drive sponsorship and inspire more girls to pursue sports professionally."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "Ministry of Sport",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlZsN0JMbUdiaVNmQmxXMXl5cEs4ZVQwSkI2WVp6Y0pjTmNhcTROZ29uUFpld0loMXd1SEFFM0tHblNkbDhyUWZJVlZ0bE5LN1pjZWpZbjloeEprZmNwcjJ5dFBVZTFmem1JMWNyWU9icmk4M1FwWEMyOHp0bW5fbVhGQnJ5VV9MbWlIbUZyd0duamJRakpxYjJXaTBpeWJUZHpWRGhtM25jZ0JNWmlHXy1JRHFIRzRZbnlV?oc=5",
+            "region": "欧洲"
+          }
+        ]
+      }
+    ]
   },
-  "picks": {
-    "film": "钢琴课",
-    "book": "你当像鸟飞往你的山",
-    "art": "草间弥生"
+  {
+    "id": "008",
+    "date": "2026-10-30",
+    "period": "2026.10.26 – 2026.11.01",
+    "title": "地方行动与跨国呼吁：女性权益的多线推进",
+    "summary": "本期关注女性权益的多线推进：韩国地方性别会议、摩洛哥和平决策倡导、澳大利亚竞选性别争议；印尼与印度职场开放；美国与墨西哥生育权利；也门围困呼吁、监禁分娩束缚禁令；以及金子文子电影重映。",
+    "en": {
+      "title": "Local Actions and Transnational Calls: Advancing Women's Rights",
+      "summary": "This week covers multiple fronts of women’s rights: local gender meetings in South Korea, peace decision-making in Morocco, Australian election gender disputes, workplace openings in Indonesia and India, reproductive rights in the US and Mexico, Yemen’s siege appeal, shackling ban in childbirth, and a film re-screening about Kaneko Fumiko."
+    },
+    "img": "assets/img/womens-rights.png",
+    "watch": {
+      "name": "林阳子",
+      "name_en": "Yoko Hayashi",
+      "role": "律师 / 前联合国消除对妇女歧视委员会主席",
+      "role_en": "Lawyer / former Chair of the UN Committee on the Elimination of Discrimination against Women",
+      "region": "东亚",
+      "why": "她长期参与国际妇女人权审查，曾任联合国消除对妇女歧视委员会主席，现在在松户市男女共同参画中心活动上做基调解说，将国际标准带入地方性别平等讨论。",
+      "why_en": "She has long worked on international women's human rights review, serving as Chair of the UN CEDAW Committee. Now she brings international standards into local gender equality discussions through a keynote speech in Matsudo.",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5Ti1UR2ZWR3IwdVk5TjdyQlZEVXlLZzdwSWVuR2NtU2RheHFnV0U2ZVRpemwxMGhxbnlVQkVxVWdUZy1POG4tUlVORVc2bXc?oc=5",
+      "img": ""
+    },
+    "picks": {
+      "film": "燃烧女子的肖像",
+      "book": "房思琪的初恋乐园",
+      "art": "潘玉良"
+    },
+    "sections": [
+      {
+        "cat": "政策与法律",
+        "en_cat": "Policy & Law",
+        "items": [
+          {
+            "id": "008-1",
+            "t": "仁川桂阳区召开女性亲善性别平等会议",
+            "d": "韩国仁川桂阳区近日召开女性亲善与性别平等会议，讨论如何将性别平等政策落实到地区治理和市民日常生活中。",
+            "body": [
+              "仁川桂阳区近日召开以“女性亲善”和“性别平等”为主题的会议，区政府与相关机构围绕提升女性生活质量和促进性别平衡展开讨论。会议议程包括地方政策评估与下一步计划，意在让性别视角进入社区公共服务和城市空间规划。",
+              "韩国地方政府普遍设有性别平等相关委员会或协商机制，通过社区层面的政策推动女性就业、安全与参与。此类会议虽属常规行政程序，但在地方选举临近时往往被赋予更多政策信号意义，成为检验执政者性别议程诚意的窗口。",
+              "地方层面的性别平等会议常被批评流于形式，但若能落实具体项目，也可能成为改善女性公共服务的起点。关键在于后续预算与执行是否跟进，以及市民能否有效监督，避免会议沦为拍照和新闻稿。"
+            ],
+            "why": "韩国地方政府主动召开女性亲善会议并不罕见，但此类活动常缺乏公众关注，具体成果难以追踪。",
+            "en": {
+              "t": "Incheon Gyeyang-gu holds women-friendly gender equality meeting",
+              "d": "The district government of Gyeyang-gu, Incheon, convened a meeting on women-friendly and gender equality policies, aiming to bring gender balance into local governance and daily life.",
+              "body": [
+                "Gyeyang-gu, Incheon, recently held a meeting under the theme of women-friendly and gender equality. District officials and related organizations discussed local policies and next steps.",
+                "Such local meetings are common in South Korea, but their impact depends on implementation and budget follow-up. Critics often question whether they produce concrete change beyond administrative routine."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "CNB뉴스",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zVFRfYjlwSU82VE9jNWdRV1JKNWpORGxQZWJvNnB2QkFxaG1tMGFvb0kwLTN3TkhJOVlJdUJZZ1pzcFUyU0phMUlhYXkxd2VTd1FyYWlZeWhienV3VHF2ZVJGSjVlUVdIMW5V?oc=5",
+            "region": "东亚"
+          },
+          {
+            "id": "008-2",
+            "t": "摩洛哥研讨呼吁扩大女性决策参与以促进可持续和平",
+            "d": "摩洛哥一场研讨会呼吁提高女性在决策层的代表性，并将性别平等纳入和平建设，以推动可持续和平。这是北非国家近期又一次关于女性与和平议程的公开讨论。",
+            "body": [
+              "摩洛哥举办了一场专题研讨会，与会者呼吁扩大女性在决策中的参与，并将性别平等纳入和平与安全议程。会议强调了女性领导力对可持续和平的作用，并提出将女性视角引入安全部门与冲突调解机制。",
+              "联合国安理会第1325号决议通过后，多个国家制定国家行动计划，但在北非地区，女性在安全与决策领域仍面临明显代表性不足。摩洛哥近年来在家庭法等方面有所改革，但政治与安全领域女性占比仍低，社会阻力依然存在。",
+              "这类研讨会能否转化为实际政策，取决于政府是否愿意在安全部门和高层职位中吸纳女性。对摩洛哥而言，增加女性参与既是外部压力，也与国内改革诉求相互交织，可能成为推动更广泛政治改革的切入点。"
+            ],
+            "why": "在和平与安全议题上，女性通常被视为受害者而非决策者，这场研讨试图扭转这一视角。",
+            "en": {
+              "t": "Morocco seminar calls for more women in decision-making for sustainable peace",
+              "d": "A seminar in Morocco urged greater representation of women in decision-making and inclusion of gender equality in peacebuilding.",
+              "body": [
+                "Participants at a seminar in Morocco called for expanding women's participation in decision-making and integrating gender equality into peace and security policies.",
+                "Despite international frameworks like UN Resolution 1325, women remain underrepresented in security and political leadership in North Africa. Real change depends on government willingness to appoint women to senior roles."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "إيلاف",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KWEoyNnBjZUdWODlTcHVlUTZNNmFqeml0SUNZNjJfenBfb19YbTNzaVJBeW1Hay1KU3FUUURGVFRYTE1uV2EwazZCam5sWDd6TWdzNnVrRUxFT29Qanc?oc=5",
+            "region": "非洲"
+          },
+          {
+            "id": "008-3",
+            "t": "澳大利亚自由党候选人谈性别平等承诺时遭嘘声",
+            "d": "在澳大利亚一场竞选活动中，自由党候选人提出性别平等主张时被现场观众喝倒彩，显示公众对政党性别政策缺乏信任。",
+            "body": [
+              "澳大利亚自由党一名候选人在竞选活动中就性别平等进行表态时，遭到部分观众嘘声。现场反应显示选民对政党在性别议题上的承诺持怀疑态度，竞选活动一度陷入尴尬。",
+              "自由党近年来在女性议员比例、性别薪酬差距和家庭暴力应对等问题上受到持续批评。反对者认为，该党虽有政策宣示，但制度上尚未形成真正的性别平等文化，女性在党内高层仍属少数。",
+              "竞选中的嘘声未必反映完整民意，却揭示出性别议题已成为澳大利亚政治中难以回避的试金石。政党若只口头上支持平等，可能失去女性选民支持，并在选举中付出实际代价。"
+            ],
+            "why": "竞选场合通常经过安排，公开嘘声透露出该党在性别平等上的信用赤字已被选民直接表达。",
+            "en": {
+              "t": "Australian Liberal candidate booed while pitching gender equality",
+              "d": "A Liberal candidate in Australia was booed by the audience while making a gender equality pitch during an election campaign.",
+              "body": [
+                "During an Australian election event, a Liberal candidate faced boos when addressing gender equality, signaling public distrust of the party's commitment.",
+                "The Liberal Party has faced criticism over women's representation and domestic violence policies. The incident shows that gender equality has become a contentious issue in Australian politics."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "The Canberra Times",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaHhtR3VhZm0ySmRYMlY0SWpxb3puWWxLVFRzMDVGU1JPc2M5X2dOVVRfN0xHelNnWk1NTlZ3a2ZpZldfVXlQYVpGYXdkOV83cGlhbklVYWlDUTJ5M3VYNkJGM3AyQkl0d3R5S0Z5YkQ5LWRqRkxUejUtaEMyYlppVmVZNUNBaEoycUFxVDYtLUwxZnJzcURHcTJxeHY4SG8yRmlROQ?oc=5",
+            "region": "大洋洲"
+          }
+        ]
+      },
+      {
+        "cat": "职场平等",
+        "en_cat": "Workplace Equality",
+        "items": [
+          {
+            "id": "008-4",
+            "t": "联合国妇女署公布2026年印尼WEPs奖得主",
+            "d": "联合国妇女署公布2026年印度尼西亚女性赋权原则奖得主，表彰在职场推动性别平等的企业。该奖鼓励私营部门采取具体措施支持女性发展。",
+            "body": [
+              "联合国妇女署公布2026年印度尼西亚女性赋权原则（WEPs）奖得主，表彰在性别平等方面表现突出的企业。奖项覆盖职场机会、领导力与供应链等类别，多家印尼企业因推行女性友好政策而获认可。",
+              "WEPs 由联合国妇女署与全球契约共同发起，为企业提供赋权女性的行动框架。在印尼，越来越多企业参与该倡议，但性别薪酬差距和管理层女性比例仍待改善，中小企业对于系统性改革仍缺乏资源。",
+              "企业获奖提升了性别平等在商界的可见度，但如何防止奖项沦为公关包装，需要外部审计与持续承诺。获奖不是终点，而是企业需要继续接受公众检验的起点。"
+            ],
+            "why": "企业性别平等常被当作品牌宣传，获奖名单背后的实际政策是否落实，外界很难知晓。",
+            "en": {
+              "t": "UN Women announces 2026 WEPs Awards winners in Indonesia",
+              "d": "UN Women announced the winners of the 2026 Women's Empowerment Principles Awards in Indonesia, recognizing companies for gender equality efforts.",
+              "body": [
+                "The 2026 WEPs Awards in Indonesia honored companies for promoting gender equality in workplace opportunity, leadership, and supply chains.",
+                "While more Indonesian companies join the WEPs initiative, gender pay gaps and low female representation in management remain challenges. The awards need to avoid becoming mere public relations tools."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "RM.ID",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT05lRGNLR0htQ2hSeXNLNm5hZXA5Ui1mV0xpbXhrR0J4czV3djEtdzRrcTR0ZUhPTnFNVUVjZDVRR1E3bmx4bW1JYVVsVEhrSDY4eVBmRTlFdEtaaEhTc3RnaldxNS1PUzB4cDFWRldnMWFVajZjT2haRDl6ZDRldmZicVhwZTVQSnF0OWdHMW9hTGNKZ2Zka2JXVDU?oc=5",
+            "region": "东南亚"
+          },
+          {
+            "id": "008-5",
+            "t": "喀拉拉邦托迪酒铺向女性开放工作权",
+            "d": "印度喀拉拉邦的托迪酒铺开始向女性开放工作机会，挑战该行业长期由男性主导的传统。这一变化与女性就业权扩展相关。",
+            "body": [
+              "印度喀拉拉邦的托迪酒铺近日向女性开放工作权，允许女性进入这一传统上由男性主导的行业。此前，相关岗位通常不面向女性，招聘广告中往往明确限定男性。",
+              "印度许多邦对女性从事酒精销售和夜间工作有严格限制，部分因历史保护性立法，实际也限制了女性的就业选择。喀拉拉邦在女性识字率和劳动参与率上曾表现较好，但女性正规就业比例并不高，行业隔离仍然明显。",
+              "向女性开放此类工作既是权利延伸，也可能引发关于安全与道德争议。支持者认为应保障女性自由选择，反对者担忧工作环境风险。这一争议反映出社会对女性职业选择权的双重标准。"
+            ],
+            "why": "酒铺工作常被视为“不适合女性”，这条新闻打破了职业性别隔离里的一小块砖。",
+            "en": {
+              "t": "Kerala toddy shops open doors to women's right to work",
+              "d": "Toddy shops in Kerala, India, have begun opening jobs to women, challenging male dominance in the trade.",
+              "body": [
+                "Women in Kerala can now apply for work at toddy shops, a sector traditionally closed to them.",
+                "Protective laws in India often restrict women's employment in alcohol-related and night work. This change is a test of whether women can choose such jobs freely despite safety concerns."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "Urban Acres",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTTZOZ3h6V3ZwQ3E0THp0cGhBUS00T0JDbjBvWUFmOWp1RWdzT2k3dDNUMVFPcXZtLTFfVWFIT2VzTkh0VHgxaGRmRG4zYUxxREowdEczdWx6MURPbEdBclV3d09GRU1ZMElFQnhBclRxbHpGaHJ3YjFzZFB3eUdURQ?oc=5",
+            "region": "南亚"
+          }
+        ]
+      },
+      {
+        "cat": "生育权利",
+        "en_cat": "Reproductive Rights",
+        "items": [
+          {
+            "id": "008-6",
+            "t": "美国多州女性权益相关选票措施受关注",
+            "d": "美国佐治亚、俄亥俄、明尼苏达等州的选票措施成为女性权益倡导者关注焦点，涉及堕胎权、投票权与性别平等条款。中期选举结果将影响政策走向。",
+            "body": [
+              "美国佐治亚州、俄亥俄州、明尼苏达州等地的选票措施成为女性权益与民主倡导者关注重点。这些措施涉及堕胎权、投票权及性别平等相关条款，各州选民将通过直接投票决定是否修改州法。",
+              "在联邦层面堕胎权保护被削弱后，各州通过直接民主方式决定是否保留或扩大生育权利。中西部和南部多州出现激烈拉锯，倡议团体投入大量资源动员选民，尤其是年轻女性和郊区选民。",
+              "州级选票结果不仅决定当地法律，还将影响2028年大选议程与最高法院相关案件的舆论气候。每一次州级公投都在重塑美国生育权利的地理版图，也考验草根动员能否抵抗保守立法。"
+            ],
+            "why": "堕胎权本被视为既定权利，如今却要一个州一个州地投票重新确认，这种倒退本身就很反常。",
+            "en": {
+              "t": "US state ballot measures on women's rights draw attention",
+              "d": "Ballot measures in Georgia, Ohio, Minnesota and other states are being closely watched by women's rights advocates, covering abortion and voting rights.",
+              "body": [
+                "Voters in several US states will decide ballot measures related to abortion rights, voting access, and gender equality.",
+                "After federal abortion protections were weakened, state-level direct democracy has become a key battleground. Results will shape reproductive rights and political momentum for years."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "Ms. Magazine",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLTZwWXFScVhMMHRubVJDMTNWeElDNE1ua2pfNlJ4bkhsTjM2Q3p4Zy1rRjJIWjFFMUJHcXh1RUdrZHZoTUpxaHYxTXhuV01zYnRqbUE5WU05UU1EUV9TUU4wWHkzbnRMb3B0SzFUZTBIaDVJNmlaby1ZTzY3YnhKb1hicFpwQmlULXd4RGZsc2pNUnNUdmc5aWRQcTZuN1k?oc=5",
+            "region": "北美"
+          },
+          {
+            "id": "008-7",
+            "t": "墨西哥参议院肯定米却肯州推进性与生殖权利",
+            "d": "墨西哥参议院在论坛上肯定米却肯州在女性性权利和生殖权利方面的工作。此举被视为地方与联邦在堕胎及健康政策上协同的信号。",
+            "body": [
+              "墨西哥参议院在一次论坛中肯定了米却肯州在女性性与生殖权利方面所做的努力。论坛讨论了地方政策与联邦框架的衔接，米却肯州代表介绍了扩大服务可及性的具体做法。",
+              "墨西哥近年来部分州逐步放宽堕胎限制，但各州法律差异仍大。米却肯州推动相关服务的可及性，被视为墨西哥联邦制下进步政策的地方实践，为其他保守州提供了参照。",
+              "参议院公开背书可能为其他州提供示范，但也面临保守力量反对。性权利与生殖健康服务的实际落地仍需资源和基层执行，否则可能停留在论坛上的口头肯定。"
+            ],
+            "why": "在一个天主教文化深厚的国家，地方政府公开推进生殖权利本身就需要承担政治风险。",
+            "en": {
+              "t": "Mexican Senate recognizes Michoacán's efforts on sexual and reproductive rights",
+              "d": "The Mexican Senate recognized Michoacán state's work on women's sexual and reproductive rights during a forum.",
+              "body": [
+                "The Mexican Senate praised Michoacán's efforts to advance sexual and reproductive rights for women, highlighting coordination between state and federal policies.",
+                "Abortion access varies widely across Mexican states. Recognition from the Senate could encourage other states, though implementation still faces resource and political challenges."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "El Congresista",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0R2c05sdWtrck1EQVV6UE1QYVFmVXNpMXF3NHJfdTl5WW5BVnJWVlBKQVZsQWhGdDVST01oUjZRWnZ2aS14SjNKQ1FrYmxuWmRMWDBhcWtJeElKZ0R2VXJ1WVdBd3owbDJDeEdwUTBELVJOeFNXWldKeEJUVEZ6ZC0wV2c?oc=5",
+            "region": "拉美"
+          }
+        ]
+      },
+      {
+        "cat": "文化",
+        "en_cat": "Culture",
+        "items": [
+          {
+            "id": "008-8",
+            "t": "金子文子反抗歧视题材电影在冲绳重映",
+            "d": "以日本女性金子文子为主角的电影将在冲绳市再次上映，并举办映后座谈。影片描绘她反抗歧视与不公的经历，呼应女性抗争主题。",
+            "body": [
+              "一部以金子文子为主角的电影将在冲绳市再次上映，放映后安排座谈活动。影片讲述她面对社会歧视与压迫时的反抗，主创和研究者将与观众交流。",
+              "金子文子是20世纪初日本的无政府主义者，因参与反抗活动而被捕，后死于狱中。她的故事长期被边缘化，近年通过影像和文学被重新发掘，成为讨论女性与权力结构的素材。",
+              "电影重映不只关乎历史，也连接当下：女性对结构性不公的反抗，在不同时代以不同形式延续。冲绳作为曾受歧视与军事化影响的地方，为重映增添了现实注脚。"
+            ],
+            "why": "一个世纪前的女性反抗者被现在的电影重新讲述，说明她的经验尚未过时。",
+            "en": {
+              "t": "Film about Kaneko Fumiko's resistance re-screened in Okinawa",
+              "d": "A film about Japanese woman Kaneko Fumiko, who resisted discrimination and oppression, will be re-screened in Okinawa City with talk sessions.",
+              "body": [
+                "The film depicting Kaneko Fumiko's resistance against discrimination will be shown again in Okinawa City, accompanied by post-screening discussions.",
+                "Kaneko Fumiko, an early 20th-century Japanese anarchist, died in prison. Her story has been rediscovered in recent years, linking past struggles to current feminist resistance."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "沖縄タイムス社",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVWTBiNmJrQzhDR20zR0plREpaSW1JLTl4TGVtQlozVFF1MjVPVUdMZzI1M3VSbVBfdWpEb2kxbmZSYjZUdE44RFBacUJFYmtiSmg3OEdsNXJVVjdPN3c?oc=5",
+            "region": "东亚"
+          }
+        ]
+      },
+      {
+        "cat": "国际",
+        "en_cat": "International",
+        "items": [
+          {
+            "id": "008-9",
+            "t": "也门妇女委员会呼吁国际行动解除塔伊兹围困",
+            "d": "也门全国妇女委员会敦促国际社会采取紧急行动解除塔伊兹围困，并停止针对妇女儿童的侵犯。围困已加剧当地人道危机。",
+            "body": [
+              "也门全国妇女委员会呼吁国际社会紧急介入，解除对塔伊兹的围困，并要求停止针对妇女和儿童的侵犯行为。声明指出持续冲突严重侵害女性权益，使她们无法获得基本安全与医疗。",
+              "塔伊兹长期处于交战方包围之中，物资进入受限，医疗、食品短缺，妇女儿童首当其冲。人道组织多次警告当地状况恶化，孕产妇和新生儿死亡率上升，暴力事件频发。",
+              "妇女委员会的呼吁将性别视角带入冲突叙事，但国际响应往往受地缘政治制约。如何让人道保护不被武器化，确保妇女参与和平进程，仍需持续施压。"
+            ],
+            "why": "当城市被围困时，最先被忽视的往往是妇女的医疗与安全需求，这份呼吁把它推到台前。",
+            "en": {
+              "t": "Yemeni women's committee urges action to lift Taiz siege",
+              "d": "Yemen's National Women's Committee called for urgent international action to lift the siege on Taiz and stop violations against women and children.",
+              "body": [
+                "The Yemeni National Women's Committee demanded international action to end the siege of Taiz and halt abuses against women and children.",
+                "The prolonged siege has caused severe shortages of food and medicine, with women and children bearing the brunt. The call aims to bring a gender perspective into conflict response."
+              ]
+            },
+            "img": "assets/img/podium.png",
+            "src": "https://www.sabanew.net/",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13V2ZpR1RQUmU4UXo0QlhJVWxRM1B4d1BBXzVUMUFnR3ZXS3RueHhvT1lnWU9VWTJiYUZSazhZUm1wSTcwdzZndzR3R2lPN1lE?oc=5",
+            "region": "中东"
+          }
+        ]
+      },
+      {
+        "cat": "健康与权益",
+        "en_cat": "Health & Rights",
+        "items": [
+          {
+            "id": "008-10",
+            "t": "人权观察：女性不应在分娩时被铐住",
+            "d": "人权观察发布报告称，监禁中的女性不应在分娩时被锁链束缚，呼吁废除这一侵犯人权的做法。",
+            "body": [
+              "人权观察发布声明或报告指出，女性在监禁期间分娩时被使用镣铐，这种做法应被禁止。报告呼吁各国监狱系统停止对孕妇和产后妇女使用束缚，保障其安全与尊严。",
+              "在美国多个州，法律曾允许或未明确禁止对在押分娩女性使用镣铐，尽管医学组织长期警告其危害。近年部分州已立法限制，但执行不均衡，联邦监狱与地方看守所标准也存在差异。",
+              "分娩时使用镣铐不仅关乎医疗安全，更触及尊严与平等对待。监禁不应成为剥夺基本人权的理由，对孕产妇的约束措施必须接受严格审查和公众监督。"
+            ],
+            "why": "女性在人生最脆弱的时刻仍被当作危险对象锁住，这种画面极少被公开讨论。",
+            "en": {
+              "t": "Women should never give birth in shackles, says Human Rights Watch",
+              "d": "Human Rights Watch stated that incarcerated women should not be shackled during childbirth, calling for an end to the practice.",
+              "body": [
+                "Human Rights Watch has called for a ban on shackling pregnant women during labor and childbirth in prisons.",
+                "Despite medical warnings, many jurisdictions still allow the practice. The report urges states to ensure dignified and safe childbirth for incarcerated women."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "Human Rights Watch",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNODVyUEk1RmZMdXNWbVdUeGc3Z3dLdmtkWU5LVkJUaUxlVTVFeFZyeE9GbktHbjNZclR4R2FRSUZ1OVNfSENCLU4yTzUydEQ2eGRnNC1mTzFJYW9rcXpRSUpPbWZQQmVCbzB5bk8xUi1YVVJHSzJFdF9RT203czU1aVVYUQ?oc=5",
+            "region": "全球"
+          }
+        ]
+      },
+      {
+        "cat": "社会",
+        "en_cat": "Society",
+        "items": [
+          {
+            "id": "008-11",
+            "t": "洪都拉斯人权部举办女性权利主题讲座",
+            "d": "洪都拉斯人权部举办了一场关于女性权利的讲座，旨在提升公众对暴力侵害妇女和性别平等的认识。",
+            "body": [
+              "洪都拉斯人权部举办了一场关于女性权利的讲座，面向公众普及女性权益相关知识。活动内容包括法律保护、暴力预防和求助渠道，政府代表和社区成员参与。",
+              "洪都拉斯长期面临高女性被杀率和家庭暴力问题，尽管有专门立法，执法与司法保护仍薄弱。此类官方讲座是扩大意识的一种手段，但无法替代结构性改革与资源投入。",
+              "单次讲座无法改变结构性问题，但若能与基层服务和司法改革衔接，可能成为改善女性处境的起点。否则容易停留在宣传层面，难以触及真正需要帮助的女性。"
+            ],
+            "why": "在暴力率极高的国家，官方出面讲女性权利，本身就说明问题严重程度。",
+            "en": {
+              "t": "Honduras ministry holds talk on women's rights",
+              "d": "Honduras' Ministry of Human Rights held a talk on women's rights, focusing on violence prevention and gender equality awareness.",
+              "body": [
+                "The Honduran Ministry of Human Rights organized a talk on women's rights, covering legal protections, violence prevention, and support channels.",
+                "Honduras faces high rates of femicide and domestic violence. While such talks raise awareness, real change depends on law enforcement and comprehensive services."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "Canal 6 Honduras",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVQ5U2lkTHFQX29jZEVvbHQ4MXgxNmFwOUc2Ym5hMGMxNjJSSWVUVHBPazU3cHI4V3JFYldQdVpXa0xDSkxoM1lvT281WUxDdGtEeEUtZ1RMRFRnQjZYdTZoZmh3bFRwOXI2MTJfM1BHUktfVDh0WE4xUHZydHdNTERjQzMtZjc1Y0Q3bFpBazI2U25OektIWWhjWTIzc0dUR1VpZ0lxZVVxT0xUcWt6R1ZNcjMwQ0MxanhkZEh6LWRiY3JadXUwR2dwcGNkWThJVW81MWl3?oc=5",
+            "region": "拉美"
+          }
+        ]
+      }
+    ]
   },
-  "sections": [
-    {
-      "cat": "政策与法律",
-      "en_cat": "Policy and Law",
-      "items": [
-        {
-          "id": "012-1",
-          "t": "南亚数百万妻子仍无法因婚内强奸获得法律保护",
-          "d": "一项研究指出，南亚多国婚内强奸未入罪，已婚女性难以就配偶性暴力寻求法律救济。",
-          "body": [
-            "一项关于南亚已婚女性的研究报告显示，该地区多国法律仍未将婚内强奸规定为犯罪，数百万妻子在遭受配偶性暴力时无法获得刑事法律保护。这项由媒体披露的研究，依据各国现行刑法和人口数据，描绘出婚姻内豁免长期存在的现实。",
-            "许多南亚国家的刑法仍保留殖民时期条款，将婚姻视为对性行为的持续性同意，即使妻子明确拒绝也不能构成强奸。这种法律逻辑使婚内性暴力被归入家庭私事，警察往往不愿立案，医院也不会主动提供性暴力证据收集。",
-            "婚内强奸豁免不仅剥夺了女性的身体自主，也影响她们在离婚、监护权和财产分割中的谈判地位。随着印度、巴基斯坦等国的女权运动持续推动入罪，改革仍面临宗教团体和家庭观念的强烈反对，法律变革缓慢但方向明确。"
-          ],
-          "why": "婚内强奸在多个南亚国家仍不算犯罪，21世纪还保留这样的法律豁免令人难以接受。",
-          "en": {
-            "t": "Millions of Wives in South Asia Still Lack Legal Protection from Marital Rape",
-            "d": "A study finds that in several South Asian countries marital rape is not criminalized, leaving millions of women without legal recourse for spousal sexual violence.",
-            "body": [
-              "A study on married women in South Asia reveals that several countries in the region do not treat marital rape as a crime. Millions of wives cannot seek criminal protection when they experience sexual violence from their spouses.",
-              "Many penal codes retain colonial-era exemptions that treat marriage as permanent consent. This denies women bodily autonomy and weakens their position in divorce and custody proceedings, despite growing feminist campaigns for reform."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42cGh4M0ZPVTUyeTh1cmxMZWowSDB0NGp1QmV2X19MOE9KbjNGRlUzcm5rcnY4NkJ3QW1aS2xhZzJBcFVhRkU4Zng3MVJOQ3I1cWRaVmJ6Q3BwbTF2YlE?oc=5",
-          "region": "南亚"
-        },
-        {
-          "id": "012-2",
-          "t": "突尼斯个人身份法：从女性权利成果变成被攻击的稻草人",
-          "d": "突尼斯个人身份法曾扩展女性婚姻、继承等权利，如今却成为保守派制造恐惧的靶子。",
-          "body": [
-            "突尼斯的个人身份法长期被视为阿拉伯世界在女性权利上的进步样本，曾在婚姻、离婚和继承等方面赋予女性更多自主权。然而近期讨论显示，这部法律正被重新描述为社会分裂与家庭瓦解的根源。",
-            "保守派和部分宗教势力将法律条款与西方化、精英化叙事绑定，通过媒体和布道制造恐慌，使公共舆论从支持改革转向怀疑。原先被视为进步的成果，如今在政治辩论中被当作稻草人反复攻击。",
-            "法律的倒退风险提醒我们，纸面上的权利并不能自动延续。性别平等成果必须不断在公共生活中重新论证，否则即使已经通过的法案，也可能在意识形态回潮中被侵蚀。"
-          ],
-          "why": "一部曾被当作进步样本的法律，现在却被保守派当作破坏家庭秩序的稻草人来攻击。",
-          "en": {
-            "t": "Tunisia's Personal Status Law: From Women's Rights Gain to a Scarecrow",
-            "d": "Once seen as a progressive gain for women's rights, Tunisia's personal status law is now being turned into a target of fear by conservative campaigns.",
-            "body": [
-              "Tunisia's personal status law has long been considered one of the most progressive legal frameworks for women's rights in the Arab world. Recently, however, it is being reframed as a cause of family breakdown and social instability.",
-              "Conservative and religious voices have linked the law to Westernization and elite narratives, fueling public backlash. This shows that legal gains for gender equality are not permanent and must be defended in changing political climates."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "وكالة أنباء المرأة",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFZBdld0elI3X3hKZ2I2NVg0dXZzY05aVmpHc1A5aWZMOHJfLWp4STNJQTY2bC16LThHZl9ZNU9FeXA2ZlN0YUZEdjc1X09PaTBEUTd3cVhNVXRram00emZqNE1Nd0NndTYxSTNyRU9hMWgtRVAyOWtGdkJsdlgzVmp0Y3JNZ1N6UWQ4NWhDOFBoSWM?oc=5",
-          "region": "中东"
-        },
-        {
-          "id": "012-3",
-          "t": "墨西哥首办女农人会议，强化土地财产权性别平等",
-          "d": "墨西哥土地发展部召开首次女农人会议，聚焦女性对公有土地和社会财产的参与与管理权。",
-          "body": [
-            "墨西哥土地发展部举办首届女农人会议，目标是加强女性在共有土地、村社土地制度中的所有权与管理权。会议汇集了来自不同农村社区的女性代表和相关政策官员。",
-            "墨西哥许多农村土地以集体形式登记，传统上以男性户主为代表，女性即使长期耕作和居住，也常被排除在土地证书、收益分配和社区决策之外。土地性别不平等直接影响女性的经济独立与家庭地位。",
-            "将性别视角纳入土地政策，关系到农村生产、粮食安全和社区治理。官方举办这类会议本身是承认问题，但真正改变仍取决于基层登记规则和司法途径是否对女性开放。"
-          ],
-          "why": "女性长期在集体土地上劳作，但在登记和决策中却常常没有名字，这是一种制度性的隐形。",
-          "en": {
-            "t": "Mexico Holds First Meeting of Women Agrarians to Strengthen Land Rights",
-            "d": "Mexico's land development ministry convenes the first meeting of women agrarians to improve women's ownership and management of social property.",
-            "body": [
-              "Mexico has held the first national meeting of women agrarians to address gender inequality in collective land tenure. Women are often excluded from land certificates, revenue distribution, and community decisions despite their farming and residence.",
-              "Integrating a gender perspective into land policy is critical for economic independence, food security, and rural governance. Official recognition is important, but practical access also requires changing registration and judicial processes."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Hoja de Ruta Digital",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOelAwLU9CNG1kajJFWHNQYnU3Y0RObVhGeEFDa3h0aE95SzhjS2hfUV9jUUVxS1NaOVJROXFfODJQaThJVlpNX1Y0TjJkTEdpRTlYNWtYQXhJTVB6QWtkVmhMR3ZwNlRsMzhVOUVhNVJHa0xYWmNUZ1I3c21qbGFDQXZlTjJMX2E5OUt4QjRLbnpCSTZCNkRTZFdFQjVhRHFZUVBQak9faVpVc09fNUN2VWZfbkl5V1RFQ1I2a1Via1lXWHBZdlNNaE1UMXBmdzZPSWZGcg?oc=5",
-          "region": "拉美"
-        },
-        {
-          "id": "012-4",
-          "t": "美国防部长导师牧师反对女性参政权引发争议",
-          "d": "一名与美国防部长关系密切的牧师被曝反对女性投票权、主张神权国家，引发舆论争议。",
-          "body": [
-            "一名与美国国防部长有密切关系的牧师，因公开反对女性参政权、主张以宗教法治理国家而陷入争议。美国媒体和韩国媒体均关注这名牧师的言论及其与高官的关系。",
-            "女性参政权在西方历史上经过长期斗争才逐步确立，反对者常以宗教教义和家庭秩序为理由。今天类似观点在部分政治圈层中仍存在，且可能通过人事安排间接影响政策。",
-            "这起争议提醒我们，性别平等并非理所当然，公共人物的关联者若持有极端反女权立场，公众有理由追问其影响范围。政治与宗教的边界模糊，往往让女性权利成为最先被牺牲的议题。"
-          ],
-          "why": "一位高官的亲密导师公开反对女性投票权，说明反性别平等的观念并不只在边缘群体中存在。",
-          "en": {
-            "t": "Mentor Pastor of US Defense Secretary Sparks Controversy Over Opposition to Women's Suffrage",
-            "d": "A pastor closely linked to the US defense secretary is under fire for opposing women's suffrage and advocating a theocratic state.",
-            "body": [
-              "A pastor with close ties to the US defense secretary has drawn scrutiny for opposing women's voting rights and calling for a government based on religious law. The remarks have raised concerns about influence on high-level officials.",
-              "Women's suffrage was won through long struggles, but opposition still exists in some political and religious circles. The controversy shows that gender equality remains contested even in established democracies."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsUm1mYXJQZko2NElScmktNEZvRlc4S3Vqb1ZPSjVldVNnYWYweFlmTUlwTUZpSVpwNk1SaG41azAxUnphY1A4eGN1V2lJNFQyeXZIdEczdmQxb1NKcWVmdtIBYEFVX3lxTFBsUm1mYXJQZko2NElScmktNEZvRlc4S3Vqb1ZPSjVldVNnYWYweFlmTUlwTUZpSVpwNk1SaG41azAxUnphY1A4eGN1V2lJNFQyeXZIdEczdmQxb1NKcWVmdg?oc=5",
-          "region": "北美"
-        }
-      ]
-    },
-    {
-      "cat": "职场平等",
-      "en_cat": "Workplace Equality",
-      "items": [
-        {
-          "id": "012-5",
-          "t": "印尼商界呼吁将性别平等纳入公司治理以推动增长",
-          "d": "印尼企业治理讨论强调女性进入决策层不是象征，而是促进实际增长的重要杠杆。",
-          "body": [
-            "印尼近期围绕公司治理的一场讨论把焦点放在性别平等上，与会者认为女性进入董事会和高级管理层不只是象征性安排，还能带来更稳健的决策和经营表现。",
-            "尽管印尼女性在劳动力市场的参与并不低，但企业高层中女性比例仍然有限，招聘和晋升机制中的隐性偏见、以及缺乏弹性工作安排，常使女性难以进入核心职位。",
-            "将性别平等写入公司治理规则，意味着薪酬、晋升和绩效评估都要接受性别视角的检视。企业若只把多元当作公关语言，而不改变权力结构，增长叙事也难有实质进展。"
-          ],
-          "why": "企业谈论性别平等时往往先说它能促进增长，而不是说女性本来就该拥有平等权利，这种话术值得警惕。",
-          "en": {
-            "t": "Indonesian Businesses Call for Gender Equality in Corporate Governance",
-            "d": "Corporate governance discussions in Indonesia argue that women's participation in decision-making is not symbolic but a lever for real growth.",
-            "body": [
-              "Indonesian business forums are urging companies to include gender equality in corporate governance, arguing that women on boards and in senior management improve decision-making and performance.",
-              "Despite women's strong workforce participation, female representation in top roles remains low due to hidden biases in hiring and promotion. Linking governance rules to gender equity could help remove structural barriers."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSUN1MThfeFA5T211N1R1TEh3Nk9INTRPb1lkVlJjQTUzZHJBWFBVenJuZldaZER2YndyTDNzYmhSeVVLS0xLTk81MUpjdlk1SE5ZR3czTmd5VWJyeEhPMWYzV1dvVzl2SDRMMGNGTEVFSkNtUFpWd0dqRUpYX0RjRFBQTXF5UW9jZGMtcmktZDFnbEN6VkMzRnZ0aHB4RkU?oc=5",
-          "region": "东南亚"
-        }
-      ]
-    },
-    {
-      "cat": "社会",
-      "en_cat": "Society",
-      "items": [
-        {
-          "id": "012-6",
-          "t": "伊拉克女性持续面临暴力，法律与社会保护仍然薄弱",
-          "d": "伊拉克针对妇女的暴力事件频发，社会习俗和执法不力使受害女性难以获得保护。",
-          "body": [
-            "伊拉克妇女持续经历家庭暴力、公共场所骚扰等不同形式的暴力，许多女性在缺少安全网络的情况下被迫沉默。法律虽有一定保护条款，但执行率低，施暴者很少被追责。",
-            "连年冲突、经济恶化和保守社会规范相互叠加，使女性处境更加脆弱。警察和法院常把家庭暴力视为私事，女性庇护所等服务机构数量不足，幸存者求助渠道有限。",
-            "性别暴力不仅是个人悲剧，也削弱了整个社会的信任与安全。改变需要同时加强法律执行、社区教育和受害者支持体系，而不是仅靠个别公益项目填补缺口。"
-          ],
-          "why": "伊拉克女性的暴力问题很少进入国际头版，除非出现极端案件，日常暴力被长期忽略。",
-          "en": {
-            "t": "Violence Against Women in Iraq Persists amid Weak Legal and Social Protection",
-            "d": "Iraqi women continue to face domestic and public violence, with weak law enforcement and conservative norms leaving survivors without adequate protection.",
-            "body": [
-              "Iraqi women experience multiple forms of violence, including domestic abuse and street harassment. Legal protections exist but are poorly enforced, and offenders are rarely held accountable.",
-              "Years of conflict, economic decline, and conservative social norms have worsened women's vulnerability. Police and courts often treat domestic violence as a private matter, and few support services are available."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOb25wTHY1aElwN09PckVsVXFfRURDYXZvUEo4Ti1vTkpIWlduRndVNUhKZ0N0aUZLNV9fWmlQMFRPa1JGdHE5UGg1Wmt5VE9MeHF4anI3bWoxdzlWZ2JpNTRUNkROMU91VVQyRjdRVGkzSlYxbVhaMVJZRHhWLVpWRzEwaUZVeXpxaVc2ZXpsUnNVWnVpTkc2WVhESGtueVUwal9aSXVmWlRDT3lyRU1lSkRaZlR5cE1VZ3c5SGZlekg5V1pmdnRnNEllY2tPN29pbVVERTIxcDhZWmxaMldZRzg4QU92akFxRDNmakstWmpEYm9zWUU3bHY1cmFfR1BfOEVjblkyQmhUckxIeUM5b1B2d0hTeXlDRWxUbU9KazBYeUs5TWFSX0J1N0lrMmlVQlRKbWNaNFhyY2FpWWtiZzhzd29YZ3hkaVhuVTFSbUVVblljTFR1N25HdEtrWlk?oc=5",
-          "region": "中东"
-        },
-        {
-          "id": "012-7",
-          "t": "孟加拉女性农民要求承认身份并终结结构性暴力",
-          "d": "孟加拉女性农民组织在反暴力集会上表示，女性农业劳动长期不被承认，要求政策正视其贡献。",
-          "body": [
-            "孟加拉一个女性农民组织在反对暴力侵害妇女的集会上提出，女性农业劳动长期被忽视，她们不仅要求保护免受直接暴力，还要求结束制度性的排斥。",
-            "在许多官方统计中，女性下田、饲养牲畜和收割的劳动常被归类为家务协助，而非生产性劳动。这使她们难以获得农民身份，进而无法申请土地、贷款和农业补贴。",
-            "结构性暴力不表现为拳脚，而是通过政策和统计把女性排除在资源之外。承认女农的劳动和身份，是改变农村性别不平等的起点，也需要土地改革和普惠金融配套跟上。"
-          ],
-          "why": "女性农民干了大量农活，却被官方统计当作“家务助手”，这种制度性忽视比个体歧视更难察觉。",
-          "en": {
-            "t": "Bangladeshi Women Farmers Demand Recognition and End to Structural Violence",
-            "d": "At an anti-violence gathering, Bangladesh's women farmers' organization says women's agricultural labor is systematically unrecognized and calls for policy change.",
-            "body": [
-              "A women farmers' organization in Bangladesh has demanded recognition of women's agricultural work and an end to structural violence. Officially, women's farming labor is often classified as household assistance, denying them farmer status and access to land, credit, and subsidies.",
-              "Structural violence works through statistical and policy exclusion rather than direct harm. Recognizing women as farmers is a necessary first step toward addressing rural gender inequality."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "https://www.businesstimes-bd.com/",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HRHlJVHI0V1JzQmZSXzc5N3VmWEZvZUYyYXlUSjRranVYQ1JwMmVzS0luUDl6ZVRrdkRuaHYzVEt2dnV6VzBwSG9mV1VEQkd3OEZveGw2MEZpa28?oc=5",
-          "region": "南亚"
-        },
-        {
-          "id": "012-8",
-          "t": "韩国举办移民背景女性人权与性别平等讨论会",
-          "d": "韩国政策讨论会关注跨国婚姻、女性移工等群体在家庭、就业中的权利缺口。",
-          "body": [
-            "韩国日前举行一场政策讨论会，专门检视移民背景女性在人权和性别平等方面的处境。与会者包括政策部门、支援团体和研究者，讨论家庭暴力求助、就业歧视和医疗可及性等议题。",
-            "跨国婚姻女性常因语言障碍和移民身份而难以获得独立居留权，面对家庭暴力时不敢报警，担心被驱逐；外籍女性劳工则在非正规就业中缺乏劳工保护，处境更为脆弱。",
-            "韩国的性别平等政策若只以本国女性为默认对象，就容易忽视多元处境。将移民女性纳入政策框架，不仅是人道关怀，也关系到社会融合与公共安全网是否真正覆盖所有女性。"
-          ],
-          "why": "移民背景女性在韩国常同时承受性别、国籍和语言三重不利，暴力求助时最容易被系统忽略。",
-          "en": {
-            "t": "South Korea Holds Policy Forum on Human Rights and Gender Equality for Immigrant Women",
-            "d": "A policy forum in South Korea examines gaps in family protection, employment, and healthcare for women with migrant backgrounds.",
-            "body": [
-              "South Korea has held a policy forum focusing on the human rights and gender equality of immigrant women, including victims of domestic violence, foreign female workers, and marriage migrants.",
-              "Language barriers, dependent residency status, and informal employment make these women especially vulnerable. Including them in gender equality policy is essential for a truly inclusive social safety net."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "환경일보",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ocVhEVnRGeEJpazlxQmlwNVZlRzltTnJ0NnlrVms1d1ZYRTJpblh0cWd3ekVHQlU5OEtHRTc1alZjY0FpaUdfUUI2cmYxNjl2V0xGSUh0NHFRcUkzX1ZVdWlwR2x1U0U0?oc=5",
-          "region": "东亚"
-        }
-      ]
-    },
-    {
-      "cat": "科技与公益",
-      "en_cat": "Tech and Philanthropy",
-      "items": [
-        {
-          "id": "012-9",
-          "t": "加纳北部妇女赋权项目报告23.3%改善",
-          "d": "一个国际发展项目量化评估显示，加纳北部妇女在决策、收入等赋权指标上取得改善。",
-          "body": [
-            "一个在加纳北部实施的妇女赋权项目发布了最新评估结果，称参与妇女的赋权综合指标改善了23.3%。这一数字被用于说明项目干预在提高女性收入和家庭决策权方面的成效。",
-            "这类项目通常结合小额信贷、农业技术培训和社区性别意识教育，以帮助女性获得独立经济来源，并在家庭和社区中争取更大话语权。量化评估虽便于向上级和资助方展示成果，但难以完全捕捉权力关系的微妙变化。",
-            "对妇女赋权进行百分比排名，可能掩盖项目受益者内部的差异，也无法说明改善是否可持续。不过，公开数据至少提供了一次检视：国际援助如何在务实的指标与真实的女性生活之间找到平衡。"
-          ],
-          "why": "一条项目新闻给出23.3%的精确数字，背后是把复杂的女性生活压缩成可报告的指标。",
-          "en": {
-            "t": "Women's Empowerment Project in Northern Ghana Reports 23.3% Improvement",
-            "d": "An international development project reports a 23.3% improvement in composite women's empowerment indicators in northern Ghana.",
-            "body": [
-              "A women's empowerment project in northern Ghana has reported a 23.3% improvement in indicators such as income and household decision-making. The figure is used to demonstrate the impact of microcredit, agricultural training, and community education.",
-              "While quantifiable results help secure funding, they cannot fully capture changes in power relations. The challenge remains how to measure real and lasting shifts in women's autonomy rather than short-term gains."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "MyJoyOnline",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYjFnQ3l0V1JkcUhXM2RBQWFGV0VmT1VuUjN3TmMzYklzbk8yOXU4cnBYS3pZWUpoS3pUYWV3Y1QzNy0zWW9ndDBwMVlXdWxhNE5oZHhSRTV1SHo0dFJkTF9pY0YzWWhpOE8xT19yS05fdEJPWHJpNjJib3Y4bGx2Z1ZnenNlWlhjOUZEMlR4Uk9VRWt0RDZyT2FsTWpIRW81Q3RCT0xEZ2hybTdOR0E?oc=5",
-          "region": "非洲"
-        }
-      ]
-    },
-    {
-      "cat": "国际",
-      "en_cat": "International",
-      "items": [
-        {
-          "id": "012-10",
-          "t": "国际专家呼吁打击针对举报暴力女性的滥用诉讼",
-          "d": "欧洲委员会专家会议指出，施暴者利用诉讼恐吓公开讲述暴力经历的女性，要求各国采取行动。",
-          "body": [
-            "欧洲委员会一场国际专家会议呼吁各国正视一种针对女性的报复手段：对公开讲述暴力经历的女性提起滥用诉讼。这些诉讼常以诽谤、名誉侵权等名义出现，目的并非胜诉，而是消耗和恐吓。",
-            "滥用诉讼与家庭法、监护权争议相交织，有时还伴随刑事反诉，令原本的受害者被迫长期应诉，陷入经济与精神双重压力。举报暴力的女性因此可能选择沉默，避免二次伤害。",
-            "越来越多国际机构讨论立法限制此类滥用诉讼，例如对明显无依据的起诉进行早期驳回，并培训法官识别报复性诉讼。若缺少具体机制，法律也可能成为施暴者延续控制的工具。"
-          ],
-          "why": "施暴者把法庭当成报复工具，用诽谤诉讼让举报暴力的女性闭嘴，这种手法比直接威胁更隐蔽。",
-          "en": {
-            "t": "International Experts Urge Action Against Abusive Lawsuits Targeting Women Reporting Violence",
-            "d": "A Council of Europe expert meeting calls on states to address retaliatory lawsuits used to silence women who speak out about violence.",
-            "body": [
-              "International experts convened by the Council of Europe warn that abusers are increasingly using defamation and libel suits to intimidate women who report violence. These lawsuits often aim to exhaust and silence survivors rather than win.",
-              "States are urged to adopt early dismissal mechanisms and train judges to recognize retaliatory litigation. Without such measures, the legal system can become another tool of control for perpetrators."
-            ]
-          },
-          "img": "assets/img/podium.png",
-          "src": "www.coe.int",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaF9RVHQ4dVBpVEhwejFrZy1JTG5nc3NlM3dIQXVmeHRNWnRWZlNiQXYxczRad0lQekpZUVhmSFhQY1MxdmxhQy1ZSEhhOVBENlUxZVpxZ2t5QmlzbTh0SnJzZ2VwM3pmMkFoOW1IRWpoeTAyXzRZVUhlWEZ3dENLY291NUFXZDVxVVlXaURubGhhMF9mX3hJalR3em1iTllrT2x6c2J6SGp2SElqbldMTDNXTUxpS0p1a09DM1IyM29PdVZQY2R1a0d2Rnk2UQ?oc=5",
-          "region": "全球"
-        }
-      ]
-    },
-    {
-      "cat": "健康与权益",
-      "en_cat": "Health and Rights",
-      "items": [
-        {
-          "id": "012-11",
-          "t": "阿富汗女性医疗受限加剧，权利系统性倒退",
-          "d": "联合国妇女署指出，阿富汗对妇女女童的限制不断升级，基本医疗服务变得更加难以获得。",
-          "body": [
-            "联合国妇女署发布声明称，阿富汗妇女和女童的权利持续遭受系统性打击，医疗保健服务的获得受到日益严重的限制。许多女性无法独立前往医疗机构，女医务人员也面临就业限制。",
-            "按照现行规定，女性患者外出就医常需男性监护人陪同，且女性医护人员被禁止在多数岗位工作，导致医疗服务供应出现性别断裂。孕产妇和女童的常规健康检查因此被严重耽误。",
-            "当基本健康都受制于性别，权利的倒退已经直接威胁生命。国际机构持续记录和发布这些事实，是对否认与沉默的最小抵抗，但还需在援助与外交层面保持压力。"
-          ],
-          "why": "阿富汗女性的医疗限制很少被当作紧急新闻，但它每天都在造成无法统计的延误与死亡。",
-          "en": {
-            "t": "Healthcare Restrictions Deepen for Afghan Women as Rights Erode",
-            "d": "UN Women says Afghan women and girls face escalating restrictions that are cutting off access to essential healthcare services.",
-            "body": [
-              "UN Women has warned that Afghan women and girls are experiencing systematic erosion of rights, with growing restrictions on healthcare. Many women cannot visit medical facilities without a male guardian, and female health workers face employment bans.",
-              "When basic health depends on gender, rights violations directly threaten lives. International bodies continue to document these restrictions, but stronger diplomatic and aid pressure is needed."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "UN Women",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcEVhUGtaS3ZnR1Brc29wczRzX2F0U2MxOW41M2NGTkR0SnVRZi1UOTJ5enU5c2Fuei1OZl9ZWllkdFVXcFdmOFRCc2hBLWVmXy1vaWRIS0xKSzRZVTk2LVdubWJ3eTZLcVlpTlRtN3RhNkxDS1J4UW02VzVYODNWQlBSSS1pdUFNYzZIcmhMLUdwWHhFaHpET1E5X2FsX0ZETEVjaHFMdV9RUjN4b1NF?oc=5",
-          "region": "南亚"
-        }
-      ]
-    },
-    {
-      "cat": "体育",
-      "en_cat": "Sports",
-      "items": [
-        {
-          "id": "012-12",
-          "t": "尼斯足球俱乐部加入反对暴力侵害女性行动",
-          "d": "法甲尼斯俱乐部承诺在球场内外开展反暴力倡导，利用体育影响力推动性别平等。",
-          "body": [
-            "法国尼斯足球俱乐部宣布参与反对暴力侵害女性的行动，计划在比赛日、社区活动和球队内部开展宣传与培训。这一承诺正值国际社会关注女性暴力议题之际。",
-            "男子足球拥有庞大的观众群体，但针对女性的暴力长期以来在体育文化中被边缘化，更衣室中的性别歧视和暴力玩笑常被当作无关紧要。体育机构公开反暴力，有助于挑战这种氛围。",
-            "表态不能只停留在球衣标语或比赛日海报。真正的改变需要俱乐部建立举报渠道、对球员和员工进行常态培训，并把反性别暴力的价值观落实到机构治理中。"
-          ],
-          "why": "足球俱乐部是最具男性气概符号的场所之一，公开反对性别暴力，比公益广告更有冲击力。",
-          "en": {
-            "t": "OGC Nice Joins Action Against Violence Against Women",
-            "d": "The French football club OGC Nice pledges to promote anti-violence messages in stadiums and communities.",
-            "body": [
-              "OGC Nice has announced its commitment to combat violence against women through campaigns at matches, in communities, and within the club. Men's football has a huge audience, making this an important platform for changing attitudes.",
-              "However, symbolic support is not enough. The club must establish reporting channels, provide regular training, and embed anti-violence values in its governance."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "OGC Nice",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVJQYzE2Zy1hLW1qSmNVUjNCT0xLaW5OS3VoNVlmNVJqSVFkNWlySENqLS1DSnBVLWtKYUt2ZkhONXZ4RFlNdm5oOEZVcy1yRkRkZXpxcS1FWEtCeTNlZXlHQkNzY2ZZb0k5dUJqNGluaFdNeGc5d1VpZVFjUWdLOGNMSnlyWTFtVHl4SlZMSWZSdE42VUNFU25ySElXSk91b0E?oc=5",
-          "region": "欧洲"
-        }
-      ]
-    }
-  ]
-},
-{
-  "id": "011",
-  "date": "2026-11-20",
-  "period": "2026.11.16 – 2026.11.22",
-  "title": "全球女性权益动态：从薪酬裁决到文化行动",
-  "summary": "本期聚焦韩国、日本、越南、叙利亚、阿富汗、新西兰、澳大利亚、巴西、墨西哥与美国等地女性议题，涵盖法律诉讼、职场平等、数字安全与文化表达，呈现女性在结构性不公中的持续行动。",
-  "en": {
-    "title": "Global Women's Rights: From Pay Equity to Cultural Action",
-    "summary": "This edition highlights women's issues across East Asia, Southeast Asia, the Middle East, South Asia, Oceania, Latin America, and North America, covering legal challenges, workplace equality, digital safety, and cultural expression."
-  },
-  "img": "assets/img/womens-rights.png",
-  "watch": {
-    "name": "奥兰普·德古热",
-    "name_en": "Olympe de Gouges",
-    "role": "作家、女权活动家",
-    "role_en": "Writer and feminist activist",
-    "region": "欧洲",
-    "why": "她在1791年发表《女权与女公民权宣言》，主张女性与男性享有同等公民权利，后因此被处决。其思想成为现代女权主义的源头之一。",
-    "why_en": "She published the Declaration of the Rights of Woman and of the Female Citizen in 1791, demanding equal citizenship for women. Her ideas remain foundational to feminist thought.",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUEVjc18tSjkzVWE5LUpZdjVuZ1llcmRfandVOGJla0JBSjM5VDgzaGYwX3Y2bEp0YTRWeVRsZTBIR0V3SEtJdlAyc0FKc0J1THMxOWZGYXBaZG5fUWFmN2pDYTJUV3dHZGNycnAwV2VhOWlXbWR3bmQ4UFBPcmtlbDd5R29QNjdkczktQ0gtWTBhZTdnd3hpNXE2ZVhuTDh0YXdMdWQtMHBNX1hUdjQ1eVhFSzZtM1RMVWdTMEp4aHp5VzU0V3JtTVFB?oc=5",
-    "img": ""
-  },
-  "picks": {
-    "film": "《无依之地》",
-    "book": "《那不勒斯四部曲》",
-    "art": "辛迪·舍曼"
-  },
-  "sections": [
-    {
-      "cat": "社会",
-      "en_cat": "Society",
-      "items": [
-        {
-          "id": "011-1",
-          "t": "韩国女性财团启动2027性别平等社会项目征集",
-          "d": "该财团公开征集创新方案，寻找促进性别平等的新尝试，支持民间团体与个人参与社会变革。募集项目预计于2027年实施，聚焦结构性性别不公与日常实践。",
-          "body": [
-            "韩国女性财团近日宣布启动“2027性别平等社会营造项目”公开征集，面向社会广泛寻找能够推动性别平等的新尝试。征集范围包括但不限于教育、媒体、职场与社区领域，投稿者需提交具体可行的项目方案。财团表示，希望通过开放平台发现未被主流话语覆盖的性别议题与创新实践。",
-            "韩国女性财团长期致力于支持女性权益与性别平等事业，通过资助和孵化项目推动制度改善。近年韩国社会围绕性别冲突与平等立法争议不断，民间基金会的角色日益重要。此类征集通常为小额资助，但能帮助草根组织和个人启动项目，缓解资源匮乏困境。",
-            "公开征集的意义不仅在于资金支持，更在于承认性别平等需要持续的社会实验。它把改变的可能交还给普通人，而非仅依赖政府或大机构。这也反映出官方政策与民间诉求之间的落差，民间力量正在寻求自己的路径。"
-          ],
-          "why": "一个民间基金会用公开征集的方式寻找性别平等方案，说明资源与渠道仍稀缺。",
-          "en": {
-            "t": "Korean Women's Foundation launches call for gender equality projects",
-            "d": "The foundation invites public proposals for innovative initiatives to promote gender equality, supporting grassroots organizations and individuals to drive social change. Projects are expected to be implemented in 2027.",
-            "body": [
-              "The Korean Women's Foundation has announced an open call for '2027 Gender Equality Society Projects', seeking new approaches to advance gender equality. Submissions may cover education, media, workplace, and community fields, with applicants required to propose practical plans.",
-              "This call highlights the role of civil society in addressing gender inequality amid ongoing social debates. Small grants can empower grassroots initiatives that often lack stable funding and institutional support."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "더나은미래",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RbnA5dDBuOTVyamJzdEhNbWRxWU5ESEY3bWFqYl9EaWowcXMwWU93LXpxZDBHVXdFS09kSWdLQklxTmlnYXFMaVR0dVR6YXRhX3c?oc=5",
-          "region": "东亚"
-        },
-        {
-          "id": "011-2",
-          "t": "叙利亚会议呼吁共同责任以结束对妇女暴力",
-          "d": "一场聚焦妇女权益的会议在中东地区召开，与会者强调结束针对妇女的暴力需要全社会共同承担责任，并呼吁加强法律保护与社区干预。会议涉及冲突后地区妇女安全议题。",
-          "body": [
-            "中东地区近日举行一场以“结束对妇女暴力”为主题的会议，与会者包括地方组织与妇女代表。会议强调，家庭暴力、冲突性暴力与制度性歧视相互交织，需要政府、社区与民间团体共同行动。会议呼吁落实保护妇女的法律与政策。",
-            "中东多国长期受冲突影响，妇女在流离失所与安全危机中承受更高暴力风险。同时，法律体系对家庭暴力惩治不足，传统观念常将暴力归为私事。此次会议将焦点从“受害者责任”转向“共同责任”，试图改变归因方式。",
-            "共同责任框架的提出，意味着结束对妇女暴力不是妇女自身的问题，而是整个社会的义务。在冲突后重建中，妇女安全直接关系到和平与稳定的可持续性。会议成果能否转化为实际行动，仍有待观察。"
-          ],
-          "why": "一场会议明确使用“共同责任”来定义结束对妇女暴力，突破了个人归因。",
-          "en": {
-            "t": "Conference in Syria calls for shared responsibility to end violence against women",
-            "d": "Participants at a Middle East meeting emphasized that ending violence against women requires collective action from governments, communities, and civil society, with stronger legal protections.",
-            "body": [
-              "A conference in Syria focused on ending violence against women brought together local organizations and women's representatives. It stressed that domestic and conflict-related violence are interconnected and demand joint responsibility.",
-              "The framework shifts the burden from individual victims to society as a whole. In conflict-affected regions, women's safety is critical for sustainable peace, but legal enforcement remains weak."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "ANHA",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE44STVTeUdtZXY1QV9pSmgtMVRKTm1SOVpVXzNmUnVQTDYtNnZuNVVUN3BUcW5oR0RyTnA4YS1ROGN0MU9sZmc?oc=5",
-          "region": "中东"
-        }
-      ]
-    },
-    {
-      "cat": "政策与法律",
-      "en_cat": "Policy & Law",
-      "items": [
-        {
-          "id": "011-3",
-          "t": "日本作家就旧宫家养子制度提起诉讼 称构成女性歧视",
-          "d": "作家小林善范向国家索赔100万日元，主张旧宫家养子制度本质上是对女性的歧视，并质疑现行皇室继承规则排除女性皇族继承权。诉讼引发对皇室制度与性别平等的讨论。",
-          "body": [
-            "日本作家小林善范近日向法院提起诉讼，要求国家赔偿100万日元，认为旧宫家养子制度涉及血统与女性歧视。他主张应恢复女性皇族的继承权利，并批评现行制度将女性排除在皇位继承之外。案件已进入司法程序。",
-            "日本皇室典范规定皇位仅由男性继承，女性皇族婚后必须脱离皇籍。近年日本社会对女性天皇的讨论逐渐升温，但保守势力仍以传统为由反对改革。小林善范的诉讼试图通过法律途径挑战这一性别不平等的制度安排。",
-            "该诉讼若被受理，将迫使司法系统回应皇室制度中的性别歧视问题。它不仅是个人维权，更触及国家象征与性别平等的张力。在宪法保障男女平等的背景下，皇室继承规则的特殊性受到拷问。"
-          ],
-          "why": "一位男性作家为女性皇族继承权提起诉讼，挑战被默认的性别规则。",
-          "en": {
-            "t": "Japanese writer sues government over imperial succession gender bias",
-            "d": "Writer Yoshinori Kobayashi seeks 1 million yen in damages, arguing the old imperial branch adoption system discriminates against women and excludes female members from succession.",
-            "body": [
-              "Yoshinori Kobayashi has filed a lawsuit against the state, claiming the old imperial branch adoption system is discriminatory and demanding 1 million yen. He contends that female imperial members should have equal succession rights.",
-              "Japan's Imperial Household Law restricts the throne to males, and women lose royal status upon marriage. This case challenges that gender inequality through the courts, reflecting broader public debate over female emperors."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KTWFJV2F4a0cyTVV0ZnpPUmVWTkxRY0x5MEllWHRaLW9FaFB4aFJSOWtkay1Ubk9YeVdob0Z6d2dzZEFBQndxZEVYbmoxZ3VZVlMxeW1sMHNPUmxIN1dRS2xEdjdLUmZsVmlEN25hSVVCbWZaanFoUVlXVm80Y0U?oc=5",
-          "region": "东亚"
-        },
-        {
-          "id": "011-4",
-          "t": "新西兰法院裁定政府薪酬公平改革侵犯女性权利",
-          "d": "高等法院认定政府推行的薪酬公平调整方案非法损害了女性权益，特别是低薪女性主导行业的薪酬评估与补偿机制。该裁决被视为历史性胜利，要求政府重新制定公平标准。",
-          "body": [
-            "新西兰高等法院近日作出判决，确认政府在薪酬公平改革中的某些调整非法侵犯了女性权利。法院认为，政府对低薪女性主导行业的薪酬评估方法存在缺陷，导致补偿不足。该裁决具有历史意义，迫使政府重新审视相关立法。",
-            "新西兰长期存在性别薪酬差距，女性多集中于护理、教育等低薪行业。薪酬公平制度旨在通过跨行业比较，纠正女性主导行业系统性低估。然而政府此前的调整被指削弱了机制效力，引发工会和妇女组织诉讼。",
-            "法院裁决重申了同工同酬原则的宪法地位，表明薪酬公平不是可以随意缩水的政策选项。它也提醒其他国家，法律承诺若不落实为具体机制，女性仍将承受结构性不公。后续政府的执行态度是关键。"
-          ],
-          "why": "法院罕见地裁定政府薪酬政策本身违法，而非仅处理个案歧视。",
-          "en": {
-            "t": "New Zealand court rules government pay equity changes breached women's rights",
-            "d": "The High Court found the government's adjustments to pay equity legislation unlawfully harmed women, especially in female-dominated low-paid sectors. The ruling is hailed as historic.",
-            "body": [
-              "New Zealand's High Court has ruled that the government's changes to pay equity provisions unlawfully breached women's rights, particularly affecting those in female-dominated low-paid jobs. The decision requires the government to revisit its approach.",
-              "This ruling reinforces equal pay principles and challenges the tendency to weaken pay equity mechanisms. It has significant implications for how governments value work traditionally done by women."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "1News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMHBvRmQzdXlmcTQ3OGxURXNZZ2hfRHE1RkpENENKaVRhajM4b1NEZXFkeTRLZS1YVl9lMW5VVTlxSjNJWDg1N2xBSmwwY0x6WDN6S2lPWjB6MzFLZGJxVmwteWtXa2RDU2xtZHJNV3dJSmdxMHZSYTNXbHNsOVBVOWs3SUk0RTlHNEk4bjdTT00yd21Ja2JrS2I3bVV0eXV6UVE?oc=5",
-          "region": "大洋洲"
-        },
-        {
-          "id": "011-5",
-          "t": "墨西哥农业部门称妇女土地权利仍是重大挑战",
-          "d": "墨西哥农业检察官办公室指出，农村妇女获得土地所有权与使用权的比例显著偏低，土地权利不平等阻碍女性经济独立与农业生产。机构呼吁改革土地分配与继承制度。",
-          "body": [
-            "墨西哥农业检察官办公室近日表示，保障妇女土地权利仍是农村领域的重大挑战。数据显示，女性在土地所有权和使用权中的占比远低于男性，且在继承和分配中常被排斥。官方呼吁采取措施矫正这一不平等。",
-            "在墨西哥农村，土地是生产与生计的核心资源，但传统习俗和法律实践倾向将土地传给男性。妇女即使参与农业劳动，也缺乏正式权利，难以获得贷款与技术支援。这加剧了农村贫困的女性化。",
-            "土地权利不仅关乎经济，也关乎女性在家庭与社区中的议价能力。拥有土地的女性更能抵御暴力、保障子女教育。墨西哥的挑战反映出全球南方国家普遍存在的性别与土地结构问题。"
-          ],
-          "why": "官方机构公开承认妇女土地权利不平等，并将之列为重大挑战，并不常见。",
-          "en": {
-            "t": "Mexico says women's land rights remain major challenge in agriculture",
-            "d": "The Agrarian Prosecutor's Office states that women's access to land ownership and use is significantly lower than men's, hindering economic independence. Reforms in distribution and inheritance are urged.",
-            "body": [
-              "Mexico's Agrarian Prosecutor's Office has identified women's land rights as a major challenge, noting that women hold a much smaller share of land ownership and use. Official data shows persistent exclusion in inheritance and allocation.",
-              "Land is critical for rural livelihoods, yet traditional norms favor male heirs. Without formal land rights, women face difficulties accessing credit and agricultural support, deepening feminized poverty."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "La Jornada",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdU91cXd5cDhSdnVpSll3Ni1vRVBEVUExakFOMXh6eGd5aEc0Tjh0QXg5VzhvUkNmbGUyN2hnY0NGSHVQazJSdk9IOExNS2g1VW9VSUM5LU4yakN4MHFacTFVNXJYcE85QkZTOEI1RG83WUl5YWpsU095d0xNWXR0QjJtcEU2MkhSNkpPS1J4UVl2N3pEZ25LU0Rfdl9VYzkyMXZldlM0enAtY3NDUWx0WXdKdEdyNkZOb1h0UE9BdU5BN2NFamNUTHh2TjF6VkpxNmwtMlRjODhFWUpQSWV3b2xhRF9UQ19IMjJyQ0YyRUJJaGlnMDdv?oc=5",
-          "region": "拉美"
-        }
-      ]
-    },
-    {
-      "cat": "职场平等",
-      "en_cat": "Workplace Equality",
-      "items": [
-        {
-          "id": "011-6",
-          "t": "越南宁平电力公司推动性别平等与女性职业进步",
-          "d": "该公司在运营中引入性别主流化措施，提升女性员工参与决策与技术岗位的比例，并开展专项培训与晋升支持。此举被视为国有企业推进职场平等的实践样本。",
-          "body": [
-            "越南宁平电力公司近期推出系列措施，旨在提高性别平等并促进女性员工职业发展。具体包括增加女性在技术与管理岗位的比例、提供针对性培训以及建立公平晋升机制。公司表示，将性别平等纳入企业日常运营。",
-            "能源与电力行业长期以男性为主导，女性多集中在行政或后勤岗位，职业天花板明显。越南政府近年来倡导性别主流化，要求国有企业在用工和晋升中消除性别歧视。宁平电力公司的做法顺应这一政策方向。",
-            "企业层面的性别平等实践比法律条文更贴近日常，它直接改变女性员工的经济地位与职业预期。如果此类措施能持续并推广，可能带动整个行业的文化转变，让更多女性进入技术核心领域。"
-          ],
-          "why": "一家电力公司主动推进性别平等，在男性主导行业里显得反常。",
-          "en": {
-            "t": "Vietnam's Ninh Binh Power Company promotes gender equality",
-            "d": "The company implements gender mainstreaming measures to increase women's representation in technical and managerial roles, offering training and fair promotion opportunities.",
-            "body": [
-              "Ninh Binh Power Company in Vietnam has introduced measures to advance gender equality and women's career growth, focusing on technical and management positions. It provides targeted training and equitable promotion pathways.",
-              "The energy sector has long been male-dominated. By embedding gender equality into operations, this state-owned enterprise aligns with national policies and challenges occupational segregation in a traditionally masculine industry."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRktjY3NlU1RkY2xfYnc3cHZUcEZsVVhnWTU1RU04d3JiMWt6TUZmdnR0ZkdabTFSQjZYejNhNDJPZHk4LUNsX1R4VzZTdllkMW9ybmhtM1lLWEhaTU02dmk4b2ZTZm9VdEQ0bTdmTG02TXdrNjUtSVg4bDYzY1RSSlhYcW9CdmpucVVIYUU3OFBKMzVxR28wbEFmU1ZNMGVtZmVfazluQmRpYkhNdFN2M3A3VQ?oc=5",
-          "region": "东南亚"
-        },
-        {
-          "id": "011-7",
-          "t": "澳大利亚性别薪酬差距首次降至20%以下",
-          "d": "最新数据显示澳大利亚全国性别薪酬差距降至20%以下，创历史新低。改善主要来自低薪女性行业薪酬调整与政策推进，但女性仍比男性平均收入低近两成，结构性差距犹存。",
-          "body": [
-            "澳大利亚统计局公布的最新数据显示，全国性别薪酬差距首次降至20%以下，这是自记录以来的最低水平。性别薪酬差距衡量男女全职平均周薪的差异，下降意味着女性相对收入有所改善。",
-            "推动差距缩小的因素包括低薪女性主导行业的薪酬调整、提高最低工资以及企业薪酬透明化措施。不过，行业性别隔离依然严重，女性在兼职和临时岗位中占比过高，抵消了部分进步。",
-            "突破20%的心理关口具有象征意义，但距离真正同工同酬仍有很长的路。薪酬差距不仅是数字，它累积成女性一生的收入劣势，影响退休储蓄与经济安全。持续的政策关注不可或缺。"
-          ],
-          "why": "首次跌破20%看似进步，但女性仍平均少拿近五分之一的收入。",
-          "en": {
-            "t": "Australia's gender pay gap drops below 20% for first time",
-            "d": "New data shows Australia's gender pay gap fell below 20 percent for the first time, aided by pay adjustments in female-dominated low-paid sectors, though structural gaps remain.",
-            "body": [
-              "Australia's national gender pay gap has dropped below 20 percent for the first time on record, according to official statistics. The improvement reflects pay rises in low-paid female-dominated industries and minimum wage increases.",
-              "Despite this milestone, occupational segregation and overrepresentation of women in part-time roles continue to drive the gap. Continued policy efforts are needed to address long-term income inequality."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "The West Australian",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTExlb1VJZjJheTlCaUVsdDZWV3pYaWoyaW9rdXRTZUNkN2c5Y0FZNVpRbmJjNlB6Vk9td0VSVzRJaU11MnNrOFlOR2d1Z1VVMnZ3ZjhZSDNvRUt6cC1aRTB6OU1sQWxMRm42TUZpbE5xWm1GQUtHbC04T0FjSGFMek01Q190ZGZRYnRtRXVRMmlyS1REOWVzV3FMQXoyak9QMjA2RWJpaGNCYkxZcVJ1eFd3ZWlpNWl5YUViSVM4bm1SZkx6WVBQUXNrLVlfenhLakc1QWh3RWRZWjdxQmtGY0M4N3h3VzFyV3RJdFpoQTBsU0JYNF92MTVLSmc?oc=5",
-          "region": "大洋洲"
-        }
-      ]
-    },
-    {
-      "cat": "科技与公益",
-      "en_cat": "Tech & Philanthropy",
-      "items": [
-        {
-          "id": "011-8",
-          "t": "巴西政府发起保护数字环境中女性安全的运动",
-          "d": "巴西政府启动专项运动，旨在防范网络暴力、未经同意传播私密影像与数字跟踪等侵害女性行为。运动将通过宣传、举报渠道与法律支持，提升女性在数字空间的安全感。",
-          "body": [
-            "巴西政府近日发起一项全国性运动，重点保护女性在数字环境中的安全。运动针对网络骚扰、仇恨言论、未经同意散布私密影像及跟踪等行为，提供举报指引与法律援助。官方表示，数字暴力同样构成对女性权利的侵犯。",
-            "随着社交媒体普及，针对女性的网络暴力日益严重，巴西女性常成为攻击目标。现行法律虽有处罚条款，但执行滞后，受害者往往面临二次伤害。新运动试图通过公共教育和技术手段降低风险。",
-            "数字空间并非法外之地，对女性的网络暴力会延伸至现实生活，造成心理与人身安全威胁。政府行动表明，保护女性权益必须适应技术变迁，同时需要平台、司法与社会协同应对。"
-          ],
-          "why": "政府专门针对数字暴力发起运动，说明线上侵害已被视为公共安全问题。",
-          "en": {
-            "t": "Brazil launches campaign to protect women in digital spaces",
-            "d": "The Brazilian government has started a national campaign to combat online violence against women, including harassment, non-consensual image sharing, and digital stalking.",
-            "body": [
-              "Brazil's government launched a campaign to protect women in digital environments, addressing online harassment, hate speech, and unauthorized sharing of intimate images. It includes reporting channels and legal support.",
-              "Digital violence has become a major threat to women's safety. This initiative recognizes that online abuse is a form of gender-based violence requiring coordinated action from state, platforms, and civil society."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "Agência Brasil",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXd1Z2hwaWZCWlRzamVkZ0ZzMTRUX0N6Y1dzZGg2REd4TGh2TnJYNHlOazFkV3VuaDdKYWl4ajlYVE1CcGlfcWR0a3lZNENvNnR3S0g3SnRoSnU2QWdjaHRnZjJKOWY1dGU3d21lUDR6MHE1b05HRjdlR2RNQWNrTk9mdzkwM3dvY1VmaGtudWlhQmJnaE1mYXdvXzdRc1prNlRzWWhqekpMX1pYUEdPWURmYWsxV2M1M3MxamNXaVZMZEpUa0E?oc=5",
-          "region": "拉美"
-        }
-      ]
-    },
-    {
-      "cat": "文化",
-      "en_cat": "Culture",
-      "items": [
-        {
-          "id": "011-9",
-          "t": "阿富汗女性通过议会大厦外艺术展呈现塔利班统治下的现实",
-          "d": "阿富汗妇女与女孩在议会大厦外举办艺术展示，以绘画、摄影等形式表达塔利班统治下的生活经历，揭露系统性歧视与性别隔离。活动由国际特赦组织支持，呼吁国际社会关注。",
-          "body": [
-            "阿富汗妇女与女孩近日在议会大厦外举办艺术展示，通过绘画、摄影和装置等形式，呈现塔利班统治下的真实生活。作品内容涉及教育限制、行动自由受限与家庭暴力等议题，直接呈现她们的日常困境。活动由国际特赦组织支持。",
-            "自塔利班重新掌权以来，阿富汗女性被系统性排除在公共生活之外：中学教育被禁止，工作机会大幅减少，外出需男性陪同。艺术成为她们发声的少数渠道之一，既能绕过封锁，又能触动国际受众。",
-            "这场展览将阿富汗女性的处境从新闻标题带到公共空间，迫使观众面对具体的人与故事。它也挑战了“受害者无声”的刻板印象，展示女性的主体性与创造力。国际社会的回应将影响未来的支持力度。"
-          ],
-          "why": "阿富汗女性用艺术在议会外亮相，把被禁止的声音变成可见的图像。",
-          "en": {
-            "t": "Afghan women use art outside parliament to show life under Taliban rule",
-            "d": "Afghan women and girls held an art display outside parliament, using paintings and photos to reveal daily realities of systemic discrimination and gender apartheid under Taliban rule.",
-            "body": [
-              "Afghan women and girls organized an art exhibition outside the parliament building, showcasing works that depict restricted education, limited mobility, and domestic violence under Taliban rule. Amnesty International Australia supported the event.",
-              "Art has become one of the few available channels for Afghan women to speak out. The exhibition brings their individual stories into the public sphere, pushing back against the erasure of women's agency."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Amnesty International Australia",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZk9UWHpyMjRicFZsS01ud0ZpekRTbTdfbmsyRUZTMWNVMGN4cndWVkFsS0E1djhPN2laSlJuQ3dVLU5OeVdMUm5qMm9NbmFGS3pOOE9jdV9zSDB6MWFVUHdPNXhiRmZvM0RtRjIyQ3pUMzdPX2l1N1NUbnRoel9RR0pHa2RHQi1sM01zaEpGSGhrQi1HeUNqenhvYXBpUHJTeUxQVFd5aTgyMV9QQWVibWhmbmpwSE5iZHRQTmwyQTA5VDR6Q2p1WDNB?oc=5",
-          "region": "南亚"
-        },
-        {
-          "id": "011-10",
-          "t": "波特兰揭幕纪念十位妇女参政论者的壁画",
-          "d": "美国波特兰市揭幕一幅公共壁画，纪念十位为女性投票权斗争的先驱。壁画位于公共场所，旨在让公众记住女性参政运动历史，并激励当代性别平等行动。",
-          "body": [
-            "美国波特兰市近日揭幕一幅大型壁画，纪念十位在妇女参政运动中作出贡献的女性。壁画描绘了这些活动家的肖像与标语，安装在城市公共空间，向路人展示争取女性投票权的历史。",
-            "美国妇女在1920年获得宪法保障的投票权，但运动历经数十年，许多有色人种女性直到更晚才真正享有此权利。波特兰壁画的十位人物来自不同背景，反映了运动的多元性。此类公共艺术常被用作历史教育工具。",
-            "壁画不仅是纪念，也是对当下的提醒：投票权并非天然赋予，而是抗争结果。在部分国家与地区，女性仍无法平等参与政治。公共艺术让历史走进日常，激发对民主与平等的持续讨论。"
-          ],
-          "why": "壁画选在公共场所，让被历史课本简化处理的女性抗争变得可见。",
-          "en": {
-            "t": "Portland unveils mural honoring ten suffrage women",
-            "d": "A public mural in Portland, USA, commemorates ten women who fought for women's voting rights, bringing their stories into everyday public space.",
-            "body": [
-              "Portland has unveiled a large mural honoring ten women who played key roles in the suffrage movement. The artwork features their portraits and slogans, placed in a public space for passersby.",
-              "The mural reminds viewers that voting rights were hard-won and that the movement was diverse, though many contributions remain underrepresented. Public art serves as a living history lesson."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkZwZWR4RzhEYlNiMkVlbkZNRF9jbDNNOTExZUx3WGNodWdkandhNnBaa0NiaTFoeU9DejFUbzhUVFdiSnRRLXBZVWxxUlg4WmQtZjhtbmYtRUR4MmhyUW5NY3ZoWEMyU3I3TVpnVzFocHlTemZIMDJxS01hdzJ1QWJOZGMzeGJoOWRQZ2NLTzJ6aElxSWdmWW50cmtYMjg?oc=5",
-          "region": "北美"
-        }
-      ]
-    }
-  ]
-},
-{
-  "id": "010",
-  "date": "2026-11-13",
-  "period": "2026.11.09 – 2026.11.15",
-  "title": "全球女性权益周报：政策突破、健康风险与基层反抗",
-  "summary": "本期聚焦匈牙利批准《伊斯坦布尔公约》、英国年轻群体暴力风险评估、美国女性长途行走，以及非洲、东南亚、中东等地的性别平等行动，呈现制度推进与日常挑战并存的复杂图景。",
-  "en": {
-    "title": "Global Gender Equality Digest: Policy Progress, Health Risks, and Grassroots Resistance",
-    "summary": "This week covers Hungary's move to ratify the Istanbul Convention, a UK risk assessment on violence against young people, a women's rights walk in the US, and gender equality actions across Africa, Southeast Asia, and the Middle East."
-  },
-  "img": "assets/img/womens-rights.png",
-  "watch": {
-    "name": "Marcela Lagarde",
-    "name_en": "Marcela Lagarde",
-    "role": "女性主义学者/行动者",
-    "role_en": "Feminist scholar and activist",
-    "region": "拉美",
-    "why": "她长期参与墨西哥女性主义运动，推动将杀害女性纳入刑法，并提出“女性杀害”概念，使性别暴力获得法律命名，影响拉美多国立法与公共讨论。",
-    "why_en": "She has long worked in Mexico's feminist movement, helping to criminalize femicide and giving legal language to gender-based killings.",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSzItTXYzNHczVm5WMFBhM3BvTWlwRzVwY0MxdU5weUVaaS01UDhoS1ZYUjluZFpOdDU2RlYxMTNFVU1sei1XYlJyZG1oZ2I5SGJGR3JJSTZON3huMEc0OW1VZmN6WnhzcXo3S3pEZXdGcnRlMnNNVG54b1hyc1hXeE9pMEo3cUVEd0luZnUzeFMwanFTaTBYRjF1OTRRSC0wdWh0WkNzTHdSNm1ZTzZLUnJjM3dzZWEzV1pV?oc=5",
-    "img": ""
-  },
-  "picks": {
-    "film": "正发生",
-    "book": "使女的故事",
-    "art": "乔治亚·欧姬芙"
-  },
-  "sections": [
-    {
-      "cat": "政策与法律",
-      "en_cat": "Policy & Law",
-      "items": [
-        {
-          "id": "010-1",
-          "t": "匈牙利将批准《伊斯坦布尔公约》打击对女性暴力",
-          "d": "匈牙利政府宣布将批准欧洲委员会《伊斯坦布尔公约》，该公约旨在预防和打击暴力侵害妇女和家庭暴力，此前匈牙利曾长期拒绝。",
-          "body": [
-            "匈牙利政府近日表示将批准《伊斯坦布尔公约》，这是欧洲委员会为预防和打击暴力侵害妇女及家庭暴力制定的法律文书。此举意味着该国将接受公约设定的预防、保护、起诉和协调政策框架。",
-            "此前匈牙利是少数尚未批准该公约的欧盟成员国之一，国内保守派曾以“破坏传统家庭价值观”为由反对。公约要求缔约国建立庇护所、强奸危机中心和免费热线等服务，并推动警察与司法系统改革。",
-            "批准公约将有助于把性别暴力纳入匈牙利法律优先事项，但执行效果仍取决于资源投入与政治意愿。舆论认为这是回应欧洲压力与国内妇女运动的结果，能否真正改善受害者处境有待观察。"
-          ],
-          "why": "匈牙利曾是欧盟中拒绝《伊斯坦布尔公约》的少数国家，此次转向出人意料。",
-          "en": {
-            "t": "Hungary to Ratify Istanbul Convention Against Violence Toward Women",
-            "d": "Hungary has announced it will ratify the Council of Europe's Istanbul Convention on preventing and combating violence against women and domestic violence. The move follows years of resistance.",
-            "body": [
-              "Hungary's government said it would ratify the Istanbul Convention, a legal instrument designed to prevent violence against women and domestic violence, and to hold states accountable for protection and prosecution.",
-              "The decision marks a reversal after years of conservative opposition. Implementation will require funding for shelters, hotlines, and law enforcement training; rights groups urge attention to enforcement beyond formal approval."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "franceinfo",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcW15d2dobGxfTXJfRUpRTzdvY1ZtTDR2cFNvZGhlSHVNdWEwU3pVcGtpb3FnSjJMNDJtWXZBSUFVS0MtaWFETUIwdVA1el95Z2xNc3pnRWcxYkRHTW8wLVFINE83X2hYa0hiNE9WLTZxaHdGM1VOT0FUcjk4cTZkcW5yTWRCckFvd012TV9mc01vRGN0QnVSV2VBR3FFcTViLXFHSXVUUGFCOEVidXNmRm9Sb0tkeXk5d1JRVlhfM00ydG5OTG1Kek9EN1RMTjM5QVVra2JEMkVESWVOb1VTTXlDejVrM0xUWExibkV0a0lmMFU?oc=5",
-          "region": "欧洲"
-        },
-        {
-          "id": "010-2",
-          "t": "尼日利亚女性要求土地财产政策更多参与",
-          "d": "尼日利亚女性权益组织呼吁政府在土地与财产权政策制定中增加女性代表，指出现行规则常忽视女性在农业生产和家庭资产中的实际贡献。",
-          "body": [
-            "尼日利亚多个女性团体呼吁国家在土地与财产权利政策中给予女性更大参与空间。她们指出，现有决策过程常由男性主导，导致女性难以在土地分配、继承和登记中获得公平对待。",
-            "在尼日利亚许多地区，女性承担大部分农业生产，却因习俗和法律障碍无法拥有土地。数据显示，女性获得土地所有权的比例远低于男性，这限制了她们获取贷款和改善生计的机会。",
-            "政策制定若继续忽视女性声音，不仅加剧经济不平等，也削弱减贫与粮食安全目标。分析人士认为，提高女性在土地治理中的代表性是打破贫困循环的关键步骤。"
-          ],
-          "why": "女性承担大部分农业劳动却很少拥有土地，这是长期被忽略的统计反差。",
-          "en": {
-            "t": "Nigerian Women Demand Greater Voice in Land and Property Policy",
-            "d": "Women's groups in Nigeria are urging the government to include more women in land and property rights policy-making, saying current rules overlook women's contributions.",
-            "body": [
-              "Nigerian women's organizations are calling for greater participation in land and property policy. They argue that male-dominated decision-making often excludes women from land allocation, inheritance, and registration.",
-              "In many parts of Nigeria, women do most agricultural work but face legal and customary barriers to owning land. This limits their access to credit and economic independence, and undermines food security."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Punch Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ25nV3BFWUtVYWVCZS05UFFFSVhmMzM1d2F6WG5xTEhIRkhjNkV5RmhJd0FCVUg0Q082UG5hcUhGNEVmN3Y3Rks1cVR3VlZPNkx3czZzVnVoemtXMUJobnVxWExDRUlJYklibjZkMTF2Wk9KRnV1dzdkQ3N0bzZCQjFaMWI?oc=5",
-          "region": "非洲"
-        },
-        {
-          "id": "010-3",
-          "t": "阿拉伯多国仍拒绝母亲传递国籍",
-          "d": "中东多个阿拉伯国家的女性无法将国籍传给子女，而男性可以，导致无国籍风险、教育和医疗受限。妇女权利活动者呼吁修改国籍法消除歧视。",
-          "body": [
-            "在中东多个阿拉伯国家，母亲仍无法将本国国籍传给子女，而父亲却享有这一权利。这种性别歧视使许多儿童陷入无国籍状态，影响其获得教育、医疗和合法居留。",
-            "联合国和多个非政府组织长期呼吁修改国籍法，强调国籍权是基本人权。约旦、黎巴嫩等国的妇女运动持续施压，但改革进展缓慢，一些政府以国家安全或人口结构为由拒绝。",
-            "国籍不平等不仅剥夺女性公民身份完整法律地位，还使整个家庭面临行政壁垒。改变这一现状需要立法机关正视性别平等，并回应日益增长的国际人权监督。"
-          ],
-          "why": "父亲和母亲在法律上不对等，这种差别直接制造无国籍儿童。",
-          "en": {
-            "t": "Many Arab Countries Still Deny Mothers the Right to Pass Nationality",
-            "d": "In several Middle Eastern countries, women cannot transmit citizenship to their children while men can, leaving many children stateless and without basic rights.",
-            "body": [
-              "Women in several Arab states are denied the right to pass nationality to their children, unlike men. This gender-based legal gap creates statelessness and limits access to education, healthcare, and legal residence.",
-              "Rights groups and UN bodies have long urged reform, but governments often resist, citing security or demographic concerns. Activists continue to press for equal nationality laws as a fundamental human right."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "L'Orient Today",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUW5waXB3RnVmc3FlbnNUWDVVQVVxSUdsUGVvMVg2MHpIR0RFbGpSOC1kQUdkMUt4eTlDWV9RdTVia0kzVm5PcWZhMFpXeDR1TkI3cHN4eEgwWFBUZ2J2QkVZdFdycXluZVpCZWJueVlQY1M5SEY4LW9tc0lTZVdlSWRFNG5CNmJtSTIxTE56eUJGdHpLWEJQU0J2OVZBN0RMS1RlbVc1QnMyc3JyMUlTSk9yc05UZWxqNnlvdVdLbkxVZWhISXhQYW93S3RqX0s1RGpxNnFaUHZOQQ?oc=5",
-          "region": "中东"
-        }
-      ]
-    },
-    {
-      "cat": "健康与权益",
-      "en_cat": "Health & Rights",
-      "items": [
-        {
-          "id": "010-4",
-          "t": "英国首份VAWG风险评估：年轻人受虐风险高",
-          "d": "英国发布首份全国性暴力侵害妇女女童战略风险评估，指出年轻群体面临最严重的虐待风险，需要更有针对性的预防和干预。",
-          "body": [
-            "英国发布首份全国性暴力侵害妇女和女童战略风险评估，结论显示年轻人处于虐待风险的最前沿。评估呼吁政府与地方机构调整资源，优先保护这一群体。",
-            "这份风险评估是英国制定打击性别暴力国家战略的一部分。此前政策多关注家庭暴力和性侵，对青少年遭受亲密伴侣暴力、网络骚扰等关注不足。",
-            "报告指出，年轻女性更容易因经济依赖、社交压力和数字环境而陷入虐待关系。若不采取行动，早期伤害可能影响终身健康与社会参与。"
-          ],
-          "why": "年轻人常被视为“风险较低”的群体，这份评估推翻这一假设。",
-          "en": {
-            "t": "UK's First VAWG Risk Assessment Finds Young People at Sharp Edge of Abuse",
-            "d": "The UK has published its first national strategic risk assessment on violence against women and girls, finding that young people are at the sharp edge of abuse.",
-            "body": [
-              "The UK's first national strategic risk assessment on violence against women and girls concludes that young people face the highest risk of abuse. It calls for targeted prevention and support.",
-              "Previous policies have focused on domestic violence and sexual assault, but the assessment highlights gaps for adolescents facing intimate partner violence and online harassment, urging early intervention."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "End Violence Against Women",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbWstNUM2VEtqWTc0NnFCVmhlMWoxTzJJbERiYlc1OEZpYzJDSDdTQ2c4OU1hdDVTS0R1SDhSeTB6SjkwSGNzUVI3MFhvV2dyc0EzSThyNGlxRnhlNUQ0WFItQ2FBQXpGNXBzWmVKcWthdDVsWXhWRnliTUFPZE9wOHZteVpLQ1h2bDBfdndhMGRMcVc3S2o4cFhDclQ2TjRDZHBlSDJBT04tanhDMFRQT1U1d24yNnRCOEs1VDlTbXVGRFhqTXV4WXJjZHdIZkk?oc=5",
-          "region": "欧洲"
-        },
-        {
-          "id": "010-5",
-          "t": "津巴布韦干旱加剧女孩安全与健康风险",
-          "d": "一项研究发现，干旱导致津巴布韦女孩面临安全、教育和生殖健康威胁，学校停课、家庭生计崩溃使女孩更易辍学和早婚。",
-          "body": [
-            "一项最新研究发现，干旱正在威胁津巴布韦女孩的安全、教育和生殖健康。缺水导致学校关闭、家庭农业歉收，迫使女孩承担更多取水与家务劳动。",
-            "在气候危机背景下，女孩遭受的冲击往往被忽视。经济压力促使家庭减少对女童教育的投入，或安排早婚以减轻负担，同时性暴力风险在流离失所和资源争夺中上升。",
-            "该研究强调，应对气候灾害必须纳入性别视角，提供安全的取水点、教育支持与生殖健康服务。否则，气候适应措施可能进一步边缘化最弱势群体。"
-          ],
-          "why": "气候报道很少追问“谁受影响最重”，而这项研究把女孩置于中心。",
-          "en": {
-            "t": "Drought Threatens Girls' Safety, Education and Reproductive Health in Zimbabwe",
-            "d": "A new study finds that drought is worsening safety, education, and reproductive health risks for girls in Zimbabwe, as water scarcity disrupts schooling and household livelihoods.",
-            "body": [
-              "A study warns that drought in Zimbabwe is threatening girls' safety, education, and reproductive health. Water shortages close schools and force families to cut spending on girls' schooling.",
-              "Economic stress pushes some families into early marriage for daughters, while displacement and resource competition raise sexual violence risks. The study calls for gender-responsive climate adaptation."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "263Chat",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyOWhpVnNoUmtKYXJpTGtxLXliZGN2UWlSMGVETVJPWEtfZC1aZzUwZVg3OXJVYkhXSkZOUV9iUmNTLWVwMlQtMnZLZlV3Z1JzQ01uUE9HdlFLc2N0MFNmT0g0OEZNRFVPYWpaVA?oc=5",
-          "region": "非洲"
-        },
-        {
-          "id": "010-6",
-          "t": "印尼媒体：月经贫困是性别平等议题",
-          "d": "印尼媒体分析月经贫困如何体现性别不平等，包括卫生用品负担、月经污名、女孩缺课等，呼吁政策制定者正视这一被忽视的健康权益。",
-          "body": [
-            "印尼媒体刊文指出，月经贫困是一个被长期忽视的性别平等议题。许多低收入女性无力购买卫生巾等基本用品，不得不用旧布或树叶替代，导致感染风险增加。",
-            "月经污名使女孩在学校和社会中遭受羞辱，部分女生因缺乏卫生用品而每月缺课数日，学业落后。经济压力还迫使女性在购买食物和经期用品之间做出选择。",
-            "文章认为，解决月经贫困需要税收减免、免费供应和安全教育等多重手段。只有将经期卫生纳入公共健康与教育政策，才能减少此类性别不平等。"
-          ],
-          "why": "卫生用品被当作奢侈品征税，而它关乎每月数天的基础生活。",
-          "en": {
-            "t": "Indonesian Media: Period Poverty Is a Gender Equality Issue",
-            "d": "Indonesian media analysis argues that period poverty reflects gender inequality, citing unaffordable hygiene products, stigma, and girls missing school.",
-            "body": [
-              "An Indonesian media article explains why period poverty is a gender equality issue. Many low-income women cannot afford sanitary products and face health risks from makeshift alternatives.",
-              "Menstrual stigma leads to shame and school absenteeism among girls. The article calls for tax reduction, free supplies, and health education to address the overlooked problem."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "IDN Times",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOHJGLWFkR1gtWGFyOEdPVlg5ZGFyb3Z6QjREajluQnU0cTdkTTFsSHRLNlluQm9TVkhoMFdLa1pEamhrTUM3ekhmLUZuNkFJRWdXajVPaVo3c0w5OGIwdTRua2EzNjBsakJicUpET1U0bzFST3pCeDR6bk1qQzhUWm1fU3hfQkNCSlVxQkg3eC1QbjRZWHN6VmdaeDJhMEJRMVN6eTZwYmhvN3R6QnfSAbMBQVVfeXFMT3RzZXVWUkltTnU0YW1ncEptcjFBWXYwX3VQUzFvLXBLbWZvb2V2ZmNrQURKZGhfQmMwVl9TMWEySnlRbU0xMGtzN3hnQkJkdzNsVGU0YXZmV200aU9kdGVNdmozWlppYjhYa2pZcFV4Zm5kR1ZKV2sxVVpLRDJoOVgwX0ktQm1HdWFXUERwZ3VIQVc0MEtFNDhSOVVqMUp3a0ZrT1RQM1RvNVVLTDJMUXRROEk?oc=5",
-          "region": "东南亚"
-        }
-      ]
-    },
-    {
-      "cat": "社会",
-      "en_cat": "Society",
-      "items": [
-        {
-          "id": "010-7",
-          "t": "美国女性权利长途步行抵达华盛顿集会",
-          "d": "美国一场从俄勒冈州出发的女性权利长途步行活动抵达华盛顿特区，在集会中呼吁关注女性权益，展现基层动员的持续力量。",
-          "body": [
-            "一场始于俄勒冈州、横跨美国多地的女性权利长途步行活动近日在华盛顿特区结束，参与者举行集会，呼吁保障女性权利。这场行动历时数月，吸引众多支持者沿途加入。",
-            "长途步行是美国社会运动传统之一，象征通过身体力行表达政治诉求。参与者用脚步串联不同社区，把女性在医疗、就业、安全等方面的议题带入公共讨论。",
-            "分析认为，此类草根行动虽难以立即改变政策，却能够维持议题热度并建立跨地域网络。在政治极化背景下，它展示了公民参与和集体表达的可能。"
-          ],
-          "why": "从西海岸走到首都，用身体距离丈量制度回应之间的距离。",
-          "en": {
-            "t": "Cross-Country Walk for Women's Rights Ends with D.C. Rally",
-            "d": "A long-distance walk for women's rights that began in Oregon concluded with a rally in Washington, D.C., drawing attention to women's issues across the US.",
-            "body": [
-              "A women's rights walk that started in Oregon ended in Washington, D.C., with a rally calling for protections and equality. Participants traveled for months, building support in communities along the way.",
-              "The walk follows a tradition of using physical endurance to draw attention to political demands. It focused on healthcare, employment, and safety, keeping gender issues in public view."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "Daily Kos",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlg4U0dONkU1WnVraGhEVFNOVV9ZWUhvMmxoYnNkeGlSOWNNQTlVc1Z1SkhYS1ZFVzRjWFN5aTdNd2hRNWVlY1hjQnpWTWgzNUx1LVJ3Z3BUMC0wSTI3dFpTMGlCVDQtYk9oam16a0hHYXJMYmYxa1g0bW16SVBwUFhRZnNYSG8ydW5nZjRHU0lVWmxIUzJqcHJibTEzb3pQZ2dhWDg2OXp6WHp1RjZ3NW90NE5LWkhyRTh2TVpnT3pGQXpFQi1QRkdEZEtZSFhsd05mSw?oc=5",
-          "region": "北美"
-        },
-        {
-          "id": "010-8",
-          "t": "阿富汗性别暴力与迫害16天行动启动",
-          "d": "国际特赦组织澳大利亚分部发起“16天行动”，关注阿富汗女性面临的性别暴力与系统性迫害，呼吁国际社会采取行动保护。",
-          "body": [
-            "国际特赦组织澳大利亚分部发起“16天反对性别暴力行动”，聚焦阿富汗女性遭受的暴力与迫害。行动旨在唤起国际关注，推动对塔利班政权性别压迫的问责。",
-            "自塔利班重新掌权以来，阿富汗女性在教育、就业和公共活动方面遭受全面限制，许多人被迫留在家中。针对女性权利捍卫者的袭击和任意拘留持续发生。",
-            "国际社会的关注多集中于制裁和人道援助，但对阿富汗女性权利的系统性支持不足。“16天行动”强调保护女性人权是国际法律义务，而非可有可无的慈善。"
-          ],
-          "why": "阿富汗女性被排除在几乎一切公共生活之外，却很少成为头条。",
-          "en": {
-            "t": "16 Days of Activism Against Gender Violence in Afghanistan",
-            "d": "Amnesty International Australia is marking 16 Days of Activism by highlighting violence and persecution against women in Afghanistan, calling for international action.",
-            "body": [
-              "Amnesty International Australia has launched 16 Days of Activism focusing on gender violence and persecution in Afghanistan, urging accountability for abuses against women.",
-              "Since the Taliban regained power, Afghan women face sweeping restrictions on education, work, and public life. Rights defenders are targeted, and the international community must strengthen support."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "Amnesty International Australia",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN1JZTzg0ZEZTU2l1bHZUeHgybmNZc0piTE5neEpJdk9aZjlwR1pOTG9IZ2E1b3NQeV9HaWhodlV1Ylo5M29HNWt4N3lkUWxrX3V6ZkVQbi1YM3dNZHpfc0ZQNC1zTGZYMm0xbFBuY21mb3VhX2Y2R05ybjIxNHlyOGpxSFZrNTZka0tYWV9Nd0RQTXFUMmd3bGdHYjdrZ3BjNVdzVA?oc=5",
-          "region": "南亚"
-        }
-      ]
-    },
-    {
-      "cat": "文化",
-      "en_cat": "Culture",
-      "items": [
-        {
-          "id": "010-9",
-          "t": "日本艺术展“悲之器”触碰性别暴力人生",
-          "d": "日本一场名为“悲之器”的艺术展通过作品呈现性别暴力幸存者的生活，为被忽视的伤痛提供表达空间。",
-          "body": [
-            "日本一场名为“悲之器”的艺术展正在展出，通过绘画、装置等形式触碰性别暴力受害者的生活经验。展览试图将私密伤痛转化为公共对话。",
-            "性别暴力在日本常被视为家庭私事，受害者难以启齿。艺术展为幸存者提供非语言表达出口，也帮助观众理解暴力对心理和身体的长期影响。",
-            "策展人认为，艺术能够打破社会沉默，促进预防教育。此类展览越来越多地出现在美术馆和社区空间，显示文化机构开始回应性别议题。"
-          ],
-          "why": "用“器”隐喻身体与记忆，让难以言说的经验获得形状。",
-          "en": {
-            "t": "Japanese Art Exhibition Touches Lives Shaped by Gender-Based Violence",
-            "d": "An art exhibition in Japan titled \"Vessels of Sorrow\" addresses the lives of those affected by gender-based violence, creating space for expression and dialogue.",
-            "body": [
-              "A Japanese art exhibition uses painting and installation to explore the lives of survivors of gender-based violence. It turns private pain into public conversation.",
-              "Gender-based violence is often treated as a private matter in Japan. The exhibition offers non-verbal expression and aims to break social silence around trauma."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTVqWS1tcHA4d29RWWVLbi1xMjJfMHZJWTNJVGg4d3BWNmZkVTkyLS1qNGtnTFg0cTBiOVpocy1KUkw5VDVydXdSMjFDa2pJSnljMUk5REhsZ0lRblJ2WWZ6VnN6WDAwNEp4ZTVmNHBPdHJCOElEYjNYLUo1QUoxQWx3UWlXUU5FQ2JJQUdmdUNwNGdyelVDbm5XMGs?oc=5",
-          "region": "东亚"
-        },
-        {
-          "id": "010-10",
-          "t": "拉美女性主义学者Marcela Lagarde遗产",
-          "d": "墨西哥女性主义学者Marcela Lagarde在女性权利建设中的贡献被回顾，她提出“女性杀害”概念并推动立法，影响拉美多国。",
-          "body": [
-            "墨西哥女性主义学者与活动家Marcela Lagarde近日再次成为媒体焦点，她长期参与女性权利运动，并将“女性杀害”概念引入拉美公共讨论与法律实践。",
-            "Lagarde呼吁将杀害女性罪写入刑法，推动墨西哥及多个拉美国家承认这是有别于一般谋杀的性别暴力形式。她的工作也被联合国相关机制引用。",
-            "她的遗产不仅限于法律条文，更在于培养了一代女性主义行动者，让“因性别而被杀害”成为可命名、可追责的社会事实。"
-          ],
-          "why": "“女性杀害”这个词在她推动下才成为拉美法律分类。",
-          "en": {
-            "t": "The Legacy of Marcela Lagarde in Building Women's Rights",
-            "d": "Mexican feminist scholar and activist Marcela Lagarde is being remembered for her role in advancing women's rights and promoting the legal recognition of femicide.",
-            "body": [
-              "Marcela Lagarde, a Mexican feminist scholar and activist, has been central to women's rights movements in Latin America. She introduced the concept of femicide into public and legal discourse.",
-              "Her work led to the criminalization of femicide in Mexico and influenced other countries. Her legacy extends to training generations of activists."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "cimacnoticias.com.mx",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSzItTXYzNHczVm5WMFBhM3BvTWlwRzVwY0MxdU5weUVaaS01UDhoS1ZYUjluZFpOdDU2RlYxMTNFVU1sei1XYlJyZG1oZ2I5SGJGR3JJSTZON3huMEc0OW1VZmN6WnhzcXo3S3pEZXdGcnRlMnNNVG54b1hyc1hXeE9pMEo3cUVEd0luZnUzeFMwanFTaTBYRjF1OTRRSC0wdWh0WkNzTHdSNm1ZTzZLUnJjM3dzZWEzV1pV?oc=5",
-          "region": "拉美"
-        }
-      ]
-    }
-  ]
-},
-{
-  "id": "009",
-  "date": "2026-11-06",
-  "period": "2026.11.02 – 2026.11.08",
-  "title": "女性安全倒退与制度缺口：从突尼斯到全球",
-  "summary": "本期关注突尼斯、尼日利亚等地针对女性的暴力上升，英联邦与联合国报告揭示性别平等倒退，同时也有越南数字安全、韩国女农权益、女子体育转播等局部进展与结构困境。",
-  "en": {
-    "title": "Women's Safety Backlash and Institutional Gaps: From Tunisia to the World",
-    "summary": "This issue tracks rising violence against women in Tunisia and Nigeria, reports from the Commonwealth and UN revealing gender equality backlash, and local progress in Vietnam, South Korea, and women's sports."
-  },
-  "img": "assets/img/womens-rights.png",
-  "watch": {
-    "name": "克莱尔·福格斯",
-    "name_en": "Clare Foges",
-    "role": "专栏作家 / 评论员",
-    "role_en": "Columnist",
-    "region": "欧洲",
-    "why": "她撰文指出，进步左翼虽高喊平等，却在具体争议中把女性权利置于最后；其观点在英国舆论场引发讨论，提醒人们关注性别议题内部的复杂张力。",
-    "why_en": "She wrote that the progressive left, while preaching equality, places women's rights last in practice, sparking debate in UK media.",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT3BZRHM4MXVhV1ZpV1I1QjJqVWxvVkx5bTMxZWt5QWFIa0FGMEx0RHJUbDJPcnpSYVE5TWkyM2JHTUEtdV9YNVVZNmF4MmU3bXFXclNIWDZGc2E1S3hCUDZFZElNVDJXU1g5VGZyNU5xVFZqR3ROTzV3eFJLYV9HTlRrQUQzcWRkT3FZTXlLTGhZalhoRGEzOGFwZUJmOVBMb0JPTFd6NG5ieFlITmZjZEJ1eGJFcUZHR1FMMlpGTjNQYTFPelJjMU9B0gHPAUFVX3lxTE83eGF1TUs2eGI3VFZkR0ZlUHdLemotMUNFM2pRdHpYRFdyd3huNUN1TXpGUGRULWJPVUQzaXVqWVpQZHJBSnFpOUNFNlh0SHFGVjFGcFNqSDY1cXpxLUdiY3JoU1FTMC1zRk8zelpiVnhicVRfbF9lQWd6TGNaU3ltVFZSWEs4ZVdhYWllU2dReXR4OXdzcW5HMldzSkg1Wl9QTnVUZXd0clhrRTNNb19wZmF6cUFlaUNkNURwYmw3WURFclhlQWpDelFwdzhBNA?oc=5",
-    "img": ""
-  },
-  "picks": {
-    "film": "嘉年华",
-    "book": "82年生的金智英",
-    "art": "阿尔泰米西娅·真蒂莱斯基"
-  },
-  "sections": [
-    {
-      "cat": "国际",
-      "en_cat": "International",
-      "items": [
-        {
-          "id": "009-1",
-          "t": "英联邦报告呼吁抵制性别平等倒退",
-          "d": "一份英联邦报告建议采取行动，应对日益增长的性别平等倒退压力，指出全球女性权益面临多方挑战。",
-          "body": [
-            "英联邦发布报告，建议成员国采取行动，以应对针对性别平等成果的持续反弹。报告指出，在部分国家，女性权利受到立法、宗教保守势力和网络攻击等多重压力。",
-            "近年来，多个地区的性别平等议程遭遇阻力，从生育权、教育机会到反家暴法律都出现倒退迹象。英联邦作为跨区域组织，试图通过政策建议和同行压力推动成员国履行已有承诺。",
-            "报告的警示在于，性别平等并非线性进步，既有成果可能被迅速逆转。它提醒各国政府，保护女性权益不能只靠一次性立法，而需要持续的社会动员和制度防御。"
-          ],
-          "why": "国际组织专门就性别平等倒退发出警告，说明这不是个别国家的局部现象。",
-          "en": {
-            "t": "Commonwealth report urges action against gender equality backlash",
-            "d": "A Commonwealth report recommends coordinated action to counter growing pushback against gender equality across member states.",
-            "body": [
-              "The report warns that progress on women's rights is being reversed in several countries through legal and social backlash.",
-              "It calls on governments to defend existing commitments and strengthen accountability mechanisms against rollback."
-            ]
-          },
-          "img": "assets/img/podium.png",
-          "src": "Scoop - New Zealand News",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmx6a09OdldVcGtnS0lhazdSSWcyMEZMTTE2Nk53R1VDOHJxNURFZE1QQVlKSm9RODJya29RUzNQMnN3RFdmbV9FTE5VQkxsQkNtVjR4dUVOX3Bua3lDY3pmcDBfLVg5Ykd0Mnc4UlJ4dmVKUkFFdWpUcDI1MjJjb3VjRi16Y2JlYmYtakR4MjJwdTZxMUZQRGUzMlpFY3Q4WlVWa1RYZnBDWG4xTDRUZ1Rjakxzb254MmhoTXczQTlTQWx3R1RkMEhZQ3VITHRnMFJrTFRR?oc=5",
-          "region": "全球"
-        },
-        {
-          "id": "009-2",
-          "t": "联合国委员会认定英国侵犯女性权利",
-          "d": "联合国委员会在一宗个案中认定英国侵犯一名女性的权利；该裁决引发对英国法律与实践的进一步审视。",
-          "body": [
-            "联合国一个委员会就一名女性提起的申诉作出认定，认为英国侵犯了她的权利。该案的具体细节尚未广泛披露，但裁决本身表明国际机制对英国国内法律提出了约束性意见。",
-            "英国在性别平等立法上历史悠久，但仍有女性在就业、生育、移民或家庭暴力等场景中遭遇制度性不公。联合国人权条约机构的意见虽不具强制执行力，却能对政策辩论和司法实践产生压力。",
-            "这一裁决使英国政府被迫面对国际法与国内现实之间的差距。它也提醒人们，即使在高收入国家，女性权利也未必得到充分保障，跨国监督机制仍有价值。"
-          ],
-          "why": "一向以法治和人权自居的英国被国际委员会裁定侵权，形成鲜明反差。",
-          "en": {
-            "t": "UN committee finds violation of woman's rights in Britain",
-            "d": "A UN committee has found that the UK violated a woman's rights, adding pressure on British authorities to review relevant policies.",
-            "body": [
-              "The finding, though not legally binding, challenges the UK's record on women's rights and may influence domestic legal debate.",
-              "It highlights that even established democracies can fail to meet international standards in individual cases."
-            ]
-          },
-          "img": "assets/img/podium.png",
-          "src": "UA.NEWS",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjZfSWlnSTVqMVkyNzRDUnVSc2ZOX2NjSndCZ2xwRnVlTDNrZ0ludkphNmUwYUlYczZKVHVJYTkySjZFQ3VZV3RsLTdMT2ZPbGNydThyYTdveHdmUkgyV2h1eVFQS2x4UE9KWEdZWGRCZ3BKV3g3cktjX19jcnl3b1lRRWxNbHluZV9WTDNld3B3TEJYSXpV?oc=5",
-          "region": "欧洲"
-        },
-        {
-          "id": "009-3",
-          "t": "非洲特使促尼日利亚打击杀害女性",
-          "d": "非洲权利特使呼吁尼日利亚采取行动，应对杀害女性和男性暴力侵害妇女问题，强化法律与执法。",
-          "body": [
-            "一名非洲权利特使公开呼吁尼日利亚政府采取行动，打击杀害女性及针对女性的暴力。他强调，女性被杀案增多已经构成严重人权危机。",
-            "尼日利亚部分地区安全形势复杂，家暴、群体暴力和武装冲突中的性暴力并存。女性在冲突和非冲突环境中都面临高度风险，而法律保护与执法资源严重不足。",
-            "国际特使的呼吁将焦点放在政府责任上，要求将反杀害女性纳入公共安全议程。尼日利亚的行动不仅影响本国，也会为非洲其他地区树立先例。"
-          ],
-          "why": "特使点名尼日利亚，说明该国女性被杀问题已严重到引起区域机制介入。",
-          "en": {
-            "t": "African rights envoy calls on Nigeria to act on femicide",
-            "d": "An African rights envoy has urged Nigerian authorities to tackle femicide and male violence against women.",
-            "body": [
-              "The call highlights a serious human rights crisis, with women at risk in both conflict and domestic settings.",
-              "It demands that Nigeria prioritize gendered violence within public security and legal reform."
-            ]
-          },
-          "img": "assets/img/podium.png",
-          "src": "Naija Feminists Media",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa004bGdNT1RRX2VBNlpDdFNYNTRDU0ExVTVfLUZOU1NLR08yQ01zRmZDem5NdWhVeXZrRUxKUU00Zi1LYklhVy04dGZoREpHNGZDQUNwakhEQzFUYjdiLWxRbUJIU0d2Q1YtdEdQTHpORFNvdzJkVTJWZGZ1Sk41TUhWM1g0d0xZMnZmZFRLWFc4emhhXzV5bHpOODExVDRuRDhxSFJ6Mmlfby1NcDFuTWFiYXlNakZpV0loeVZnM2ZpYXFMQ2I0MHByaTBPQQ?oc=5",
-          "region": "非洲"
-        }
-      ]
-    },
-    {
-      "cat": "政策与法律",
-      "en_cat": "Policy & Law",
-      "items": [
-        {
-          "id": "009-4",
-          "t": "埃及国家人权委员会讨论反妇女儿童暴力",
-          "d": "埃及国家人权委员会就打击针对妇女和儿童的暴力举行讨论，聚焦法律执行、社会保护与跨部门协作。",
-          "body": [
-            "埃及国家人权委员会近期召开会议，讨论如何更有效应对针对妇女和儿童的暴力。会议关注现有法律框架的执行情况，以及司法、警务和社会服务之间的协调问题。",
-            "埃及近年多次被曝出性骚扰、家暴和童婚等案件，妇女权益组织持续呼吁改革。国家层面的讨论表明，暴力问题已从边缘议题进入正式政策议程，但资源投入仍待观察。",
-            "这一讨论的意义在于，官方机构开始承认系统性失败，但若仅停留在会议层面，女性受害者的处境难以真正改善。后续是否有具体行动计划，将成为评估诚意的标准。"
-          ],
-          "why": "官方人权机构主动讨论针对妇女儿童的暴力，说明该问题已进入体制视野，但在埃及并不多见。",
-          "en": {
-            "t": "Egypt's national rights council discusses violence against women and children",
-            "d": "Egypt's National Council for Human Rights held discussions on combating violence against women and children, focusing on law enforcement and protection.",
-            "body": [
-              "Egypt's National Council for Human Rights has convened to discuss measures against violence targeting women and children, including enforcement gaps and coordination.",
-              "The move signals official attention to a long-neglected issue, but activists say discussions must lead to concrete protections and resource allocation."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Masrawy",
-          "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxPU1NSZDE1Y050ckpLRDFaZ2VHRGM1ZUJZYnM2TDdyZDd6N285T19YQjNwUF9Fd2R3eTBUZkZzWDg1dExCdEFKTGxEQThMZWhFd0lTOGRTMzdrREFWOGh4M084dWJSc2FVYVlkS3NqeWo2akNBVEJQd2Q1SjZMdFNrMmpyV2doMzhxR1BBSm1DN2pTM3ktOEdMdnZFUXJUSDRRbUJjclNwRHlpVHA4cmstUTBNV29oNGN1NnRUTkdsOWNsVGdPNGl0bkZwWDRsTjhpRXFrXzlROEMwUlZIelNsdDllOWJ0OXRmV0F6MkdVb3p5dDVJa1dGaTJxWmVXXzlhS2JBY3hvd2Q1RXZJNXc3cFEwVDF4RHZiMm9GS1VtTElsOUZ0THZhLUZfVzFMMHFIdWVMb3pYT3BOd3kzbk5SclliaHNOckRfN3hXQ0tCQzlNSi02Q1ROeEZwNlAtQkJuT1EyTkttNFF0T1hNc0d5dVpTbERoTnJJQnc5RGpmWDdBaUcwMjNRTm4zTFFCazRSaFEwUUpzd2tVMUVmUmJkSk5VWS1vd3BSWTQ1WFpjdGtqbkY5RDF2Zk9fVkhnTGdGMlpWWjd1WlZsQUx2VDYwdy1henpJSVRNU0tTSG1wTG1aZzBScmI1d0RPQW5wMDBTNXRtc2d6NGl0TTdwQWl0dUpkNmtqcWhSMkpQR0RSWEFpYXFfbEFaOFhQLW9fLU5McXU2MXBiOG00MXVKUS14VkQ4bVRRU2M2bXBYeU0xenPSAcYEQVVfeXFMUDczWkxCcGZUb2d3V2hDdjB0VFQxeFBpTGlmTXpQZWViMTQ2ZE83V3pDZDkwai1SZURDLXFvRnA1Qmg1ZFhNRkM0NHdMZzNnUWxDMEdJWlowT3JiWXNqcF8xMVNlQlRtNzJXWFR1YlZ6TDNmOXdCQWRYeU5vWUtRRU5IdF8taFdfUTdRcFQycTJNX09LbWdTT0ZaUjFpb1BUTmhxd01YTFJCRk9ieHN1LV95NWZyWjFqWTJkVE9TTF9qaE1Jb2tOWndTeW9QamFXOFVFM2FYeDJYRkFJYlAwOGNjcDZ1WGFPT2g2Vl9aRzdkTEk3U285RGFQcl8wYWs4MEVPOEExbHVGQ1F1TG5kTnVHa3dWUDNGQ0ZVUVpjWUhpVnlNTWpnUGdYai1iaTBQTWNGZnBTM2g5SnhwekRTcEhmNDBNTkk4OFJwakJKSHBlRWhQdGhMVnJIcmlNblVBZ3NuUUxVMlZKMi1hM0RONXJidnA0U3ZZQ2tHNXgzUmlNSkFyOEZUNnBqRW9RMmhROUxZckRuZFVSdUUtS0ZUWDRhbzhmQm5MdmVkU3o5NlFTZWhnUUNDQVdGbTNqeWNoVGRlUjVtX2MxRGZmN3dDdTdTZzQtVmljSC1JOUpGR1Jzd0xLYzZfTXN6bDItaWdLSC1nOE1TTXBUZk9uZzF6b3RKWUJHTWNBYkVNdlVsOW5rOFRoX0JUTEJYbENQckczTkFtUmc3RU5zZkd6eGxoNmEwcUI5QkMxa1Y2WkFydmIzRDVSRDBn?oc=5",
-          "region": "中东"
-        },
-        {
-          "id": "009-5",
-          "t": "韩国推女性农民权益提升与性别平等教育",
-          "d": "韩国高城地区开展女性农民权益提升和性别平等教育，改善农村女性在农业经营与社会保障中的地位。",
-          "body": [
-            "韩国高城地区推出针对女性农民的支持项目，内容包括权益提升培训和性别平等教育，意在改变农村女性在家庭和农业生产中被边缘化的状况。",
-            "在韩国农村，女性承担大量农活却极少拥有土地和经营决策权，社会保障也常依附于男性户主。随着农村人口减少，女性农民的经济角色愈发重要，但制度承认仍然不足。",
-            "将性别平等教育带入农村，是改变传统观念的尝试。若地方层面能持续投入，女性农民有望获得更公平的资源分配和参与机会。"
-          ],
-          "why": "女性在农业中的劳动长期被当作家庭辅助劳动，未进入正式统计和福利体系。",
-          "en": {
-            "t": "South Korea promotes rights and gender equality education for women farmers",
-            "d": "Goseong county in South Korea is running programs to improve women farmers' rights and provide gender equality education.",
-            "body": [
-              "The initiative addresses the undervalued role of women in agriculture, where they work heavily but hold little land or decision-making power.",
-              "It aims to change rural norms and improve women's access to resources and social security."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "고성신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ya2pBOExHRTNBOWFwdl9lcHExdTNfT0ZtYURkTjBGb1VZLWRZVUtsU0IyeU9EazRvY0NhN2lrUUU0dkdsWGVuaDRyU2Z4RlQ2RTdEYjBoa2R3VmpaNDA3MFpiYzVsQUJISU5wb2xpbFE2bzhsRHhfbXRiemM?oc=5",
-          "region": "东亚"
-        },
-        {
-          "id": "009-6",
-          "t": "越南国会女议员小组将深入研究性别议题",
-          "d": "越南国会女性议员小组被要求深入研究涉及妇女、儿童和性别平等的议题，以提升立法质量。",
-          "body": [
-            "越南国会中的女性议员小组计划对妇女、儿童和性别平等相关议题开展深入研究。此举旨在使立法过程更充分考虑女性经验和需求。",
-            "女性议员在决策层的比例仍低，性别议题常被简化为福利或家庭事务，缺乏结构性分析。小组的深入工作有助于在法案起草阶段引入性别视角。",
-            "这反映了一种将性别平等嵌入立法程序的尝试。若研究能转化为具体条款，则可能改善越南女性的劳动、教育和社会保障权利。"
-          ],
-          "why": "由女性议员组成的团体主动承担性别议题研究，使立法不再只是男性主导的议程。",
-          "en": {
-            "t": "Vietnamese women parliamentarians to deepen research on gender issues",
-            "d": "The women's parliamentary group in Vietnam's National Assembly plans in-depth research on women, children and gender equality.",
-            "body": [
-              "The initiative aims to bring gender perspectives into legislation, where women are underrepresented.",
-              "Deeper research could help turn equality commitments into concrete legal provisions."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmpGTkJzTHhhMldZd2JRSXpoTWxwOHJLekpVWk85OUtYcnhiT2llNEs0T1FUNTRRekJfMEtWU3FOb3hXb2NIWXh0bFhNcVRBTkNndThyZU5GdTJHdWtiendhWU5TSXU2RVEzSkFNeHczci1LTGwzczhYM3FVUlFhY2FKTHlTMTlxX0xYR0R6Z2pHbGMtMjJDVWtEYzdfOUFuZkhtdGNuSWRoUQ?oc=5",
-          "region": "东南亚"
-        }
-      ]
-    },
-    {
-      "cat": "健康与权益",
-      "en_cat": "Health & Rights",
-      "items": [
-        {
-          "id": "009-7",
-          "t": "突尼斯杀害女性案增多，家暴问题再受关注",
-          "d": "近期突尼斯多名女性被杀，案件数量上升，家庭暴力重新成为公共讨论焦点。舆论要求政府加强预防和问责。",
-          "body": [
-            "据报道，突尼斯近期出现多起女性被杀案件，数量较以往明显上升。这些事件在社交媒体和媒体上引发激烈讨论，家庭暴力议题再次回到公共议程中心。公众开始追问：为何类似案件反复发生，现有保护措施是否失效。",
-            "突尼斯法律虽然对家庭暴力有禁止规定，但实际执行长期面临警力不足、受害人举报困难等问题。许多女性在经济依赖和社会压力下难以离开暴力环境，村委会和调解机制又常把家暴当作家庭私事处理，干预滞后。",
-            "这一波舆论压力可能促使政府加强执法和庇护服务，但女性权益组织担心，没有系统改革，关注仍会很快消退。家暴是否被当作严肃犯罪对待，是衡量性别平等承诺真伪的关键。"
-          ],
-          "why": "同一时段连续曝光多起女性被杀案，说明实际暴力规模可能远高于公开记录。",
-          "en": {
-            "t": "Femicide rise in Tunisia puts domestic violence back in focus",
-            "d": "Several women have been killed recently in Tunisia, reviving public debate on domestic violence and protection failures.",
-            "body": [
-              "Reports indicate a recent increase in women killed in Tunisia, sparking renewed attention to domestic violence. The cases have triggered public demands for stronger prevention and accountability.",
-              "Tunisia has laws against domestic violence but enforcement remains weak. Many women lack safe options due to economic dependence and social pressure, and authorities often treat such cases as private family matters."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "برلمان.كوم",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdWtZM1FQd09nQWdkSWpaaHN1azNtM2dWUG9KUkNlWmFRbzBBRDZfQlY0c1RMS1pPNGMxcGVwWjdaR2lXd01xeVFINUpzUGRZZVM4bXU3QU9zaUp2cW14RmpTQnpXak9IVjVxZXRmVm9Ya1RsRWVrT0NQY1dGRjloN01zbFN0TWR3dTFlbWxOZXBxWGVMRlF3MXdBTnR1Q0tOZHJoNjBOWGVLSElQSjRLSmhnMHk4cUVSR3pVdHhKVV8tVjFfZlR5VEVPem9GbzJGQUJvaDhTSkdmci1XNDJ2UTVVRlVJQkxjQXJ1QlZTNWZ5cXI2V2swWkVEM0p0ZEhwdngyU2EtaU5pTlI1dTRLQ20xcHlGQjZOdmkzRnB4ekRRQ1JIOHJiT2ZnWmpqNHo0YW1QakNxTE9XU3hnd1RnUFM3TQ?oc=5",
-          "region": "中东"
-        },
-        {
-          "id": "009-8",
-          "t": "巴西组织要求保护监狱中的女性",
-          "d": "巴西组织“Matria”要求当局采取措施，保护被关押在Colmeia的女性，关注其安全、健康与尊严。",
-          "body": [
-            "巴西组织“Matria”公开要求政府保护被关押在Colmeia监狱的女性。该组织指出，这些女性面临安全威胁和恶劣条件，基本权利得不到保障。",
-            "巴西监狱长期过度拥挤，女性囚犯尤其容易遭受忽视、性暴力和医疗匮乏。许多被监禁女性是贫困人口或家暴受害者，司法系统对其处境缺乏敏感度。民间组织因此扮演了监督和倡导的角色。",
-            "这一呼吁凸显出，女性在司法系统末端也承受着性别不平等的后果。监狱改革若忽视性别视角，就无法真正保护女性人权。"
-          ],
-          "why": "女性囚犯的遭遇很少进入公众视野，此次公开呼吁让监狱内的性别暴力浮出水面。",
-          "en": {
-            "t": "Brazilian group demands protection for women in Colmeia prison",
-            "d": "Organization Matria is calling on authorities to protect women held in Colmeia prison, citing threats to their safety and dignity.",
-            "body": [
-              "The group highlights severe conditions and risks faced by female prisoners, including neglect and violence.",
-              "It calls for gender-sensitive reforms in Brazil's prison system, where women's specific needs are often ignored."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "Diário Causa Operária",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMHVLMGo3M2ZxUnp6YWJidF9jMmVRNWp3QUFyc09yaVhVTEhKcEhYZ2Z6Tlp5TzlSUDRnOWRNa0ZBNXhUNENNUWhWMzZuT2QtTzZpaHphcXRJZVhaSV9hejd3aVNLWi1STVZaY2lmV3MyaEQ2NkNBVDRJT2d2T3dGTGhLZGtCZDFkQzdCZWRqRFJkaVE5Y0E?oc=5",
-          "region": "拉美"
-        }
-      ]
-    },
-    {
-      "cat": "科技与公益",
-      "en_cat": "Tech & Public Welfare",
-      "items": [
-        {
-          "id": "009-9",
-          "t": "玛雅语暴力测量仪助原住民妇女辨风险",
-          "d": "相关方面推出玛雅语版暴力测量仪，帮助原住民妇女识别暴力风险并了解求助电话和权利。",
-          "body": [
-            "在玛雅语地区，一份以玛雅语呈现的暴力测量仪被推广使用，目的是让原住民妇女能够识别多种暴力信号，并掌握紧急求助电话。该工具将复杂的法律概念转译为当地语言。",
-            "许多原住民妇女不熟悉官方西班牙语，也缺乏对权利和救济渠道的了解，导致家暴和性暴力持续隐蔽。服务提供商的法律文本往往没有本土语言版本，使得求助门槛极高。",
-            "语言适配不仅是翻译，更是一种赋权。它使权利信息进入偏远社区，让女性在暴力升级前能够辨认危险并作出反应，也考验地方政府是否真正回应多元文化需求。"
-          ],
-          "why": "用母语制作暴力风险工具，在官方服务普遍使用主流语言的地区很少见。",
-          "en": {
-            "t": "Mayan-language violence meter helps indigenous women know their rights",
-            "d": "A violence meter in the Mayan language has been introduced to help indigenous women identify abuse and access emergency numbers.",
-            "body": [
-              "The tool translates legal and safety information into an indigenous language, addressing a critical access gap.",
-              "Many indigenous women face language barriers that keep them from seeking help, so this initiative can improve early intervention."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "NewsDay Caribe",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwN1htYlRuamFTYzR6TEkxQkJsZEZGaVlIeUQyUEJXbmtnM0ZtR1BTS3lxNFRmSnVndElMQkZhcGstTk5WSTRTQ25la2R5UHpKQ0Jub2lMRFg5a3NaenJraDlsTWhGUQ?oc=5",
-          "region": "拉美"
-        },
-        {
-          "id": "009-10",
-          "t": "越南讨论数字环境中妇女儿童安全",
-          "d": "越南举办活动，呼吁共同合作保护数字环境中的妇女和儿童安全，防范网络暴力与性剥削。",
-          "body": [
-            "越南相关方面发起活动，强调需要多方合作，保护妇女和儿童在数字环境中的安全。网络骚扰、诱骗和未经同意传播私密影像等问题日益受到关注。",
-            "越南互联网普及迅速，但数字素养和执法能力尚未同步。妇女儿童尤其容易成为网络暴力和性犯罪的目标，而举报和处理机制仍不健全。",
-            "数字安全正在成为性别平等的新前线。若网络空间任由骚扰和厌女文化滋长，女性参与公共生活将会退缩。平台责任和公共教育必须跟上技术发展。"
-          ],
-          "why": "妇女儿童在网络空间遭遇的暴力往往被当作“线上摩擦”，未受到和线下犯罪同等重视。",
-          "en": {
-            "t": "Vietnam calls for cooperation on digital safety for women and children",
-            "d": "Vietnamese events have highlighted the need to protect women and children from online violence and exploitation.",
-            "body": [
-              "Digital platforms have created new risks, including harassment and sexual exploitation, with weak accountability.",
-              "The initiative stresses cross-sector cooperation to improve digital literacy and enforcement."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGNmN0FrWmJGbWNENlhCVThyZGc4dWctbzdISjZJY3FmaGQ3ZDA2amtqRFoweG5tWmp4cFpVT24tZ2FXNFN1eXNXUkRGU2FwRmNGeUVielVodFRTQTVWOHJmLUJ2dUJyMEtINEllQzRMelEtRFM2X1BfbE5oZHBsbldWSUw?oc=5",
-          "region": "东南亚"
-        }
-      ]
-    },
-    {
-      "cat": "职场平等",
-      "en_cat": "Workplace Equality",
-      "items": [
-        {
-          "id": "009-11",
-          "t": "性别平等有回报，但企业行动不足",
-          "d": "分析指出，推进性别平等能为企业带来经济回报，但许多公司在承诺之后实际投入反而减少。",
-          "body": [
-            "商业分析显示，性别平等对企业绩效有正向影响，包括创新、人才留存和市场表现。然而，不少企业近期在相关项目上的投入却在收缩，承诺多于行动。",
-            "过去几年，企业纷纷发布多元与包容报告，设立相关岗位。但经济压力下，这类部门常被优先裁撤，性别平等目标成为声明而非运营指标。",
-            "若企业只把性别平等当作品牌形象，而不嵌入招聘、晋升和薪酬机制，回报将无从谈起。投资者和公众日益关注实际行动，而不是年度报告里的漂亮措辞。"
-          ],
-          "why": "声称重视平等却在削减投入，这种言行差距在企业界比想象中更普遍。",
-          "en": {
-            "t": "Gender equality pays off, but businesses are doing less",
-            "d": "Analyses show gender equality brings business benefits, yet many companies are reducing action despite public commitments.",
-            "body": [
-              "Firms often treat equality as branding rather than operational practice, cutting diversity budgets under pressure.",
-              "To realize gains, companies need to embed gender targets in hiring, pay and promotion systems."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "thephilbiznews",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUkM5SW5jZmxWV2RZZ2FTbk1zVHRBOUpjbHJXUk9JZUVsLUtQdUVRVFVsYXJiY2FSSkJJeU1CM0tPYmRZWF9IQXJkVmlqc1JhVmQ5U3lIWmlKSnJ4YWJTQU1YRGNNNk50cjVuQUp1MElCbF9ubC1iaDhMa1ZxaFdWcmFSNTFvaEtmZ3RQeUxsRExCU2M?oc=5",
-          "region": "全球"
-        }
-      ]
-    },
-    {
-      "cat": "体育",
-      "en_cat": "Sports",
-      "items": [
-        {
-          "id": "009-12",
-          "t": "天空体育获女子高尔夫联赛转播权",
-          "d": "天空体育获得首届女子TGL在英国和爱尔兰的独家转播权，为女子高尔夫赛事带来更高曝光。",
-          "body": [
-            "天空体育宣布获得首届女子TGL高尔夫联赛在英国和爱尔兰的独家转播权。这一合作使女子高尔夫赛事能够进入更广泛的电视观众视野，提升商业价值。",
-            "女子运动长期面临转播时间不足、赞助稀少的困境。男子赛事占据主要频道和黄金时段，女子赛事常被安排在边缘时段或仅网络播出。此次独家协议是一剂强心针，体现了媒体对女性体育市场的信心。",
-            "转播权的授予不仅关乎商业利益，也影响年轻女孩对运动的参与和职业想象。当女性运动员获得同等曝光，性别刻板印象和平等薪酬议题也会随之获得更多推动力。"
-          ],
-          "why": "女子高尔夫联赛获得主流体育频道独家转播，意味着市场开始正视女子赛事价值。",
-          "en": {
-            "t": "Sky Sports secures exclusive rights to inaugural Women's TGL",
-            "d": "Sky Sports has acquired exclusive UK and Ireland broadcast rights for the first Women's TGL golf league.",
-            "body": [
-              "The deal gives women's golf a prominent platform, addressing long-standing gaps in coverage.",
-              "Increased visibility can drive sponsorship and inspire more girls to pursue sports professionally."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "Ministry of Sport",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlZsN0JMbUdiaVNmQmxXMXl5cEs4ZVQwSkI2WVp6Y0pjTmNhcTROZ29uUFpld0loMXd1SEFFM0tHblNkbDhyUWZJVlZ0bE5LN1pjZWpZbjloeEprZmNwcjJ5dFBVZTFmem1JMWNyWU9icmk4M1FwWEMyOHp0bW5fbVhGQnJ5VV9MbWlIbUZyd0duamJRakpxYjJXaTBpeWJUZHpWRGhtM25jZ0JNWmlHXy1JRHFIRzRZbnlV?oc=5",
-          "region": "欧洲"
-        }
-      ]
-    }
-  ]
-},
-{
-  "id": "008",
-  "date": "2026-10-30",
-  "period": "2026.10.26 – 2026.11.01",
-  "title": "地方行动与跨国呼吁：女性权益的多线推进",
-  "summary": "本期关注女性权益的多线推进：韩国地方性别会议、摩洛哥和平决策倡导、澳大利亚竞选性别争议；印尼与印度职场开放；美国与墨西哥生育权利；也门围困呼吁、监禁分娩束缚禁令；以及金子文子电影重映。",
-  "en": {
-    "title": "Local Actions and Transnational Calls: Advancing Women's Rights",
-    "summary": "This week covers multiple fronts of women’s rights: local gender meetings in South Korea, peace decision-making in Morocco, Australian election gender disputes, workplace openings in Indonesia and India, reproductive rights in the US and Mexico, Yemen’s siege appeal, shackling ban in childbirth, and a film re-screening about Kaneko Fumiko."
-  },
-  "img": "assets/img/womens-rights.png",
-  "watch": {
-    "name": "林阳子",
-    "name_en": "Yoko Hayashi",
-    "role": "律师 / 前联合国消除对妇女歧视委员会主席",
-    "role_en": "Lawyer / former Chair of the UN Committee on the Elimination of Discrimination against Women",
-    "region": "东亚",
-    "why": "她长期参与国际妇女人权审查，曾任联合国消除对妇女歧视委员会主席，现在在松户市男女共同参画中心活动上做基调解说，将国际标准带入地方性别平等讨论。",
-    "why_en": "She has long worked on international women's human rights review, serving as Chair of the UN CEDAW Committee. Now she brings international standards into local gender equality discussions through a keynote speech in Matsudo.",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5Ti1UR2ZWR3IwdVk5TjdyQlZEVXlLZzdwSWVuR2NtU2RheHFnV0U2ZVRpemwxMGhxbnlVQkVxVWdUZy1POG4tUlVORVc2bXc?oc=5",
-    "img": ""
-  },
-  "picks": {
-    "film": "燃烧女子的肖像",
-    "book": "房思琪的初恋乐园",
-    "art": "潘玉良"
-  },
-  "sections": [
-    {
-      "cat": "政策与法律",
-      "en_cat": "Policy & Law",
-      "items": [
-        {
-          "id": "008-1",
-          "t": "仁川桂阳区召开女性亲善性别平等会议",
-          "d": "韩国仁川桂阳区近日召开女性亲善与性别平等会议，讨论如何将性别平等政策落实到地区治理和市民日常生活中。",
-          "body": [
-            "仁川桂阳区近日召开以“女性亲善”和“性别平等”为主题的会议，区政府与相关机构围绕提升女性生活质量和促进性别平衡展开讨论。会议议程包括地方政策评估与下一步计划，意在让性别视角进入社区公共服务和城市空间规划。",
-            "韩国地方政府普遍设有性别平等相关委员会或协商机制，通过社区层面的政策推动女性就业、安全与参与。此类会议虽属常规行政程序，但在地方选举临近时往往被赋予更多政策信号意义，成为检验执政者性别议程诚意的窗口。",
-            "地方层面的性别平等会议常被批评流于形式，但若能落实具体项目，也可能成为改善女性公共服务的起点。关键在于后续预算与执行是否跟进，以及市民能否有效监督，避免会议沦为拍照和新闻稿。"
-          ],
-          "why": "韩国地方政府主动召开女性亲善会议并不罕见，但此类活动常缺乏公众关注，具体成果难以追踪。",
-          "en": {
-            "t": "Incheon Gyeyang-gu holds women-friendly gender equality meeting",
-            "d": "The district government of Gyeyang-gu, Incheon, convened a meeting on women-friendly and gender equality policies, aiming to bring gender balance into local governance and daily life.",
-            "body": [
-              "Gyeyang-gu, Incheon, recently held a meeting under the theme of women-friendly and gender equality. District officials and related organizations discussed local policies and next steps.",
-              "Such local meetings are common in South Korea, but their impact depends on implementation and budget follow-up. Critics often question whether they produce concrete change beyond administrative routine."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "CNB뉴스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zVFRfYjlwSU82VE9jNWdRV1JKNWpORGxQZWJvNnB2QkFxaG1tMGFvb0kwLTN3TkhJOVlJdUJZZ1pzcFUyU0phMUlhYXkxd2VTd1FyYWlZeWhienV3VHF2ZVJGSjVlUVdIMW5V?oc=5",
-          "region": "东亚"
-        },
-        {
-          "id": "008-2",
-          "t": "摩洛哥研讨呼吁扩大女性决策参与以促进可持续和平",
-          "d": "摩洛哥一场研讨会呼吁提高女性在决策层的代表性，并将性别平等纳入和平建设，以推动可持续和平。这是北非国家近期又一次关于女性与和平议程的公开讨论。",
-          "body": [
-            "摩洛哥举办了一场专题研讨会，与会者呼吁扩大女性在决策中的参与，并将性别平等纳入和平与安全议程。会议强调了女性领导力对可持续和平的作用，并提出将女性视角引入安全部门与冲突调解机制。",
-            "联合国安理会第1325号决议通过后，多个国家制定国家行动计划，但在北非地区，女性在安全与决策领域仍面临明显代表性不足。摩洛哥近年来在家庭法等方面有所改革，但政治与安全领域女性占比仍低，社会阻力依然存在。",
-            "这类研讨会能否转化为实际政策，取决于政府是否愿意在安全部门和高层职位中吸纳女性。对摩洛哥而言，增加女性参与既是外部压力，也与国内改革诉求相互交织，可能成为推动更广泛政治改革的切入点。"
-          ],
-          "why": "在和平与安全议题上，女性通常被视为受害者而非决策者，这场研讨试图扭转这一视角。",
-          "en": {
-            "t": "Morocco seminar calls for more women in decision-making for sustainable peace",
-            "d": "A seminar in Morocco urged greater representation of women in decision-making and inclusion of gender equality in peacebuilding.",
-            "body": [
-              "Participants at a seminar in Morocco called for expanding women's participation in decision-making and integrating gender equality into peace and security policies.",
-              "Despite international frameworks like UN Resolution 1325, women remain underrepresented in security and political leadership in North Africa. Real change depends on government willingness to appoint women to senior roles."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "إيلاف",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KWEoyNnBjZUdWODlTcHVlUTZNNmFqeml0SUNZNjJfenBfb19YbTNzaVJBeW1Hay1KU3FUUURGVFRYTE1uV2EwazZCam5sWDd6TWdzNnVrRUxFT29Qanc?oc=5",
-          "region": "非洲"
-        },
-        {
-          "id": "008-3",
-          "t": "澳大利亚自由党候选人谈性别平等承诺时遭嘘声",
-          "d": "在澳大利亚一场竞选活动中，自由党候选人提出性别平等主张时被现场观众喝倒彩，显示公众对政党性别政策缺乏信任。",
-          "body": [
-            "澳大利亚自由党一名候选人在竞选活动中就性别平等进行表态时，遭到部分观众嘘声。现场反应显示选民对政党在性别议题上的承诺持怀疑态度，竞选活动一度陷入尴尬。",
-            "自由党近年来在女性议员比例、性别薪酬差距和家庭暴力应对等问题上受到持续批评。反对者认为，该党虽有政策宣示，但制度上尚未形成真正的性别平等文化，女性在党内高层仍属少数。",
-            "竞选中的嘘声未必反映完整民意，却揭示出性别议题已成为澳大利亚政治中难以回避的试金石。政党若只口头上支持平等，可能失去女性选民支持，并在选举中付出实际代价。"
-          ],
-          "why": "竞选场合通常经过安排，公开嘘声透露出该党在性别平等上的信用赤字已被选民直接表达。",
-          "en": {
-            "t": "Australian Liberal candidate booed while pitching gender equality",
-            "d": "A Liberal candidate in Australia was booed by the audience while making a gender equality pitch during an election campaign.",
-            "body": [
-              "During an Australian election event, a Liberal candidate faced boos when addressing gender equality, signaling public distrust of the party's commitment.",
-              "The Liberal Party has faced criticism over women's representation and domestic violence policies. The incident shows that gender equality has become a contentious issue in Australian politics."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "The Canberra Times",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaHhtR3VhZm0ySmRYMlY0SWpxb3puWWxLVFRzMDVGU1JPc2M5X2dOVVRfN0xHelNnWk1NTlZ3a2ZpZldfVXlQYVpGYXdkOV83cGlhbklVYWlDUTJ5M3VYNkJGM3AyQkl0d3R5S0Z5YkQ5LWRqRkxUejUtaEMyYlppVmVZNUNBaEoycUFxVDYtLUwxZnJzcURHcTJxeHY4SG8yRmlROQ?oc=5",
-          "region": "大洋洲"
-        }
-      ]
-    },
-    {
-      "cat": "职场平等",
-      "en_cat": "Workplace Equality",
-      "items": [
-        {
-          "id": "008-4",
-          "t": "联合国妇女署公布2026年印尼WEPs奖得主",
-          "d": "联合国妇女署公布2026年印度尼西亚女性赋权原则奖得主，表彰在职场推动性别平等的企业。该奖鼓励私营部门采取具体措施支持女性发展。",
-          "body": [
-            "联合国妇女署公布2026年印度尼西亚女性赋权原则（WEPs）奖得主，表彰在性别平等方面表现突出的企业。奖项覆盖职场机会、领导力与供应链等类别，多家印尼企业因推行女性友好政策而获认可。",
-            "WEPs 由联合国妇女署与全球契约共同发起，为企业提供赋权女性的行动框架。在印尼，越来越多企业参与该倡议，但性别薪酬差距和管理层女性比例仍待改善，中小企业对于系统性改革仍缺乏资源。",
-            "企业获奖提升了性别平等在商界的可见度，但如何防止奖项沦为公关包装，需要外部审计与持续承诺。获奖不是终点，而是企业需要继续接受公众检验的起点。"
-          ],
-          "why": "企业性别平等常被当作品牌宣传，获奖名单背后的实际政策是否落实，外界很难知晓。",
-          "en": {
-            "t": "UN Women announces 2026 WEPs Awards winners in Indonesia",
-            "d": "UN Women announced the winners of the 2026 Women's Empowerment Principles Awards in Indonesia, recognizing companies for gender equality efforts.",
-            "body": [
-              "The 2026 WEPs Awards in Indonesia honored companies for promoting gender equality in workplace opportunity, leadership, and supply chains.",
-              "While more Indonesian companies join the WEPs initiative, gender pay gaps and low female representation in management remain challenges. The awards need to avoid becoming mere public relations tools."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "RM.ID",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT05lRGNLR0htQ2hSeXNLNm5hZXA5Ui1mV0xpbXhrR0J4czV3djEtdzRrcTR0ZUhPTnFNVUVjZDVRR1E3bmx4bW1JYVVsVEhrSDY4eVBmRTlFdEtaaEhTc3RnaldxNS1PUzB4cDFWRldnMWFVajZjT2haRDl6ZDRldmZicVhwZTVQSnF0OWdHMW9hTGNKZ2Zka2JXVDU?oc=5",
-          "region": "东南亚"
-        },
-        {
-          "id": "008-5",
-          "t": "喀拉拉邦托迪酒铺向女性开放工作权",
-          "d": "印度喀拉拉邦的托迪酒铺开始向女性开放工作机会，挑战该行业长期由男性主导的传统。这一变化与女性就业权扩展相关。",
-          "body": [
-            "印度喀拉拉邦的托迪酒铺近日向女性开放工作权，允许女性进入这一传统上由男性主导的行业。此前，相关岗位通常不面向女性，招聘广告中往往明确限定男性。",
-            "印度许多邦对女性从事酒精销售和夜间工作有严格限制，部分因历史保护性立法，实际也限制了女性的就业选择。喀拉拉邦在女性识字率和劳动参与率上曾表现较好，但女性正规就业比例并不高，行业隔离仍然明显。",
-            "向女性开放此类工作既是权利延伸，也可能引发关于安全与道德争议。支持者认为应保障女性自由选择，反对者担忧工作环境风险。这一争议反映出社会对女性职业选择权的双重标准。"
-          ],
-          "why": "酒铺工作常被视为“不适合女性”，这条新闻打破了职业性别隔离里的一小块砖。",
-          "en": {
-            "t": "Kerala toddy shops open doors to women's right to work",
-            "d": "Toddy shops in Kerala, India, have begun opening jobs to women, challenging male dominance in the trade.",
-            "body": [
-              "Women in Kerala can now apply for work at toddy shops, a sector traditionally closed to them.",
-              "Protective laws in India often restrict women's employment in alcohol-related and night work. This change is a test of whether women can choose such jobs freely despite safety concerns."
-            ]
-          },
-          "img": "assets/img/workplace.png",
-          "src": "Urban Acres",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTTZOZ3h6V3ZwQ3E0THp0cGhBUS00T0JDbjBvWUFmOWp1RWdzT2k3dDNUMVFPcXZtLTFfVWFIT2VzTkh0VHgxaGRmRG4zYUxxREowdEczdWx6MURPbEdBclV3d09GRU1ZMElFQnhBclRxbHpGaHJ3YjFzZFB3eUdURQ?oc=5",
-          "region": "南亚"
-        }
-      ]
-    },
-    {
-      "cat": "生育权利",
-      "en_cat": "Reproductive Rights",
-      "items": [
-        {
-          "id": "008-6",
-          "t": "美国多州女性权益相关选票措施受关注",
-          "d": "美国佐治亚、俄亥俄、明尼苏达等州的选票措施成为女性权益倡导者关注焦点，涉及堕胎权、投票权与性别平等条款。中期选举结果将影响政策走向。",
-          "body": [
-            "美国佐治亚州、俄亥俄州、明尼苏达州等地的选票措施成为女性权益与民主倡导者关注重点。这些措施涉及堕胎权、投票权及性别平等相关条款，各州选民将通过直接投票决定是否修改州法。",
-            "在联邦层面堕胎权保护被削弱后，各州通过直接民主方式决定是否保留或扩大生育权利。中西部和南部多州出现激烈拉锯，倡议团体投入大量资源动员选民，尤其是年轻女性和郊区选民。",
-            "州级选票结果不仅决定当地法律，还将影响2028年大选议程与最高法院相关案件的舆论气候。每一次州级公投都在重塑美国生育权利的地理版图，也考验草根动员能否抵抗保守立法。"
-          ],
-          "why": "堕胎权本被视为既定权利，如今却要一个州一个州地投票重新确认，这种倒退本身就很反常。",
-          "en": {
-            "t": "US state ballot measures on women's rights draw attention",
-            "d": "Ballot measures in Georgia, Ohio, Minnesota and other states are being closely watched by women's rights advocates, covering abortion and voting rights.",
-            "body": [
-              "Voters in several US states will decide ballot measures related to abortion rights, voting access, and gender equality.",
-              "After federal abortion protections were weakened, state-level direct democracy has become a key battleground. Results will shape reproductive rights and political momentum for years."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "Ms. Magazine",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLTZwWXFScVhMMHRubVJDMTNWeElDNE1ua2pfNlJ4bkhsTjM2Q3p4Zy1rRjJIWjFFMUJHcXh1RUdrZHZoTUpxaHYxTXhuV01zYnRqbUE5WU05UU1EUV9TUU4wWHkzbnRMb3B0SzFUZTBIaDVJNmlaby1ZTzY3YnhKb1hicFpwQmlULXd4RGZsc2pNUnNUdmc5aWRQcTZuN1k?oc=5",
-          "region": "北美"
-        },
-        {
-          "id": "008-7",
-          "t": "墨西哥参议院肯定米却肯州推进性与生殖权利",
-          "d": "墨西哥参议院在论坛上肯定米却肯州在女性性权利和生殖权利方面的工作。此举被视为地方与联邦在堕胎及健康政策上协同的信号。",
-          "body": [
-            "墨西哥参议院在一次论坛中肯定了米却肯州在女性性与生殖权利方面所做的努力。论坛讨论了地方政策与联邦框架的衔接，米却肯州代表介绍了扩大服务可及性的具体做法。",
-            "墨西哥近年来部分州逐步放宽堕胎限制，但各州法律差异仍大。米却肯州推动相关服务的可及性，被视为墨西哥联邦制下进步政策的地方实践，为其他保守州提供了参照。",
-            "参议院公开背书可能为其他州提供示范，但也面临保守力量反对。性权利与生殖健康服务的实际落地仍需资源和基层执行，否则可能停留在论坛上的口头肯定。"
-          ],
-          "why": "在一个天主教文化深厚的国家，地方政府公开推进生殖权利本身就需要承担政治风险。",
-          "en": {
-            "t": "Mexican Senate recognizes Michoacán's efforts on sexual and reproductive rights",
-            "d": "The Mexican Senate recognized Michoacán state's work on women's sexual and reproductive rights during a forum.",
-            "body": [
-              "The Mexican Senate praised Michoacán's efforts to advance sexual and reproductive rights for women, highlighting coordination between state and federal policies.",
-              "Abortion access varies widely across Mexican states. Recognition from the Senate could encourage other states, though implementation still faces resource and political challenges."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "El Congresista",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0R2c05sdWtrck1EQVV6UE1QYVFmVXNpMXF3NHJfdTl5WW5BVnJWVlBKQVZsQWhGdDVST01oUjZRWnZ2aS14SjNKQ1FrYmxuWmRMWDBhcWtJeElKZ0R2VXJ1WVdBd3owbDJDeEdwUTBELVJOeFNXWldKeEJUVEZ6ZC0wV2c?oc=5",
-          "region": "拉美"
-        }
-      ]
-    },
-    {
-      "cat": "文化",
-      "en_cat": "Culture",
-      "items": [
-        {
-          "id": "008-8",
-          "t": "金子文子反抗歧视题材电影在冲绳重映",
-          "d": "以日本女性金子文子为主角的电影将在冲绳市再次上映，并举办映后座谈。影片描绘她反抗歧视与不公的经历，呼应女性抗争主题。",
-          "body": [
-            "一部以金子文子为主角的电影将在冲绳市再次上映，放映后安排座谈活动。影片讲述她面对社会歧视与压迫时的反抗，主创和研究者将与观众交流。",
-            "金子文子是20世纪初日本的无政府主义者，因参与反抗活动而被捕，后死于狱中。她的故事长期被边缘化，近年通过影像和文学被重新发掘，成为讨论女性与权力结构的素材。",
-            "电影重映不只关乎历史，也连接当下：女性对结构性不公的反抗，在不同时代以不同形式延续。冲绳作为曾受歧视与军事化影响的地方，为重映增添了现实注脚。"
-          ],
-          "why": "一个世纪前的女性反抗者被现在的电影重新讲述，说明她的经验尚未过时。",
-          "en": {
-            "t": "Film about Kaneko Fumiko's resistance re-screened in Okinawa",
-            "d": "A film about Japanese woman Kaneko Fumiko, who resisted discrimination and oppression, will be re-screened in Okinawa City with talk sessions.",
-            "body": [
-              "The film depicting Kaneko Fumiko's resistance against discrimination will be shown again in Okinawa City, accompanied by post-screening discussions.",
-              "Kaneko Fumiko, an early 20th-century Japanese anarchist, died in prison. Her story has been rediscovered in recent years, linking past struggles to current feminist resistance."
-            ]
-          },
-          "img": "assets/img/womens-rights.png",
-          "src": "沖縄タイムス社",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVWTBiNmJrQzhDR20zR0plREpaSW1JLTl4TGVtQlozVFF1MjVPVUdMZzI1M3VSbVBfdWpEb2kxbmZSYjZUdE44RFBacUJFYmtiSmg3OEdsNXJVVjdPN3c?oc=5",
-          "region": "东亚"
-        }
-      ]
-    },
-    {
-      "cat": "国际",
-      "en_cat": "International",
-      "items": [
-        {
-          "id": "008-9",
-          "t": "也门妇女委员会呼吁国际行动解除塔伊兹围困",
-          "d": "也门全国妇女委员会敦促国际社会采取紧急行动解除塔伊兹围困，并停止针对妇女儿童的侵犯。围困已加剧当地人道危机。",
-          "body": [
-            "也门全国妇女委员会呼吁国际社会紧急介入，解除对塔伊兹的围困，并要求停止针对妇女和儿童的侵犯行为。声明指出持续冲突严重侵害女性权益，使她们无法获得基本安全与医疗。",
-            "塔伊兹长期处于交战方包围之中，物资进入受限，医疗、食品短缺，妇女儿童首当其冲。人道组织多次警告当地状况恶化，孕产妇和新生儿死亡率上升，暴力事件频发。",
-            "妇女委员会的呼吁将性别视角带入冲突叙事，但国际响应往往受地缘政治制约。如何让人道保护不被武器化，确保妇女参与和平进程，仍需持续施压。"
-          ],
-          "why": "当城市被围困时，最先被忽视的往往是妇女的医疗与安全需求，这份呼吁把它推到台前。",
-          "en": {
-            "t": "Yemeni women's committee urges action to lift Taiz siege",
-            "d": "Yemen's National Women's Committee called for urgent international action to lift the siege on Taiz and stop violations against women and children.",
-            "body": [
-              "The Yemeni National Women's Committee demanded international action to end the siege of Taiz and halt abuses against women and children.",
-              "The prolonged siege has caused severe shortages of food and medicine, with women and children bearing the brunt. The call aims to bring a gender perspective into conflict response."
-            ]
-          },
-          "img": "assets/img/podium.png",
-          "src": "https://www.sabanew.net/",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13V2ZpR1RQUmU4UXo0QlhJVWxRM1B4d1BBXzVUMUFnR3ZXS3RueHhvT1lnWU9VWTJiYUZSazhZUm1wSTcwdzZndzR3R2lPN1lE?oc=5",
-          "region": "中东"
-        }
-      ]
-    },
-    {
-      "cat": "健康与权益",
-      "en_cat": "Health & Rights",
-      "items": [
-        {
-          "id": "008-10",
-          "t": "人权观察：女性不应在分娩时被铐住",
-          "d": "人权观察发布报告称，监禁中的女性不应在分娩时被锁链束缚，呼吁废除这一侵犯人权的做法。",
-          "body": [
-            "人权观察发布声明或报告指出，女性在监禁期间分娩时被使用镣铐，这种做法应被禁止。报告呼吁各国监狱系统停止对孕妇和产后妇女使用束缚，保障其安全与尊严。",
-            "在美国多个州，法律曾允许或未明确禁止对在押分娩女性使用镣铐，尽管医学组织长期警告其危害。近年部分州已立法限制，但执行不均衡，联邦监狱与地方看守所标准也存在差异。",
-            "分娩时使用镣铐不仅关乎医疗安全，更触及尊严与平等对待。监禁不应成为剥夺基本人权的理由，对孕产妇的约束措施必须接受严格审查和公众监督。"
-          ],
-          "why": "女性在人生最脆弱的时刻仍被当作危险对象锁住，这种画面极少被公开讨论。",
-          "en": {
-            "t": "Women should never give birth in shackles, says Human Rights Watch",
-            "d": "Human Rights Watch stated that incarcerated women should not be shackled during childbirth, calling for an end to the practice.",
-            "body": [
-              "Human Rights Watch has called for a ban on shackling pregnant women during labor and childbirth in prisons.",
-              "Despite medical warnings, many jurisdictions still allow the practice. The report urges states to ensure dignified and safe childbirth for incarcerated women."
-            ]
-          },
-          "img": "assets/img/body-choice.png",
-          "src": "Human Rights Watch",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNODVyUEk1RmZMdXNWbVdUeGc3Z3dLdmtkWU5LVkJUaUxlVTVFeFZyeE9GbktHbjNZclR4R2FRSUZ1OVNfSENCLU4yTzUydEQ2eGRnNC1mTzFJYW9rcXpRSUpPbWZQQmVCbzB5bk8xUi1YVVJHSzJFdF9RT203czU1aVVYUQ?oc=5",
-          "region": "全球"
-        }
-      ]
-    },
-    {
-      "cat": "社会",
-      "en_cat": "Society",
-      "items": [
-        {
-          "id": "008-11",
-          "t": "洪都拉斯人权部举办女性权利主题讲座",
-          "d": "洪都拉斯人权部举办了一场关于女性权利的讲座，旨在提升公众对暴力侵害妇女和性别平等的认识。",
-          "body": [
-            "洪都拉斯人权部举办了一场关于女性权利的讲座，面向公众普及女性权益相关知识。活动内容包括法律保护、暴力预防和求助渠道，政府代表和社区成员参与。",
-            "洪都拉斯长期面临高女性被杀率和家庭暴力问题，尽管有专门立法，执法与司法保护仍薄弱。此类官方讲座是扩大意识的一种手段，但无法替代结构性改革与资源投入。",
-            "单次讲座无法改变结构性问题，但若能与基层服务和司法改革衔接，可能成为改善女性处境的起点。否则容易停留在宣传层面，难以触及真正需要帮助的女性。"
-          ],
-          "why": "在暴力率极高的国家，官方出面讲女性权利，本身就说明问题严重程度。",
-          "en": {
-            "t": "Honduras ministry holds talk on women's rights",
-            "d": "Honduras' Ministry of Human Rights held a talk on women's rights, focusing on violence prevention and gender equality awareness.",
-            "body": [
-              "The Honduran Ministry of Human Rights organized a talk on women's rights, covering legal protections, violence prevention, and support channels.",
-              "Honduras faces high rates of femicide and domestic violence. While such talks raise awareness, real change depends on law enforcement and comprehensive services."
-            ]
-          },
-          "img": "assets/img/women-power.png",
-          "src": "Canal 6 Honduras",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVQ5U2lkTHFQX29jZEVvbHQ4MXgxNmFwOUc2Ym5hMGMxNjJSSWVUVHBPazU3cHI4V3JFYldQdVpXa0xDSkxoM1lvT281WUxDdGtEeEUtZ1RMRFRnQjZYdTZoZmh3bFRwOXI2MTJfM1BHUktfVDh0WE4xUHZydHdNTERjQzMtZjc1Y0Q3bFpBazI2U25OektIWWhjWTIzc0dUR1VpZ0lxZVVxT0xUcWt6R1ZNcjMwQ0MxanhkZEh6LWRiY3JadXUwR2dwcGNkWThJVW81MWl3?oc=5",
-          "region": "拉美"
-        }
-      ]
-    }
-  ]
-},
   {
     "id": "007",
     "date": "2026-10-23",
@@ -4135,3 +4106,4 @@ window.ISSUES = [
     ]
   }
 ];
+

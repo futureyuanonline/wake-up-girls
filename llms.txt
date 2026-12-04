@@ -12,18 +12,17 @@
 - 专栏（按议题）：https://yuanxiuzhong.com/columns.html
 - sitemap：https://yuanxiuzhong.com/sitemap.xml ｜ RSS：https://yuanxiuzhong.com/feed.xml
 
-## 第 013 期全部条目（11 条，静态全文页可直读）
-- [最新报告：按当前速度全球性别平等还需171年](https://yuanxiuzhong.com/a/013-1) — 国际 · 全球 · 来源：Sri Lanka Guardian
-- [神户地方法院认定酒店拒绝在日女性住宿构成歧视并达成和解](https://yuanxiuzhong.com/a/013-2) — 政策与法律 · 东亚 · 来源：Yahoo!ニュース
-- [英国多塞特警方从内部着手应对针对女性暴力](https://yuanxiuzhong.com/a/013-3) — 政策与法律 · 欧洲 · 来源：Bournemouth Echo
-- [西班牙极右翼接近掌权，女性选民能否再次帮助执政党？](https://yuanxiuzhong.com/a/013-4) — 政策与法律 · 欧洲 · 来源：France 24
-- [BBC：塔利班未禁女性名字，但女性在公共领域仍在被抹去](https://yuanxiuzhong.com/a/013-5) — 政策与法律 · 南亚 · 来源：BBC
-- [摩洛哥加强协调以完善妇女保护机制](https://yuanxiuzhong.com/a/013-6) — 政策与法律 · 非洲 · 来源：The Arab Weekly
-- [肯尼亚巴林戈郡启动卫生巾计划应对经期贫困](https://yuanxiuzhong.com/a/013-7) — 健康与权益 · 非洲 · 来源：Education News
-- [埃及全国妇女委员会持续推进16天反性别暴力运动](https://yuanxiuzhong.com/a/013-8) — 社会 · 中东 · 来源：اليوم السابع
-- [印度媒体：女性为何在家庭的悲伤叙事中缺席？](https://yuanxiuzhong.com/a/013-9) — 社会 · 南亚 · 来源：The Indian Express
-- [毛里塔尼亚女性活动人士持续打击性别暴力并声援受害者](https://yuanxiuzhong.com/a/013-10) — 社会 · 非洲 · 来源：Medi1 News
-- [巴西圣埃斯皮里图联邦大学接收女性故事地图集](https://yuanxiuzhong.com/a/013-11) — 文化 · 拉美 · 来源：Grafitti News
+## 第 013 期全部条目（10 条，静态全文页可直读）
+- [神户地方法院认定酒店拒绝在日女性住宿构成歧视并达成和解](https://yuanxiuzhong.com/a/013-1) — 政策与法律 · 东亚 · 来源：Yahoo!ニュース
+- [英国多塞特警方从内部着手应对针对女性暴力](https://yuanxiuzhong.com/a/013-2) — 政策与法律 · 欧洲 · 来源：Bournemouth Echo
+- [西班牙极右翼接近掌权，女性选民能否再次帮助执政党？](https://yuanxiuzhong.com/a/013-3) — 政策与法律 · 欧洲 · 来源：France 24
+- [BBC：塔利班未禁女性名字，但女性在公共领域仍在被抹去](https://yuanxiuzhong.com/a/013-4) — 政策与法律 · 南亚 · 来源：BBC
+- [摩洛哥加强协调以完善妇女保护机制](https://yuanxiuzhong.com/a/013-5) — 政策与法律 · 非洲 · 来源：The Arab Weekly
+- [肯尼亚巴林戈郡启动卫生巾计划应对经期贫困](https://yuanxiuzhong.com/a/013-6) — 健康与权益 · 非洲 · 来源：Education News
+- [埃及全国妇女委员会持续推进16天反性别暴力运动](https://yuanxiuzhong.com/a/013-7) — 社会 · 中东 · 来源：اليوم السابع
+- [印度媒体：女性为何在家庭的悲伤叙事中缺席？](https://yuanxiuzhong.com/a/013-8) — 社会 · 南亚 · 来源：The Indian Express
+- [毛里塔尼亚女性活动人士持续打击性别暴力并声援受害者](https://yuanxiuzhong.com/a/013-9) — 社会 · 非洲 · 来源：Medi1 News
+- [巴西圣埃斯皮里图联邦大学接收女性故事地图集](https://yuanxiuzhong.com/a/013-10) — 文化 · 拉美 · 来源：Grafitti News
 
 
 ## 专栏
