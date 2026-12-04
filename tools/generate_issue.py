@@ -280,6 +280,20 @@ def main():
         sys.exit('LLM 返回不是合法 JSON：%s' % e)
 
     errs = validate(issue)
+
+    # ── 跨期重复检查：同一事件被别家媒体再报一次（如 002 与 013 的「171 年」）──
+    try:
+        hist = dedupe.historical_items(dedupe.load_issues(), recent=4)
+        dups = dedupe.find_duplicates(issue, hist)
+    except Exception as e:
+        print('  提示：重复检查跳过（%s）' % e)
+        hist, dups = [], []
+    for d in dups:
+        errs.append('重复条目（与第 %s 期「%s」重复：%s）：%s'
+                    % (d['matched_issue'], d['matched_title'], d['reason'], d['title']))
+    if dups:
+        print('  发现 %d 条跨期重复，将要求模型替换' % len(dups))
+
     # 校验不过时带回错误重新生成（最多 2 次），避免一条字段缺失就整期作废
     for attempt in range(1, 3):
         if not errs:
@@ -304,7 +318,20 @@ def main():
         if len(errs2) < len(errs):
             issue, errs = issue2, errs2
     if errs:
-        sys.exit('校验未通过，已阻止发布：\n- ' + '\n- '.join(errs))
+        # 只剩「重复条目」问题时，直接删掉重复项继续出刊，不因为重复而停更
+        if all(str(e).startswith('重复条目') for e in errs):
+            try:
+                dups2 = dedupe.find_duplicates(issue, hist)
+            except Exception:
+                dups2 = []
+            removed = dedupe.strip_duplicates(issue, [d['title'] for d in dups2])
+            print('  已移除 %d 条跨期重复条目，继续出刊' % removed)
+            errs = validate(issue)
+            total_items = sum(len(sec.get('items') or []) for sec in issue.get('sections') or [])
+            if total_items < MIN_ITEMS:
+                sys.exit('移除重复条目后仅剩 %d 条（低于 %d），本期跳过' % (total_items, MIN_ITEMS))
+        if errs:
+            sys.exit('校验未通过，已阻止发布：\n- ' + '\n- '.join(errs))
 
     now = datetime.now(CST)
     _existing = io.open(os.path.join(ROOT, 'data', 'issues.js'), encoding='utf-8').read()
