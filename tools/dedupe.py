@@ -13,7 +13,7 @@
 那属于"同主题不同口径"，应当保留。
 
 用法：
-  python tools/dedupe.py --check 013          # 检查某一期与最近 4 期是否重复
+  python tools/dedupe.py --check 013          # 检查某一期与历史全部期数是否重复
   python tools/dedupe.py --scan               # 全站扫描，列出所有疑似重复
   python tools/dedupe.py --self-test          # 自检
 """
@@ -229,7 +229,7 @@ def cmd_self_test():
 
 
 def main(argv):
-    recent = 4
+    recent = 20
     if '--recent' in argv:
         try:
             recent = int(argv[argv.index('--recent') + 1])

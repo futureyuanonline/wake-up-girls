@@ -283,7 +283,7 @@ def main():
 
     # ── 跨期重复检查：同一事件被别家媒体再报一次（如 002 与 013 的「171 年」）──
     try:
-        hist = dedupe.historical_items(dedupe.load_issues(), recent=4)
+        hist = dedupe.historical_items(dedupe.load_issues(), recent=20)
         dups = dedupe.find_duplicates(issue, hist)
     except Exception as e:
         print('  提示：重复检查跳过（%s）' % e)
