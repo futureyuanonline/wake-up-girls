@@ -12,6 +12,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800;900&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet" />
   <link rel="canonical" href="https://yuanxiuzhong.com/issue.html" />
+  <!-- canonicalToStatic: 有 ?id= 时指向静态全文页 /i/<id>，正文以静态页为准 -->
+  <script>
+  (function(){try{
+    var m=location.search.match(/[?&]id=(\d{3})/);
+    if(!m) return;
+    var l=document.querySelector('link[rel="canonical"]');
+    if(l) l.setAttribute('href','https://yuanxiuzhong.com/i/'+m[1]);
+  }catch(e){}})();
+  </script>
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Wake Up Girls 全球女性议题周报" />
   <meta property="og:locale" content="zh_CN" />

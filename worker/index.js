@@ -199,6 +199,16 @@ export default {
     }
 
     const res = await env.ASSETS.fetch(request);
+
+    /* 动态详情页是 JS 渲染的空壳，正文以静态全文页为准（/i/<id>、/a/<id>）：
+       这些带查询参数的地址加 noindex，避免与静态页重复收录、互相稀释排名 */
+    const DETAIL_PAGES = new Set(['/issue.html', '/column.html', '/detail.html', '/news.html', '/work.html']);
+    if (DETAIL_PAGES.has(url.pathname) && url.search) {
+      const r3 = new Response(res.body, res);
+      r3.headers.set('x-robots-tag', 'noindex, follow');
+      return r3;
+    }
+
     /* 数据文件（每周更新）不走长缓存，出刊后刷新即见新一期 */
     if (url.pathname.startsWith('/data/')) {
       const r2 = new Response(res.body, res);
