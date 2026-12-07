@@ -188,13 +188,13 @@ export default {
     const art = url.pathname.match(/^\/a\/([A-Za-z0-9_-]+)\/?$/);
     if (art) {
       const u = new URL(request.url);
-      u.pathname = '/seo/a-' + art[1] + '.html';
+      u.pathname = '/seo/a-' + art[1];
       return env.ASSETS.fetch(new Request(u.toString(), request));
     }
     const iss = url.pathname.match(/^\/i\/([0-9]{3})\/?$/);
     if (iss) {
       const u = new URL(request.url);
-      u.pathname = '/seo/i-' + iss[1] + '.html';
+      u.pathname = '/seo/i-' + iss[1];
       return env.ASSETS.fetch(new Request(u.toString(), request));
     }
 
@@ -202,7 +202,10 @@ export default {
 
     /* 动态详情页是 JS 渲染的空壳，正文以静态全文页为准（/i/<id>、/a/<id>）：
        这些带查询参数的地址加 noindex，避免与静态页重复收录、互相稀释排名 */
-    const DETAIL_PAGES = new Set(['/issue.html', '/column.html', '/detail.html', '/news.html', '/work.html']);
+    const DETAIL_PAGES = new Set([
+      '/issue', '/issue.html', '/column', '/column.html',
+      '/detail', '/detail.html', '/news', '/news.html', '/work', '/work.html',
+    ]);
     if (DETAIL_PAGES.has(url.pathname) && url.search) {
       const r3 = new Response(res.body, res);
       r3.headers.set('x-robots-tag', 'noindex, follow');
