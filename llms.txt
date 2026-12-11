@@ -3,26 +3,28 @@
 > 用证据读性别。每期从全球十个地区、用当地语言的公开来源采集女性议题新闻，写成中文摘要并附原始链接；
 > 同时维护一个女性创作作品库（电影 / 图书 / 艺术）。
 
-最近更新：2026-12-04 ｜ 最新一期：第 013 期（2026.11.30 – 2026.12.06）
+最近更新：2026-12-11 ｜ 最新一期：第 014 期（2026.12.07 – 2026.12.13）
 
 ## 栏目与入口
-- 最新一期：https://yuanxiuzhong.com/i/013
+- 最新一期：https://yuanxiuzhong.com/i/014
 - 往期归档：https://yuanxiuzhong.com/archive.html
 - 作品库（171 件）：https://yuanxiuzhong.com/works.html
 - 专栏（按议题）：https://yuanxiuzhong.com/columns.html
 - sitemap：https://yuanxiuzhong.com/sitemap.xml ｜ RSS：https://yuanxiuzhong.com/feed.xml
 
-## 第 013 期全部条目（10 条，静态全文页可直读）
-- [神户地方法院认定酒店拒绝在日女性住宿构成歧视并达成和解](https://yuanxiuzhong.com/a/013-1) — 政策与法律 · 东亚 · 来源：Yahoo!ニュース
-- [英国多塞特警方从内部着手应对针对女性暴力](https://yuanxiuzhong.com/a/013-2) — 政策与法律 · 欧洲 · 来源：Bournemouth Echo
-- [西班牙极右翼接近掌权，女性选民能否再次帮助执政党？](https://yuanxiuzhong.com/a/013-3) — 政策与法律 · 欧洲 · 来源：France 24
-- [BBC：塔利班未禁女性名字，但女性在公共领域仍在被抹去](https://yuanxiuzhong.com/a/013-4) — 政策与法律 · 南亚 · 来源：BBC
-- [摩洛哥加强协调以完善妇女保护机制](https://yuanxiuzhong.com/a/013-5) — 政策与法律 · 非洲 · 来源：The Arab Weekly
-- [肯尼亚巴林戈郡启动卫生巾计划应对经期贫困](https://yuanxiuzhong.com/a/013-6) — 健康与权益 · 非洲 · 来源：Education News
-- [埃及全国妇女委员会持续推进16天反性别暴力运动](https://yuanxiuzhong.com/a/013-7) — 社会 · 中东 · 来源：اليوم السابع
-- [印度媒体：女性为何在家庭的悲伤叙事中缺席？](https://yuanxiuzhong.com/a/013-8) — 社会 · 南亚 · 来源：The Indian Express
-- [毛里塔尼亚女性活动人士持续打击性别暴力并声援受害者](https://yuanxiuzhong.com/a/013-9) — 社会 · 非洲 · 来源：Medi1 News
-- [巴西圣埃斯皮里图联邦大学接收女性故事地图集](https://yuanxiuzhong.com/a/013-10) — 文化 · 拉美 · 来源：Grafitti News
+## 第 014 期全部条目（12 条，静态全文页可直读）
+- [韩国广告推倒女球手 媒体揭深层性别歧视](https://yuanxiuzhong.com/a/014-1) — 文化 · 东亚 · 来源：문화일보
+- [西班牙赫雷斯雅典耀汇集女性故事谈人权侵犯](https://yuanxiuzhong.com/a/014-2) — 文化 · 欧洲 · 来源：Cadiznoticias
+- [印尼玛琅县获性别平等最高奖 推动发展平等](https://yuanxiuzhong.com/a/014-3) — 政策与法律 · 东南亚 · 来源：malang-post.com
+- [巴基斯坦总理公布反暴力侵害妇女政策](https://yuanxiuzhong.com/a/014-4) — 政策与法律 · 南亚 · 来源：Dawn
+- [巴西立法将反暴力反种族主义运动永久化](https://yuanxiuzhong.com/a/014-5) — 政策与法律 · 拉美 · 来源：A Crítica de Campo Grande
+- [埃及妇女观察站：年初以来收104起家暴与赡养费投诉](https://yuanxiuzhong.com/a/014-6) — 健康与权益 · 中东 · 来源：www.ettayar.net
+- [毛里塔尼亚观察站收140起赡养费与家暴投诉](https://yuanxiuzhong.com/a/014-7) — 健康与权益 · 非洲 · 来源：Saharamedias Fr
+- [拉美加勒比承诺推进实质性别平等与照护社会](https://yuanxiuzhong.com/a/014-8) — 国际 · 拉美 · 来源：Comisión Económica para América Latina y el Caribe
+- [阿富汗妇女权利持续遭系统性侵犯](https://yuanxiuzhong.com/a/014-9) — 国际 · 南亚 · 来源：8AM Media
+- [澳大利亚原住民祖母获最高人权荣誉](https://yuanxiuzhong.com/a/014-10) — 社会 · 大洋洲 · 来源：Women's Agenda
+- [墨西哥Reyna获银光奖 捍卫土著妇女权利](https://yuanxiuzhong.com/a/014-11) — 社会 · 拉美 · 来源：El Sol de México
+- [新西兰TVNZ获女足世界杯独家转播权](https://yuanxiuzhong.com/a/014-12) — 体育 · 大洋洲 · 来源：1News
 
 
 ## 专栏

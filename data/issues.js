@@ -6,6 +6,348 @@
    - src / url：来源与原文链接（报道页结尾注明）
    - region：全球/欧洲/北美/拉美/中东/非洲/南亚/东亚/大洋洲/中国 */
 window.ISSUES = [
+{
+  "id": "014",
+  "date": "2026-12-11",
+  "period": "2026.12.07 – 2026.12.13",
+  "title": "全球女性权益周报：从地方行动到制度承诺",
+  "summary": "本期聚焦全球女性权益议题：从韩国广告性别歧视到巴基斯坦反暴力政策，从拉美照护社会共识到阿富汗妇女权利倒退，呈现地方行动与制度挑战并存的图景。",
+  "en": {
+    "title": "Global Women's Rights Weekly: From Local Action to Institutional Commitment",
+    "summary": "This edition covers global women's rights issues, from gender bias in a Korean ad to Pakistan's anti-violence policy, Latin America's care society consensus, and the reversal of Afghan women's rights."
+  },
+  "img": "assets/img/womens-rights.png",
+  "watch": {
+    "name": "Reyna",
+    "name_en": "Reyna",
+    "role": "土著妇女权利捍卫者",
+    "role_en": "Indigenous women's rights defender",
+    "region": "拉美",
+    "why": "长期在墨西哥伊达尔戈州土著社区工作，帮助妇女获取法律、教育、健康和反暴力资源。她填补了国家服务与边缘群体之间的空白，使许多被忽视的女性获得基本权利。",
+    "why_en": "She has worked for years in Indigenous communities in Hidalgo, Mexico, helping women access legal, educational, and health services while defending them from violence. Her grassroots work connects marginalized women with essential resources.",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZU4yM3ByajdOWGNCRjA3cUIyVW41WFJLelctQTdHdl9lWEtSS25MWVN5RjBfZ19pWUFheXJPcm1VQ2RmZ1h3dnhJVGZFMm53Q1dEb3BxbFRJT1VLTEY3ZVBBU2hBR2Nia0d2cXRnMGd1MHdEYk4taTBXWUl5cnFPOG13aTJ0VVNRTHBMcEFHR0Zrd2Nia1VleGNOeGtWa1RfdjU5cjhMeWlnRExBVzhyWmhvTFdXb2I1a25FVHBFaHZJWHBKLV80OGQ2WkhtdkcyQlpzeFlJRUtyMkxMZUhUQ2Y2Y1dRMDg?oc=5",
+    "img": ""
+  },
+  "picks": {
+    "film": "伯德小姐",
+    "book": "长恨歌",
+    "art": "向京"
+  },
+  "sections": [
+    {
+      "cat": "文化",
+      "en_cat": "Culture",
+      "items": [
+        {
+          "id": "014-1",
+          "t": "韩国广告推倒女球手 媒体揭深层性别歧视",
+          "d": "一则广告中女性高尔夫球手被推倒在地，引发韩国舆论对根深蒂固女性歧视的反思。媒体评论指出，该广告不仅是偶然冲突，更暴露了社会对女性运动员的刻板印象与不尊重。",
+          "body": [
+            "近日，韩国一则广告因画面中将女性高尔夫球手推倒在地而引发争议。广告内容显示，一名女性球手在挥杆时被另一人推倒，镜头被批评为对女性运动员的轻慢和攻击。韩国《文化日报》刊文指出，这并非简单的事故或幽默，而是反映了长期存在的性别歧视。文章以“Never Up, Never In”专栏形式，将广告内容与体育文化中的女性处境联系起来。",
+            "在韩国社会，女性参与体育仍面临诸多偏见。女性运动员常被期待保持所谓“优雅”形象，而广告中的暴力画面则强化了女性可以被随意对待的暗示。此前，韩国体育界多次爆出性别不平等事件，从教练辱骂到薪酬差距，公众对女性运动员权益的关注持续增加。这则广告正出现在这样的背景下，因此迅速成为舆论焦点。",
+            "该事件的意义在于它不仅是广告伦理问题，更暴露了媒体和商业内容中对女性的隐性暴力。当大众文化产品一再将女性置于被动、可伤害的位置，性别平等的日常实践就会受到侵蚀。韩国社会近年来虽在制度上推进性别平等，但文化层面的歧视惯性仍待清理。每一次对这类广告的批评，都是对公共空间性别规范的重新确认。"
+          ],
+          "why": "广告用推倒女性的画面博取关注，这种反常设计让人意识到体育广告长期忽略女性运动员的尊严。",
+          "en": {
+            "t": "Korean ad shoves female golfer, media exposes deep gender bias",
+            "d": "A Korean ad depicting a female golfer being pushed down has sparked public anger, with media commentary linking it to entrenched discrimination against women in sports and culture.",
+            "body": [
+              "A recent Korean advertisement showing a female golfer being pushed to the ground has drawn widespread criticism. The Munhwa Ilbo column argues that the scene is not a harmless joke but reflects deep-seated gender discrimination in sports and media. The ad's release comes amid growing scrutiny of how women athletes are portrayed and treated in Korea.",
+              "The controversy highlights how commercial content can reinforce harmful stereotypes. Critics say such imagery normalizes violence against women and undermines efforts to promote respect in sports. The public response shows increasing intolerance for casual sexism in mainstream media."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pWi02dUlLX1VBUVVDOW83Wl9ESnB3elJqTUI1ZlZKMGhTb19hYkRzLWNNRmNLYzd0TlYtMkJTMXNQN3RfUFZDUVhtc2VoUGVv?oc=5",
+          "region": "东亚"
+        },
+        {
+          "id": "014-2",
+          "t": "西班牙赫雷斯雅典耀汇集女性故事谈人权侵犯",
+          "d": "西班牙赫雷斯的雅典耀举办活动，通过汇集女性个人故事来讨论人权侵犯。活动旨在让被忽视的女性声音进入公共空间，揭示性别暴力、就业歧视等议题，并推动地方社会反思。",
+          "body": [
+            "西班牙赫雷斯的雅典耀（文化协会）组织了一场以女性故事为主题的活动，邀请不同背景的女性分享自身经历，以此探讨人权侵犯问题。这些故事涉及性别暴力、职场歧视、移民身份等多个层面，试图通过个体叙事让抽象的“人权”变得具体可感。",
+            "西班牙在性别平等法律上较为先进，但实际生活中仍存在大量未被报告的性别歧视和暴力。民间文化机构通过口述史和故事分享，可以捕捉到正式统计之外的沉默声音。赫雷斯的雅典耀长期关注社会议题，此次活动被视为地方文化空间参与性别正义的一种方式。",
+            "这一活动的意义在于它强调“讲述”本身的政治性，让边缘经历进入公共讨论。在欧洲右翼势力抬头、性别议题被污名化的背景下，地方层面的对话空间尤为珍贵。但文化活动的局限性在于如何将情感共鸣转化为制度改进，仍需后续行动跟进。"
+          ],
+          "why": "用普通女性的故事去讲人权，比专家报告更能让人理解侵犯如何发生在具体生活中。",
+          "en": {
+            "t": "Jerez Athenaeum gathers women's stories to address human rights violations",
+            "d": "A cultural association in Jerez, Spain, has organized an event collecting personal stories from women to illuminate human rights abuses often hidden from official data.",
+            "body": [
+              "The Athenaeum of Jerez brought together women to share personal experiences of gender-based violence, workplace discrimination, and migration challenges. The event used storytelling to make human rights violations tangible for the local community.",
+              "Spain has progressive gender equality laws, but many violations go unreported due to stigma and fear. Grassroots cultural spaces play a key role in amplifying these voices. While such events raise awareness, linking them to formal support services remains essential."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "Cadiznoticias",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVXU2ODd3RXV2RmZ0TUl1VHYxVnZQQmlUZFlRbmRVU2lvNjg4b0RNYy1CRTNHSmp0SVExLXlJYVlwQzhra3ZCQl9Nc214cHc2VzhOdFRpRUp5WGtsYzRxQ1BDRE1WNzZpY2hEYXNFZFZ3WVpOV05mdXk5U0hmN0k2RVNocWxZZFM2d0MxYVk1S0FoY0xTLXNUbUJpaFpNRGR2LUdtTlJvV2prNVNtS3pYc2JTM3h6NVVnTlE?oc=5",
+          "region": "欧洲"
+        }
+      ]
+    },
+    {
+      "cat": "政策与法律",
+      "en_cat": "Policy & Law",
+      "items": [
+        {
+          "id": "014-3",
+          "t": "印尼玛琅县获性别平等最高奖 推动发展平等",
+          "d": "印尼玛琅县政府因在建设中推动性别平等获得2026年Parahita Ekapraya主要类别奖。该奖项表彰地方政府将性别视角纳入发展规划、促进妇女参与和赋权的努力，显示印尼地方层面的制度进步。",
+          "body": [
+            "印度尼西亚玛琅县政府因在地方发展中积极推动性别平等，荣获2026年Parahita Ekapraya奖项主要类别。该奖项是印尼政府为表彰在性别主流化方面表现突出的地方政府而设立，玛琅县因将性别视角纳入各项建设政策而获此荣誉。当地官员表示，这一奖项反映了玛琅在保障妇女权益和促进包容性发展上的持续投入。",
+            "Parahita Ekapraya是印尼推动性别平等的重要机制，评估各级政府在规划、预算、执行和监测中是否考虑性别差异。玛琅县此前已在教育、健康、经济赋权等领域推出多项针对妇女的政策，并鼓励女性参与社区决策。此次获奖不仅是对过去工作的肯定，也意味着该县在性别平等制度化方面走在区域前列。",
+            "这一地方性成就的意义在于展示性别平等如何从国家口号转化为具体的地方治理实践。印尼作为东南亚人口大国，城乡差距和性别不平等问题仍存，玛琅的案例为其他地区提供了可借鉴的路径。然而，奖项也可能掩盖实际执行中的差距，后续仍需关注政策是否真正改变了普通女性的生活处境。"
+          ],
+          "why": "许多性别平等承诺停留在纸面，玛琅却因具体政策获得全国最高认可，这种落地性不常见。",
+          "en": {
+            "t": "Malang regency wins top gender equality award in Indonesia",
+            "d": "The Malang regency government in Indonesia has received the 2026 Parahita Ekapraya award in the main category for integrating gender equality into local development.",
+            "body": [
+              "Malang regency in Indonesia has been awarded the 2026 Parahita Ekapraya in the main category, recognizing its efforts to mainstream gender in development planning and budgeting. The award is given by the national government to local administrations that show strong commitment to women's empowerment.",
+              "The recognition highlights how local governments can turn national gender policies into concrete action. Malang has implemented programs in education, health, and economic participation for women. While the award is a positive signal, sustained impact will depend on continued monitoring and community involvement."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "malang-post.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVJtOU1STGR4X2ZwbXIySXg4SEZzdFJVbDR2U2hCNnZ0UHhJaEdjY2FjTXpnRmJ6R2VKNW9xaGtqT1JjVHoxT0lEcWhJUDN0V0N4LXNXb1c0M2pZMThWUlp0YlBLajZWTW1acEVVNXRYcjhUTDBtYWMyWk82NXNRQUQyNTFjQ2ZGOFljek9lMjFRclNsM0dnajRtTmY4Q3RTWnI4alo1TjRkQXlhVmt1TDF2eHlZNXM0RVdkTEhONVF2eTVjb281aQ?oc=5",
+          "region": "东南亚"
+        },
+        {
+          "id": "014-4",
+          "t": "巴基斯坦总理公布反暴力侵害妇女政策",
+          "d": "巴基斯坦总理宣布一项旨在打击暴力侵害妇女的新政策。该政策回应了国内日益严重的性别暴力问题，强调跨部门协调与受害者支持，但舆论关注其执行资源与实际覆盖面。",
+          "body": [
+            "巴基斯坦总理近日公布了一项针对暴力侵害妇女的政策，旨在加强预防、保护和追责机制。该政策是经过多方磋商后推出，被视为回应国内长期存在的性别暴力危机的举措。政策内容包括建立快速投诉通道、为幸存者提供庇护和医疗支持，以及培训执法和司法人员。",
+            "巴基斯坦的性别暴力问题严重，荣誉谋杀、家庭暴力、性侵等案件频发，但定罪率低，社会污名化让许多受害者不敢报案。此前已有多个省份通过反家暴法，但全国性政策一直缺失。此次总理亲自公布，显示联邦层面的政治意愿，但资金和制度配套仍待观察。",
+            "这一政策的意义在于将反暴力上升到国家优先议程，为地方和民间组织提供政策依据。然而，巴基斯坦历史上不乏纸面政策难以落地的先例，真正的考验在于执法系统是否愿意改变，以及保守势力是否会抵制。政策的宣布只是第一步，后续执行和社会监督同样关键。"
+          ],
+          "why": "由总理亲自公布这一政策，在巴基斯坦政治语境中意味着较高的象征优先级。",
+          "en": {
+            "t": "Pakistan PM unveils policy to counter violence against women",
+            "d": "Pakistan's prime minister has announced a new national policy to address violence against women, aiming to improve prevention, protection, and accountability.",
+            "body": [
+              "Pakistan's prime minister has unveiled a policy to combat violence against women, focusing on quick complaint channels, survivor support services, and training for law enforcement. The move follows years of advocacy by women's groups for a federal response to gender-based violence.",
+              "While the policy is a significant step, implementation will face challenges including resource shortages and conservative opposition. Previous provincial laws have had limited enforcement, and advocates stress the need for sustained political will and civil society oversight."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "Dawn",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFI5Szl1X25KTjI5Ti1xbXp2V3ZQbEhxb05iRlRFb0xuc01CcHVWWHV3UG5qRkI0cTkwMGw5MVBEd3BPUWFtUlpmWkhfV3A3ckNrNmEyWFp6R09aSmNDcXZoQ2VweU1PWDJ5WGtEVktSa3MzdFEzOFhzeXI4cmdrWWxwd3BOZG1RU0RHdkJB?oc=5",
+          "region": "南亚"
+        },
+        {
+          "id": "014-5",
+          "t": "巴西立法将反暴力反种族主义运动永久化",
+          "d": "巴西通过法律将针对妇女的暴力和种族主义问题纳入永久性宣传运动。该法旨在持续提高公众意识，反对基于性别和种族的双重歧视，扩大对黑人妇女的保护，推动社会观念转变。",
+          "body": [
+            "巴西一项新法律正式将反对暴力侵害妇女和种族主义的宣传运动永久化。该法规定，国家应持续开展教育活动，提高公众对性别暴力和种族歧视的认识，特别是关注同时遭受两种压迫的黑人妇女。该法律已在官方公报上公布并生效。",
+            "巴西的性别暴力和种族不平等问题严重，黑人妇女面临的暴力风险最高。此前相关宣传多为临时项目，缺乏连续性。立法永久化意味着资金和机构支持可获得更稳定保障。巴西已有多项反家暴法，但执行仍受制于地方资源差异和执法偏见。",
+            "这项法律的意义在于承认性别与种族的交叉性，将反暴力和反种族主义结合起来，而不是割裂处理。它也反映出巴西社会运动长期呼吁的“交叉性”视角进入立法。不过，法律效果取决于教育系统的配合和民间组织的持续监督。"
+          ],
+          "why": "将反暴力和反种族主义合并为永久性运动，在立法中明确交叉性视角并不多见。",
+          "en": {
+            "t": "Brazil makes anti-violence and anti-racism campaign permanent",
+            "d": "Brazil has passed a law making the campaign against violence and racism targeting women a permanent state initiative, with a focus on the combined discrimination faced by Black women.",
+            "body": [
+              "A new Brazilian law establishes a permanent educational campaign against violence against women and racism. The legislation recognizes that Black women face intersecting forms of discrimination and require targeted protection and awareness efforts.",
+              "Previously, such campaigns were often temporary and underfunded. The law provides a stable legal basis for ongoing public education and resource allocation. However, its impact will depend on implementation at state and municipal levels, where access to services remains uneven."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "A Crítica de Campo Grande",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDZicXhKeXpaOTI5aXFuVXJkaVBUQ18zRlhTNjBDX0ZFMUJMMU1ZS0ZWczJtZWpHa3YteTJOSzZvWjFQN1F5Zk5EaEhUWk45OUEtaFAwQkxTTDhiVlR2Mm1IdG9GOWpMellBcDhWZkg2WDdiX1VPTDh2SnVqWV9WZjhEVXduZXBpMUNGbXEyTWN4cFJfUEJTbzhvU3JvRnV4djN1WnpwLURRSjNwQmdxR3dRYw?oc=5",
+          "region": "拉美"
+        }
+      ]
+    },
+    {
+      "cat": "健康与权益",
+      "en_cat": "Health & Rights",
+      "items": [
+        {
+          "id": "014-6",
+          "t": "埃及妇女观察站：年初以来收104起家暴与赡养费投诉",
+          "d": "埃及全国妇女权利观察站披露，2026年初以来已收到104起涉及赡养费支付和家庭暴力的投诉。该数据揭示妇女在家庭经济保障和人身安全上面临的持续压力，也反映求助渠道的有限性。",
+          "body": [
+            "埃及全国妇女权利观察站近日公布，自2026年初以来，该机构已收到104起关于赡养费未付和家庭暴力的投诉。这些投诉来自不同省份，显示家庭内部的经济控制和暴力行为仍是埃及妇女面临的突出问题。观察站表示，许多妇女在离婚后难以获得法院判定的赡养费，而家暴受害者往往因社会压力不愿举报。",
+            "埃及法律虽规定离婚后男方需支付赡养费，但执行不力长期困扰妇女。家庭暴力在埃及缺少专门立法，受害者多依赖传统调解或非正式途径。观察站的数据仅涵盖主动求助的案例，实际发生数量可能更高。该机构呼吁加强执法并建立更便捷的申诉机制。",
+            "这些数字的意义在于它让抽象的家暴和赡养费问题变得可量化，为政策倡导提供依据。同时，这也提醒人们，法律保障若缺乏有效执行和社会支持，对妇女的保护就只是空文。埃及女权组织正推动制定反家暴法，观察站的记录将成为重要的证据基础。"
+          ],
+          "why": "仅一个观察站年初就收到百起投诉，说明许多妇女在家庭中连基本的经济安全都得不到保障。",
+          "en": {
+            "t": "Egypt women's observatory logs 104 complaints of alimony and domestic violence",
+            "d": "Egypt's National Observatory for Women's Rights has recorded 104 complaints related to unpaid alimony and domestic violence since the start of 2026, highlighting gaps in enforcement and protection.",
+            "body": [
+              "Egypt's National Observatory for Women's Rights has received 104 complaints about alimony non-payment and domestic violence since early 2026. The figure, though based on self-reported cases, points to widespread economic coercion and abuse within families.",
+              "Legal enforcement of alimony remains weak, and Egypt lacks a specific domestic violence law. Activists are using such data to push for stronger protections. The complaints show that for many women, leaving an abusive relationship leads to financial insecurity because court orders are not enforced."
+            ]
+          },
+          "img": "assets/img/body-choice.png",
+          "src": "www.ettayar.net",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GSDlnUWdDT2tCNU0xMHBvZ0dFUEh2QmI0WHR1bHlPRHhVVG1YVXhiS1ZEWU1lcGtsSm5YelBKSjRVM09RZ09yQWFVeU5GZw?oc=5",
+          "region": "中东"
+        },
+        {
+          "id": "014-7",
+          "t": "毛里塔尼亚观察站收140起赡养费与家暴投诉",
+          "d": "毛里塔尼亚妇女权利观察站披露，已收到140起涉及未支付赡养费和家庭暴力的投诉。这些案件揭示了该国妇女在家庭经济权益和人身安全方面的脆弱性，并引发对现有法律执行力的质疑。",
+          "body": [
+            "毛里塔尼亚妇女权利观察站透露，该机构已记录140起关于未支付赡养费和家庭暴力的投诉。投诉来自全国多个地区，显示许多离婚或分居妇女面临经济困境，同时遭受暴力。观察站表示，这些投诉只是冰山一角，更多妇女因社会压力保持沉默。",
+            "毛里塔尼亚的法律体系混合了现代法和传统习俗，赡养费判决常难以执行。家庭暴力问题同样缺少专门立法和有效救济渠道。妇女组织长期推动法律改革，但进展缓慢。观察站的数据收集工作为改革提供了事实基础，也让公众看到问题的规模。",
+            "这140起投诉的意义在于，它证明即使在一个较少进入国际视野的国家，妇女权益侵害同样普遍。对全球性别平等运动而言，非洲法语国家的数据尤其重要，因为它们常被边缘化。观察站的行动也提醒我们，记录本身就是一种抵抗。"
+          ],
+          "why": "一个国家观察站在短期内收到百起投诉，说明许多妇女连最基本的经济安全都无保障。",
+          "en": {
+            "t": "Mauritania observatory logs 140 complaints of unpaid alimony and family violence",
+            "d": "A women's rights observatory in Mauritania has received 140 complaints about unpaid alimony and family violence, exposing gaps in legal enforcement and protection for women.",
+            "body": [
+              "The observatory in Mauritania recorded 140 complaints related to non-payment of alimony and domestic violence. Many women face economic hardship after divorce and are at risk of abuse, with few legal remedies available.",
+              "The country's legal system struggles to enforce alimony orders, and there is no dedicated domestic violence law. Activists are using the data to advocate for reform. The complaints show that despite cultural stigma, more women are seeking help through formal channels."
+            ]
+          },
+          "img": "assets/img/body-choice.png",
+          "src": "Saharamedias Fr",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUm1QeXZ4ZTZmYkRyNGFMZWpPUWNkTjNBU2hDSi12MEJkc1p5bm1hRG80R05tWVBtODkwcUtCY2Jna1RuZ2FGVzFvSlQ3Zm9YVXRlVE1UQ18zSkhzMWIxWTlYLWZfb29MY0JEZk1BRVBRVGF5WTJOTFlvcHduV2VqclkwTFg4TXhtaTRvam50cmVSekRfTWhZSHVjTGN1LVM1dXc2eFhBODhNRk1vMkdqbmpqcnBLMUVHZjVudlNQX1hNaEdNMWphVlZtczVGSTBvZ1VTdHZKSlkwZldUeGRrU2NvQzZ1WThjYVM1NHZEZTV6Vlg2M0x5ZmJNMA?oc=5",
+          "region": "非洲"
+        }
+      ]
+    },
+    {
+      "cat": "国际",
+      "en_cat": "International",
+      "items": [
+        {
+          "id": "014-8",
+          "t": "拉美加勒比承诺推进实质性别平等与照护社会",
+          "d": "拉丁美洲和加勒比国家在区域会议上加强了对实质性别平等和照护社会的承诺。该倡议旨在承认无偿照护劳动的价值，推动相关政策，减少性别不平等，并促进经济体系更具包容性。",
+          "body": [
+            "拉丁美洲和加勒比经济委员会（CEPAL）近日召开会议，区域各国重申对“实质性别平等”和“照护社会”的承诺。会议通过的文件强调，要实现性别平等，必须正视无偿照护劳动这一结构性不平等，并将其纳入经济和社会政策。多国代表表示将推动照护立法和公共照护服务。",
+            "该地区的女性承担了大部分育儿、养老和家务等无偿照护工作，这限制了她们参与劳动市场和政治生活。“照护社会”概念主张由国家、市场和家庭共同分担照护责任，而不仅仅是妇女的义务。CEPAL数据显示，若无政策干预，该地区性别差距难以在短期内缩小。",
+            "这一区域承诺的意义在于将性别平等从口号转化为经济政策框架，承认照护工作对社会的贡献。但挑战在于各国资源和发展水平不同，能否落实照护服务取决于财政投入和政治意愿。它也为其他地区提供了一个从结构性不平等入手推动性别平等的范例。"
+          ],
+          "why": "区域多国共同承认照护是性别平等的核心，这种共识在国际场合并不多见。",
+          "en": {
+            "t": "Latin America and Caribbean strengthen commitment to gender equality and care society",
+            "d": "Countries in Latin America and the Caribbean have reaffirmed their commitment to substantive gender equality and building a care society, recognizing unpaid care work as central to economic policy.",
+            "body": [
+              "The Economic Commission for Latin America and the Caribbean (ECLAC) has led a regional commitment to advance substantive gender equality and the care society. Member states agreed to address the unequal distribution of unpaid care work and promote public care services.",
+              "Unpaid care responsibilities disproportionately fall on women, limiting their economic participation. The regional framework calls for shared responsibility among state, market, and families. Implementation will require significant investment, but the commitment marks a shift toward structural gender analysis in economic policy."
+            ]
+          },
+          "img": "assets/img/podium.png",
+          "src": "Comisión Económica para América Latina y el Caribe",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM3RPVTZ2M3RQenQ2NW5XY2xJMWpCTTZDT0MtUXdQd0dyX3EzREVJbngxT1liSmRiQjVfaFhZVVExVGtiZ1NuTmNFaDlBdHpfeWFPN3JfcHljc2k4bmNhZ1RCdnR1c0NYX3J1c0N6NHd3MTlSN19CcjBET3Z0UFAtdzNHZzlsVkM4RDdsYnFxeDR5TVlVQVRwM25fbEhDVDJsNkNDeE11UjFrdlFfZ1J0RHQxOXh4Q1RHeV9KRDJldjF6b3c?oc=5",
+          "region": "拉美"
+        },
+        {
+          "id": "014-9",
+          "t": "阿富汗妇女权利持续遭系统性侵犯",
+          "d": "联合国官员拉巴布·法蒂玛指出，阿富汗妇女的权利和诉求继续遭到系统性侵犯。在塔利班统治下，女性被逐步排除在教育、工作和公共生活之外，国际社会面临如何有效回应的困境。",
+          "body": [
+            "联合国官员拉巴布·法蒂玛近日表示，阿富汗妇女的权利和基本诉求继续遭受系统性侵犯。她指出，自塔利班掌权以来，一系列限制措施已使女性几乎无法接受教育、就业或参与公共事务。这些政策通过法令和暴力执行，形成了事实上的性别隔离。",
+            "阿富汗妇女曾是过去二十年国际援助的重要受益群体，女童入学率曾大幅提升，女性也进入议会和职场。但政权更迭后，这些成果迅速逆转。国际社会虽多次谴责，但实际施压手段有限，人道援助甚至面临被塔利班政府干预的风险。妇女权利活动人士被迫流亡或转入地下。",
+            "这一状况的意义在于它展示了性别平等成果的脆弱性，当政治权力更迭时，制度性保障可能一夜崩塌。它也考验国际社会的原则一致性：是否愿意为人权付出实际代价。阿富汗妇女的处境并非孤立，它提醒所有社会，性别平等需要持续的政治和社会联盟来捍卫。"
+          ],
+          "why": "一个曾大幅改善妇女处境的国家，在政权更迭后迅速倒退，这种逆转幅度令人警惕。",
+          "en": {
+            "t": "Afghan women's rights continue to be systematically violated",
+            "d": "UN official Rabab Fatima has stated that Afghan women's rights and demands are being systematically violated under the current regime, with women excluded from education, work, and public life.",
+            "body": [
+              "UN official Rabab Fatima has said that Afghan women's rights continue to be systematically violated, with girls and women barred from education and employment. The restrictive measures amount to gender apartheid, enforced through decrees and violence.",
+              "The reversal follows two decades of gains in women's education and political participation. International condemnation has not translated into effective action. Afghan women activists, many in exile or hiding, continue to demand accountability and a restoration of their rights."
+            ]
+          },
+          "img": "assets/img/podium.png",
+          "src": "8AM Media",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEZPM0xPTl8tbGJkSHRzZzNYVkJFTm1PSWdjbUp4blNIcndUdWpId2NkV0VXcTFfMWM3MWdERGVFbVpVQVRCWExYSllKbGVudkJTcXBXb3lGUHlSNVdIMC01WWlNS2tjRHdSMUdZNlNybVUzOV9DOElfbFFKN2NoUl9zNTdoREp0dXFCYVVZN21IZGlnSUtUWW0tYW0xNjFLbDZmMXFzMmRQd0Q5VkE?oc=5",
+          "region": "南亚"
+        }
+      ]
+    },
+    {
+      "cat": "社会",
+      "en_cat": "Society",
+      "items": [
+        {
+          "id": "014-10",
+          "t": "澳大利亚原住民祖母获最高人权荣誉",
+          "d": "澳大利亚维拉杜里族长老格伦德拉·斯塔布斯阿姨因其在人权领域的长期贡献，获得澳大利亚最高人权荣誉。她致力于原住民社区、妇女和儿童权益保护，其工作跨越多年，被视为社区韧性与领导力的象征。",
+          "body": [
+            "澳大利亚维拉杜里族（Wiradjuri）长老格伦德拉·斯塔布斯（Aunty Glendra Stubbs）被授予澳大利亚最高人权荣誉。该奖项表彰她在原住民权利、妇女和儿童保护方面数十年的服务。斯塔布斯长期参与社区支持项目，帮助受家庭暴力和司法系统影响的妇女儿童。",
+            "澳大利亚原住民女性面临健康、就业和暴力等多重不平等。原住民长老在社区中承担重要的文化传承和调解角色，但官方认可往往不足。此次国家级荣誉将社区层面的工作推到台前，也反映了澳大利亚对原住民人权议题的缓慢正视。",
+            "这一荣誉的意义在于它肯定了来自边缘社区的女性领导力。斯塔布斯的工作并非依赖体制资源，而是扎根于社区网络和文化实践。她的获奖也提醒人们，原住民妇女的贡献长期被主流历史书写忽略，此类表彰有助于修正这种叙事。"
+          ],
+          "why": "一位基层社区长老获得国家最高人权奖，说明真正持久的工作常不在聚光灯下。",
+          "en": {
+            "t": "Australian Indigenous elder Aunty Glendra Stubbs receives top human rights honour",
+            "d": "Wiradjuri elder Aunty Glendra Stubbs has been awarded Australia's highest human rights honour for her decades of work supporting Indigenous women, children, and communities.",
+            "body": [
+              "Aunty Glendra Stubbs, a Wiradjuri elder, has received Australia's top human rights award for her long-standing commitment to protecting the rights of Indigenous women and children. Her work includes community-based support for those affected by family violence and the justice system.",
+              "Indigenous women in Australia face disproportionately high rates of violence and disadvantage. Honoring a community elder highlights the importance of grassroots leadership in human rights. The award also challenges mainstream narratives that often overlook Indigenous women's contributions."
+            ]
+          },
+          "img": "assets/img/women-power.png",
+          "src": "Women's Agenda",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFM5b2pYUzZEQVRrSzRNejFBRDAzOXRXVEtWc1pFU1NTcGprTjk5RGkwb21QLWowdUotZUpNT3ZJNml5Yms1azhuYjl6ZEswUjhxWm5maXRCZjRlLTNveWRabW9Rcy0xTjN3WURpTmYzbjRsOUZEWjR6SjRVUVpPdEVqZVBhLUtLVHNXWEdwQXlVVWNyYWF4Z0FHcHp3NHZBNEdGN1E1aVdPTFd0bktxenJKVzB1QVhlSjRwX0lFUUs?oc=5",
+          "region": "大洋洲"
+        },
+        {
+          "id": "014-11",
+          "t": "墨西哥Reyna获银光奖 捍卫土著妇女权利",
+          "d": "墨西哥伊达尔戈州的Reyna因长期捍卫土著妇女权利，获得2026年银光奖章。她致力于为土著社区女性争取土地、教育、健康和免受暴力等权利，其工作填补了国家机构与边缘群体之间的空白。",
+          "body": [
+            "墨西哥伊达尔戈州的Reyna被授予2026年银光奖章，以表彰她在捍卫土著妇女权利方面的贡献。Reyna长期在土著社区开展工作，帮助女性了解法律权利，并在土地、教育、健康和反暴力等领域提供支持。她的行动使许多原本被排除在公共服务之外的妇女获得了基本资源。",
+            "墨西哥土著妇女面临多重歧视：作为原住民和女性，她们在语言、地理和经济上均处于边缘位置，暴力、贫困和司法不公问题突出。国家政策虽设有专门机构，但往往难以触及偏远社区。像Reyna这样的社区行动者成为连接国家与边缘群体的关键桥梁。",
+            "这一荣誉的意义在于它承认了草根女性领导者在推动性别正义中的不可替代作用。Reyna的工作不仅是个案帮助，更是在构建社区内部的支持网络和权利意识。她的获奖也向其他土著妇女传递了信号：她们的声音和经验值得被承认和尊重。"
+          ],
+          "why": "一个来自土著社区的普通女性获得全国性奖章，说明边缘群体内部的力量正在被看见。",
+          "en": {
+            "t": "Mexican Indigenous women's rights defender Reyna receives Silver Aurora Medal",
+            "d": "Reyna, a defender of Indigenous women's rights in Hidalgo, Mexico, has been awarded the 2026 Silver Aurora Medal for her work supporting women in Indigenous communities.",
+            "body": [
+              "Reyna has been honoured with the Silver Aurora Medal for defending the rights of Indigenous women in Hidalgo. She works directly in communities, helping women access legal information, education, health services, and protection from violence.",
+              "Indigenous women in Mexico face compounded discrimination due to ethnicity, gender, and geographic isolation. Community defenders like Reyna bridge the gap between state services and those most in need. Her recognition highlights the importance of grassroots leadership in advancing gender equality."
+            ]
+          },
+          "img": "assets/img/women-power.png",
+          "src": "El Sol de México",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZU4yM3ByajdOWGNCRjA3cUIyVW41WFJLelctQTdHdl9lWEtSS25MWVN5RjBfZ19pWUFheXJPcm1VQ2RmZ1h3dnhJVGZFMm53Q1dEb3BxbFRJT1VLTEY3ZVBBU2hBR2Nia0d2cXRnMGd1MHdEYk4taTBXWUl5cnFPOG13aTJ0VVNRTHBMcEFHR0Zrd2Nia1VleGNOeGtWa1RfdjU5cjhMeWlnRExBVzhyWmhvTFdXb2I1a25FVHBFaHZJWHBKLV80OGQ2WkhtdkcyQlpzeFlJRUtyMkxMZUhUQ2Y2Y1dRMDg?oc=5",
+          "region": "拉美"
+        }
+      ]
+    },
+    {
+      "cat": "体育",
+      "en_cat": "Sports",
+      "items": [
+        {
+          "id": "014-12",
+          "t": "新西兰TVNZ获女足世界杯独家转播权",
+          "d": "新西兰电视台TVNZ获得国际足联女足世界杯在新西兰的独家转播权。这一协议将提升女子足球的可见度和商业价值，为女足运动发展提供更广泛的观众基础，也体现主流媒体对女子体育的投入增加。",
+          "body": [
+            "新西兰国有电视台TVNZ宣布获得国际足联女子世界杯在新西兰的独家转播权。该协议意味着新西兰观众将能免费观看女足世界杯赛事，包括本国球队的比赛。TVNZ表示，这一合作旨在让更多人关注女子足球，并支持女运动员。",
+            "女子足球近年来在全球获得快速发展，上届女足世界杯创下收视纪录，商业赞助也随之增长。但相较男子足球，女足赛事的转播覆盖和版权价值仍差距显著。新西兰作为女足传统强队之一，曾多次参加世界杯，此次转播权落在公共电视台，有助于扩大观众群。",
+            "这一转播协议的意义在于它不仅是商业交易，更是对女子体育价值的公共承认。当女足比赛能够在免费频道播出，年轻女孩更容易看到榜样，从而参与运动。它也反映出媒体在推动性别平等中的责任：不只在特殊年份关注女足，而是持续提供平台。"
+          ],
+          "why": "公共电视台拿下女足世界杯转播权，意味着女足不再只是付费频道的小众内容。",
+          "en": {
+            "t": "TVNZ secures exclusive rights to FIFA Women's World Cup",
+            "d": "New Zealand's TVNZ has won exclusive broadcast rights for the FIFA Women's World Cup, boosting visibility for women's football in the country.",
+            "body": [
+              "TVNZ has acquired exclusive rights to broadcast the FIFA Women's World Cup in New Zealand. The deal will make matches available to a wide audience on free-to-air television, increasing exposure for the women's game.",
+              "Women's football has seen record viewership and commercial growth, but still lags behind men's football in media coverage. Public broadcasters can play a key role in normalizing women's sports and inspiring the next generation of female athletes."
+            ]
+          },
+          "img": "assets/img/women-power.png",
+          "src": "1News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUozSVJZaEM0RFBlTnE1ajBRXzc4V2lqdmNfU0REQ1NZSktqUFd6dDlTU2VfMDZ5OGZTdXhzWWpCQ3NsakhjMnByMlJoZ0lGdkMtQTk5YVJNRkx0Z2lzdWg1Y3lScHNXV0Z1UnVKRTdNSTNZY0pXenFnbGR5MFI0Q05mMXNtajIxMG5aSQ?oc=5",
+          "region": "大洋洲"
+        }
+      ]
+    }
+  ]
+},
   {
     "id": "013",
     "date": "2026-12-04",

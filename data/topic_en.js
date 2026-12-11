@@ -27,5 +27,9 @@ window.TOPIC_EN = {
   "013-4": {
     "t": "BBC: Taliban has not banned women's names, but women are still erased in public life",
     "d": "BBC reports that the Taliban has not officially banned the use of women's names, but a series of restrictions is erasing women from public life."
+  },
+  "014-9": {
+    "t": "Afghan Women's Rights Continue to Face Systematic Violations",
+    "d": "UN official Rabab Fatima said Afghan women's rights and demands continue to be systematically violated. Under Taliban rule, women are gradually excluded from education, work and public life, and the international community faces difficulties in responding effectively."
   }
 };

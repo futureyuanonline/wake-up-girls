@@ -1,6 +1,6 @@
 /* 阿富汗女性 · 持续追踪（由 tools/build_topic.py 生成，勿手改） */
 window.TOPIC_AFGHAN = {
-  "generated": "2026-12-05",
+  "generated": "2026-12-11",
   "keywords": [
     "阿富汗",
     "Afghan",
@@ -11,8 +11,19 @@ window.TOPIC_AFGHAN = {
     "哈扎拉",
     "Hazara"
   ],
-  "count": 6,
+  "count": 7,
   "items": [
+    {
+      "issue": "014",
+      "period": "2026.12.07 – 2026.12.13",
+      "cat": "国际",
+      "region": "南亚",
+      "title": "阿富汗妇女权利持续遭系统性侵犯",
+      "desc": "联合国官员拉巴布·法蒂玛指出，阿富汗妇女的权利和诉求继续遭到系统性侵犯。在塔利班统治下，女性被逐步排除在教育、工作和公共生活之外，国际社会面临如何有效回应的困境。",
+      "src": "8AM Media",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEZPM0xPTl8tbGJkSHRzZzNYVkJFTm1PSWdjbUp4blNIcndUdWpId2NkV0VXcTFfMWM3MWdERGVFbVpVQVRCWExYSllKbGVudkJTcXBXb3lGUHlSNVdIMC01WWlNS2tjRHdSMUdZNlNybVUzOV9DOElfbFFKN2NoUl9zNTdoREp0dXFCYVVZN21IZGlnSUtUWW0tYW0xNjFLbDZmMXFzMmRQd0Q5VkE?oc=5",
+      "itemId": "014-9"
+    },
     {
       "issue": "013",
       "period": "2026.11.30 – 2026.12.06",
