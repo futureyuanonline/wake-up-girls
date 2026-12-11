@@ -53,6 +53,14 @@ for (const f of FILES) {
   else missing.push(f)
 }
 
+// 生成繁体数据（data/ventures.hant.js），保证每次构建都是最新
+try {
+  const { execFileSync } = await import('node:child_process')
+  execFileSync(process.execPath, [path.join(ROOT, 'tools', 'build_ventures_hant.mjs')], { stdio: 'inherit' })
+} catch (e) {
+  console.warn('[warn] 生成 ventures 繁体数据失败：' + e.message)
+}
+
 const excluded = []
 for (const d of DIRS) {
   const src = path.join(ROOT, d)
