@@ -74,6 +74,14 @@
     <section class="block">
       <div id="issue"><p class="muted">…</p></div>
     </section>
+
+    <!-- 本周女性创业机会（随周报同步；数据来自 data/ventures.js） -->
+    <section class="block" id="ivSection" style="padding-top:0;">
+      <div class="sec-label reveal"><span id="ivLabel">全球女性创业机会 · 每周五更新</span></div>
+      <h2 class="iv-title" id="ivTitle">本周可关注的机会</h2>
+      <div class="iv-list" id="issueVentures"></div>
+      <p class="iv-more"><a href="ventures.html" id="ivMore">查看全部机会 →</a></p>
+    </section>
   </main>
 
   <footer class="site">
@@ -123,6 +131,59 @@
   <script src="data/posters.js"></script>
   <script src="data/covers.js"></script>
   <script src="data/initials.js"></script>
+  <script src="data/ventures.js"></script>
+  <script src="data/ventures.hant.js"></script>
+  <script>
+    (function () {
+      function curLang() { try { return localStorage.getItem('wug-lang') || 'zh-CN'; } catch (e) { return 'zh-CN'; } }
+      function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+      var T = {
+        'zh-CN': { label: '全球女性创业机会 · 每周五更新', title: '本周可关注的机会', more: '查看全部机会 →', suits: '适合', new: '本周新增' },
+        'zh-Hant': { label: '全球女性創業機會 · 每週五更新', title: '本週可關注的機會', more: '查看全部機會 →', suits: '適合', new: '本週新增' },
+        'en': { label: 'Global Opportunities for Women Founders · Weekly', title: 'Worth checking out this week', more: 'See all opportunities →', suits: 'For', new: 'New this week' }
+      };
+      function itemFor(v, lang) {
+        if (lang === 'zh-Hant') {
+          var h = (window.VENTURES_HANT || []).filter(function (x) { return x.id === v.id; })[0];
+          return h ? Object.assign({}, v, h) : v;
+        }
+        if (lang === 'en') return Object.assign({}, v, v.en || {});
+        return v;
+      }
+      function pick() {
+        var all = (window.VENTURES || []).slice();
+        var rank = { open: 0, upcoming: 1, rolling: 2, closed: 3 };
+        return all.sort(function (a, b) {
+          if (!!b.isNew - !!a.isNew) return (!!b.isNew ? 1 : 0) - (!!a.isNew ? 1 : 0);
+          return (rank[a.status] == null ? 9 : rank[a.status]) - (rank[b.status] == null ? 9 : rank[b.status]);
+        }).slice(0, 3);
+      }
+      function render() {
+        var lang = curLang();
+        var t = T[lang] || T['zh-CN'];
+        var el = document.getElementById('issueVentures');
+        if (!el) return;
+        var items = pick();
+        document.getElementById('ivLabel').textContent = t.label;
+        document.getElementById('ivTitle').textContent = t.title;
+        document.getElementById('ivMore').textContent = t.more;
+        if (!items.length) { el.innerHTML = ''; return; }
+        el.innerHTML = items.map(function (v0) {
+          var v = itemFor(v0, lang);
+          return '<article class="iv-item">' +
+            '<div class="iv-top"><h3><a href="' + esc(v0.url) + '" target="_blank" rel="noopener">' + esc(v.name) + '</a></h3>' +
+            (v0.isNew ? '<span class="iv-badge">' + esc(t.new) + '</span>' : '') + '</div>' +
+            '<p class="iv-for">' + esc(t.suits) + '：' + esc(v.forWhom) + '</p>' +
+            '<p class="iv-note">' + esc(v.note) + '</p>' +
+            '</article>';
+        }).join('');
+      }
+      document.addEventListener('click', function (e) {
+        if (e.target.closest('#langSwitch button')) setTimeout(render, 0);
+      });
+      render();
+    })();
+  </script>
   <script src="assets/js/app.js?v=picks1"></script>
 </body>
 </html>

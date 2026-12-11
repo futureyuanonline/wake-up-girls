@@ -1223,3 +1223,23 @@ nav.menu a { margin-left: 14px; letter-spacing: 0; }
 @media (max-width: 1280px) {
   nav.menu a { margin-left: 11px; font-size: 13.5px; }
 }
+
+/* 周报页内嵌「本周女性创业机会」（2026-12-11） */
+.iv-title { font-family: var(--serif); font-size: 26px; margin: 6px 0 16px; color: var(--ink); }
+.iv-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.iv-item { border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+.iv-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.iv-top h3 { font-family: var(--serif); font-size: 16px; line-height: 1.4; margin: 0; }
+.iv-top h3 a { color: var(--ink); text-decoration: none; }
+.iv-top h3 a:hover { text-decoration: underline; }
+.iv-badge { flex: none; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--gold); color: var(--ink); white-space: nowrap; }
+.iv-for { font-size: 12.5px; color: var(--ink-2); line-height: 1.7; margin: 0; }
+.iv-note { font-size: 12px; color: var(--ink-3); line-height: 1.7; margin: 0; }
+.iv-more { margin-top: 14px; font-size: 13px; font-weight: 600; }
+.iv-more a { color: var(--brick); text-decoration: none; }
+.iv-more a:hover { text-decoration: underline; }
+@media (max-width: 900px) { .iv-list { grid-template-columns: 1fr; } }
+
+/* 英文导航较长：隐藏品牌副标并压缩间距，避免折行（2026-12-11） */
+html[lang="en"] .brand .tag { display: none; }
+html[lang="en"] nav.menu a { margin-left: 12px; }

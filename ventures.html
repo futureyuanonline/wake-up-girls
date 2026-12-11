@@ -28,7 +28,6 @@
   <meta name="twitter:image" content="https://yuanxiuzhong.com/assets/img/og-cover.jpg" />
   <link rel="stylesheet" href="assets/css/style.css?v=topic1" />
   <style>
-    /* 全球女性创业机会页（原型） */
     .v-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .v-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; transition: box-shadow .2s, transform .2s; }
     .v-card:hover { box-shadow: 0 10px 30px rgba(16,35,62,.08); transform: translateY(-2px); }
@@ -36,14 +35,14 @@
     .v-name { font-family: var(--serif); font-size: 21px; font-weight: 700; line-height: 1.35; margin: 0; color: var(--ink); }
     .v-name a { color: inherit; text-decoration: none; }
     .v-name a:hover { text-decoration: underline; }
+    .v-badges { display: flex; gap: 6px; flex: none; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
     .v-badge { flex: none; font-size: 11px; font-weight: 700; letter-spacing: .5px; padding: 3px 9px; border-radius: 99px; border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
     .v-badge.open { background: #e7f6ec; border-color: #bfe5cb; color: #1a7f37; }
     .v-badge.rolling { background: #eef2f7; border-color: #d5dfeb; color: #334b6b; }
     .v-badge.upcoming { background: #fff3e0; border-color: #f3d9ae; color: #9a5b00; }
     .v-badge.closed { background: #f2f2f2; border-color: #ddd; color: #777; }
     .v-badge.new { background: var(--gold); border-color: var(--gold); color: var(--ink); }
-    .v-badges { display: flex; gap: 6px; flex: none; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
-    .v-meta { font-size: 12.5px; color: var(--ink-3); line-height: 1.8; }
+    .v-meta { font-size: 12.5px; color: var(--ink-3); line-height: 1.8; margin: 0; }
     .v-meta b { color: var(--ink-2); font-weight: 600; }
     .v-note { font-size: 13px; color: var(--ink-3); line-height: 1.85; border-left: 3px solid var(--gold); padding-left: 12px; margin: 0; }
     .v-link { margin-top: auto; font-size: 13px; font-weight: 600; color: var(--brick); text-decoration: none; }
@@ -53,9 +52,7 @@
     .v-chip.on { background: var(--ink); color: #fff; border-color: var(--ink); }
     .v-count { font-size: 12.5px; color: var(--ink-3); margin: 4px 0 16px; }
     .v-empty { color: var(--ink-3); font-size: 14px; padding: 30px 0; }
-    @media (max-width: 820px) {
-      .v-grid { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 820px) { .v-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body data-page="ventures">
@@ -91,25 +88,25 @@
 
   <main class="wrap">
     <section class="block">
-      <div class="sec-label reveal"><span>Opportunities · 每周五随周报更新</span></div>
-      <h1 class="about-title" style="font-size:38px;">全球女性创业机会</h1>
-      <p class="about-lead">每周五随周报更新：全球女性创业的资助、奖项、加速器与政府计划。只收录能链回官方页面的机会，标注截止状态、适合谁，以及一句编辑提醒。</p>
+      <div class="sec-label reveal"><span id="vLabel">Opportunities · 每周五随周报更新</span></div>
+      <h1 class="about-title" style="font-size:38px;" id="vTitle">全球女性创业机会</h1>
+      <p class="about-lead" id="vIntro">每周五随周报更新：全球女性创业的资助、奖项、加速器与政府计划。只收录能链回官方页面的机会，标注截止状态、适合谁，以及一句编辑提醒。</p>
       <div class="v-filters" id="vFilters">
-        <button class="v-chip on" data-f="all">全部</button>
-        <button class="v-chip" data-f="open">可申请</button>
-        <button class="v-chip" data-f="rolling">长期/滚动</button>
-        <button class="v-chip" data-f="upcoming">待公布</button>
-        <button class="v-chip" data-f="赛事/奖项">赛事/奖项</button>
-        <button class="v-chip" data-f="基金/资助">基金/资助</button>
-        <button class="v-chip" data-f="加速器/孵化">加速器/孵化</button>
-        <button class="v-chip" data-f="政府计划">政府计划</button>
-        <button class="v-chip" data-f="平台/资源">平台/资源</button>
+        <button class="v-chip on" data-f="all" data-i18n-label="all">全部</button>
+        <button class="v-chip" data-f="open" data-i18n-label="open">可申请</button>
+        <button class="v-chip" data-f="rolling" data-i18n-label="rolling">长期/滚动</button>
+        <button class="v-chip" data-f="upcoming" data-i18n-label="upcoming">待公布</button>
+        <button class="v-chip" data-f="赛事/奖项" data-i18n-label="award">赛事/奖项</button>
+        <button class="v-chip" data-f="基金/资助" data-i18n-label="fund">基金/资助</button>
+        <button class="v-chip" data-f="加速器/孵化" data-i18n-label="accelerator">加速器/孵化</button>
+        <button class="v-chip" data-f="政府计划" data-i18n-label="gov">政府计划</button>
+        <button class="v-chip" data-f="平台/资源" data-i18n-label="platform">平台/资源</button>
       </div>
       <div class="v-count" id="vCount"></div>
     </section>
     <section class="block" style="padding-top:0;">
       <div class="v-grid" id="ventureList"><p class="muted">…</p></div>
-      <p class="v-note" style="margin-top:26px;">所有信息以官网为准。发现过期、错误或更好的机会，欢迎邮件 futureyuan39@gmail.com 勘误或推荐。</p>
+      <p class="v-note" style="margin-top:26px;" id="vFooterNote">所有信息以官网为准。发现过期、错误或更好的机会，欢迎邮件 futureyuan39@gmail.com 勘误或推荐。</p>
     </section>
   </main>
 
@@ -124,7 +121,8 @@
           <div class="f-label" data-i18n="footer.col1">栏目</div>
           <a href="index.html" data-i18n="nav.latest">最新</a>
           <a href="archive.html" data-i18n="nav.archive">往期</a>
-          <a href="ventures.html">全球女性创业机会</a>
+          <a href="works.html" data-i18n="nav.works">作品检索</a>
+          <a href="ventures.html" data-i18n="nav.ventures">全球女性创业机会</a>
         </div>
         <div class="f-col">
           <div class="f-label" data-i18n="footer.col2">关于</div>
@@ -146,42 +144,119 @@
   </footer>
 
   <script src="data/ventures.js"></script>
+  <script src="data/ventures.hant.js"></script>
   <script>
     (function () {
-      var STATUS = { open: '可申请', rolling: '长期开放', upcoming: '待公布', closed: '已截止' };
-      var list = document.getElementById('ventureList');
-      var count = document.getElementById('vCount');
-      var filter = 'all';
+      var LANG_KEY = 'wug-lang';
+      function curLang() { try { return localStorage.getItem(LANG_KEY) || 'zh-CN'; } catch (e) { return 'zh-CN'; } }
       function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-      function matches(v) {
-        if (filter === 'all') return true;
-        if (filter === 'open' || filter === 'rolling' || filter === 'upcoming' || filter === 'closed') return v.status === filter;
-        return v.type === filter;
+
+      var UI = {
+        'zh-CN': {
+          label: 'Opportunities · 每周五随周报更新', title: '全球女性创业机会',
+          intro: '每周五随周报更新：全球女性创业的资助、奖项、加速器与政府计划。只收录能链回官方页面的机会，标注截止状态、适合谁，以及一句编辑提醒。',
+          all: '全部', open: '可申请', rolling: '长期/滚动', upcoming: '待公布', closed: '已截止',
+          award: '赛事/奖项', fund: '基金/资助', accelerator: '加速器/孵化', gov: '政府计划', platform: '平台/资源',
+          count: function (a, b) { return '共 ' + a + ' 条机会，当前显示 ' + b + ' 条'; },
+          countZero: '没有符合条件的条目。', isNew: '本周新增',
+          type: '类型', region: '地区', language: '语言', deadline: '截止', forWhom: '适合谁', amount: '提供什么',
+          view: '查看官方页面 →',
+          note: '所有信息以官网为准。发现过期、错误或更好的机会，欢迎邮件 futureyuan39@gmail.com 勘误或推荐。',
+          dRolling: '长期开放 / 滚动', dUpcoming: '下一轮待公布', dClosed: '已截止',
+          dDate: function (d) { return '截止 ' + d; }, regions: {}
+        },
+        'zh-Hant': {
+          label: 'Opportunities · 每週五隨週報更新', title: '全球女性創業機會',
+          intro: '每週五隨週報更新：全球女性創業的資助、獎項、加速器與政府計畫。只收錄能鏈回官方頁面的機會，標註截止狀態、適合誰，以及一句編輯提醒。',
+          all: '全部', open: '可申請', rolling: '長期/滾動', upcoming: '待公布', closed: '已截止',
+          award: '賽事/獎項', fund: '基金/資助', accelerator: '加速器/孵化', gov: '政府計畫', platform: '平臺/資源',
+          count: function (a, b) { return '共 ' + a + ' 條機會，目前顯示 ' + b + ' 條'; },
+          countZero: '沒有符合條件的條目。', isNew: '本週新增',
+          type: '類型', region: '地區', language: '語言', deadline: '截止', forWhom: '適合誰', amount: '提供什麼',
+          view: '查看官方頁面 →',
+          note: '所有資訊以官網為準。發現過期、錯誤或更好的機會，歡迎郵件 futureyuan39@gmail.com 勘誤或推薦。',
+          dRolling: '長期開放 / 滾動', dUpcoming: '下一輪待公布', dClosed: '已截止',
+          dDate: function (d) { return '截止 ' + d; }, regions: {}
+        },
+        'en': {
+          label: 'Opportunities · Updated weekly with the newsletter', title: 'Global Opportunities for Women Founders',
+          intro: 'Updated every Friday with the weekly issue: grants, awards, accelerators and government programmes for women founders worldwide. Every entry links to the official page, with status, who it suits, and one editor note.',
+          all: 'All', open: 'Open', rolling: 'Rolling', upcoming: 'Upcoming', closed: 'Closed',
+          award: 'Awards', fund: 'Funds & grants', accelerator: 'Accelerators', gov: 'Government', platform: 'Platforms',
+          count: function (a, b) { return a + ' opportunities in total, showing ' + b; },
+          countZero: 'No opportunities match this filter.', isNew: 'New this week',
+          type: 'Type', region: 'Region', language: 'Language', deadline: 'Deadline', forWhom: 'Who it suits', amount: 'What you get',
+          view: 'Visit official page →',
+          note: 'All information is subject to the official sites. Spotted an outdated link or a better opportunity? Email futureyuan39@gmail.com.',
+          dRolling: 'Rolling / always open', dUpcoming: 'Next round TBA', dClosed: 'Closed',
+          dDate: function (d) { return 'Closes ' + d; },
+          regions: { '全球': 'Global', '线上': 'Online', '香港': 'Hong Kong', '台湾': 'Taiwan', '澳门': 'Macau', '大陆': 'Mainland China' }
+        }
+      };
+
+      var STATUS_CLASS = { open: 'open', rolling: 'rolling', upcoming: 'upcoming', closed: 'closed' };
+      var TYPE_KEY = { '赛事/奖项': 'award', '基金/资助': 'fund', '加速器/孵化': 'accelerator', '政府计划': 'gov', '平台/资源': 'platform' };
+
+      function itemFor(v, lang) {
+        if (lang === 'zh-Hant') {
+          var h = (window.VENTURES_HANT || []).filter(function (x) { return x.id === v.id; })[0];
+          return h ? Object.assign({}, v, h) : v;
+        }
+        if (lang === 'en') return Object.assign({}, v, v.en || {});
+        return v;
       }
-      function deadlineText(v) {
-        if (v.deadline) return '截止 ' + v.deadline;
-        return v.status === 'rolling' ? '长期开放 / 滚动' : (v.status === 'upcoming' ? '下一轮待公布' : '已截止');
+
+      var filter = 'all';
+      var listEl = document.getElementById('ventureList');
+      var countEl = document.getElementById('vCount');
+
+      function deadlineText(v, ui) {
+        if (v.deadline) return ui.dDate(v.deadline);
+        if (v.status === 'rolling') return ui.dRolling;
+        if (v.status === 'upcoming') return ui.dUpcoming;
+        return ui.dClosed;
       }
+
       function render() {
-        var rows = (window.VENTURES || []).filter(matches);
-        count.textContent = '共 ' + (window.VENTURES || []).length + ' 条机会，当前显示 ' + rows.length + ' 条';
-        if (!rows.length) { list.innerHTML = '<p class="v-empty">没有符合条件的条目。</p>'; return; }
-        list.innerHTML = rows.map(function (v) {
+        var lang = curLang();
+        var ui = UI[lang] || UI['zh-CN'];
+        document.getElementById('vLabel').textContent = ui.label;
+        document.getElementById('vTitle').textContent = ui.title;
+        document.getElementById('vIntro').textContent = ui.intro;
+        document.getElementById('vFooterNote').textContent = ui.note;
+        document.querySelectorAll('.v-chip').forEach(function (b) {
+          var k = b.getAttribute('data-i18n-label');
+          if (k && ui[k]) b.textContent = ui[k];
+        });
+
+        var all = (window.VENTURES || []);
+        var rows = all.filter(function (v) {
+          if (filter === 'all') return true;
+          if (['open', 'rolling', 'upcoming', 'closed'].indexOf(filter) >= 0) return v.status === filter;
+          return v.type === filter;
+        });
+        countEl.textContent = rows.length ? ui.count(all.length, rows.length) : ui.countZero;
+
+        listEl.innerHTML = rows.map(function (v0) {
+          var v = itemFor(v0, lang);
+          var typeLabel = TYPE_KEY[v0.type] && ui[TYPE_KEY[v0.type]] ? ui[TYPE_KEY[v0.type]] : v.type;
+          var regions = (v.region || []).map(function (r) { return (ui.regions && ui.regions[r]) || r; }).join(' / ');
           return '<article class="v-card">' +
-            '<div class="v-head"><h2 class="v-name"><a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.name) + '</a></h2>' +
+            '<div class="v-head"><h2 class="v-name"><a href="' + esc(v0.url) + '" target="_blank" rel="noopener">' + esc(v.name) + '</a></h2>' +
             '<div class="v-badges">' +
-              '<span class="v-badge ' + esc(v.status) + '">' + esc(STATUS[v.status] || v.status) + '</span>' +
-              (v.isNew ? '<span class="v-badge new">本周新增</span>' : '') +
+              '<span class="v-badge ' + esc(STATUS_CLASS[v0.status] || v0.status) + '">' + esc(ui[v0.status] || v0.status) + '</span>' +
+              (v0.isNew ? '<span class="v-badge new">' + esc(ui.isNew) + '</span>' : '') +
             '</div></div>' +
-            '<p class="v-meta"><b>类型</b> ' + esc(v.type) + ' ｜ <b>地区</b> ' + esc((v.region || []).join(' / ')) + ' ｜ <b>语言</b> ' + esc(v.language) + '</p>' +
-            '<p class="v-meta"><b>截止</b> ' + esc(deadlineText(v)) + '</p>' +
-            '<p class="v-meta"><b>适合谁</b> ' + esc(v.forWhom) + '</p>' +
-            '<p class="v-meta"><b>提供什么</b> ' + esc(v.amount) + '</p>' +
+            '<p class="v-meta"><b>' + esc(ui.type) + '</b> ' + esc(typeLabel) + ' ｜ <b>' + esc(ui.region) + '</b> ' + esc(regions) + ' ｜ <b>' + esc(ui.language) + '</b> ' + esc(v.language) + '</p>' +
+            '<p class="v-meta"><b>' + esc(ui.deadline) + '</b> ' + esc(deadlineText(v0, ui)) + '</p>' +
+            '<p class="v-meta"><b>' + esc(ui.forWhom) + '</b> ' + esc(v.forWhom) + '</p>' +
+            '<p class="v-meta"><b>' + esc(ui.amount) + '</b> ' + esc(v.amount) + '</p>' +
             '<p class="v-note">' + esc(v.note) + '</p>' +
-            '<a class="v-link" href="' + esc(v.url) + '" target="_blank" rel="noopener">查看官方页面 →</a>' +
+            '<a class="v-link" href="' + esc(v0.url) + '" target="_blank" rel="noopener">' + esc(ui.view) + '</a>' +
             '</article>';
         }).join('');
       }
+
       document.getElementById('vFilters').addEventListener('click', function (e) {
         var btn = e.target.closest('.v-chip');
         if (!btn) return;
@@ -189,6 +264,11 @@
         filter = btn.getAttribute('data-f');
         render();
       });
+
+      document.addEventListener('click', function (e) {
+        if (e.target.closest('#langSwitch button')) setTimeout(render, 0);
+      });
+
       render();
     })();
   </script>

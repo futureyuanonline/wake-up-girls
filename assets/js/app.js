@@ -377,7 +377,7 @@ var UI = {
     'nav.about': 'About', 'nav.subscribe': 'Subscribe', 'nav.submit': 'Submit', 'nav.shop': 'Shop',
     'nav.topic': 'Special', 'home.topicCta': 'Tracking · Afghan Women →',
     'nav.columns': 'Columns',
-      'nav.ventures': 'Opportunities for Women Founders',
+      'nav.ventures': 'Opportunities',
     'col.label': 'Columns · browse by issue',
     'col.title': 'Five columns',
     'col.intro': 'Weekly news and library works gathered by issue. Updated each week, accumulating over time.',
