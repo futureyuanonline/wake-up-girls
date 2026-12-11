@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F4F1EB" />
+  <meta name="format-detection" content="telephone=no" />
+  <title data-zh="全球女性创业机会 | Wake Up Girls" data-en="Global Opportunities for Women Founders | Wake Up Girls" data-hant="全球女性創業機會 | Wake Up Girls">全球女性创业机会 | Wake Up Girls</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg" />
+  <link rel="apple-touch-icon" href="assets/img/logo-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800;900&family=Noto+Serif+SC:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="canonical" href="https://yuanxiuzhong.com/ventures.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Wake Up Girls 全球女性议题周报" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="https://yuanxiuzhong.com/ventures.html" />
+  <meta property="og:title" content="全球女性创业机会 | Wake Up Girls" />
+  <meta property="og:description" content="每周五随周报更新：全球女性创业的资助、奖项、加速器与政府计划。" />
+  <meta property="og:image" content="https://yuanxiuzhong.com/assets/img/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Wake Up Girls 全球女性议题周报 · 她们活成了别人没写过的样子" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="全球女性创业机会 | Wake Up Girls" />
+  <meta name="twitter:description" content="每周五随周报更新：全球女性创业的资助、奖项、加速器与政府计划。" />
+  <meta name="twitter:image" content="https://yuanxiuzhong.com/assets/img/og-cover.jpg" />
+  <link rel="stylesheet" href="assets/css/style.css?v=topic1" />
+  <style>
+    /* 全球女性创业机会页（原型） */
+    .v-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .v-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; transition: box-shadow .2s, transform .2s; }
+    .v-card:hover { box-shadow: 0 10px 30px rgba(16,35,62,.08); transform: translateY(-2px); }
+    .v-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .v-name { font-family: var(--serif); font-size: 21px; font-weight: 700; line-height: 1.35; margin: 0; color: var(--ink); }
+    .v-name a { color: inherit; text-decoration: none; }
+    .v-name a:hover { text-decoration: underline; }
+    .v-badge { flex: none; font-size: 11px; font-weight: 700; letter-spacing: .5px; padding: 3px 9px; border-radius: 99px; border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
+    .v-badge.open { background: #e7f6ec; border-color: #bfe5cb; color: #1a7f37; }
+    .v-badge.rolling { background: #eef2f7; border-color: #d5dfeb; color: #334b6b; }
+    .v-badge.upcoming { background: #fff3e0; border-color: #f3d9ae; color: #9a5b00; }
+    .v-badge.closed { background: #f2f2f2; border-color: #ddd; color: #777; }
+    .v-badge.new { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+    .v-badges { display: flex; gap: 6px; flex: none; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+    .v-meta { font-size: 12.5px; color: var(--ink-3); line-height: 1.8; }
+    .v-meta b { color: var(--ink-2); font-weight: 600; }
+    .v-note { font-size: 13px; color: var(--ink-3); line-height: 1.85; border-left: 3px solid var(--gold); padding-left: 12px; margin: 0; }
+    .v-link { margin-top: auto; font-size: 13px; font-weight: 600; color: var(--brick); text-decoration: none; }
+    .v-link:hover { text-decoration: underline; }
+    .v-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
+    .v-chip { background: transparent; border: 1px solid var(--line); border-radius: 99px; padding: 6px 14px; font-size: 12.5px; color: var(--ink-2); cursor: pointer; }
+    .v-chip.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .v-count { font-size: 12.5px; color: var(--ink-3); margin: 4px 0 16px; }
+    .v-empty { color: var(--ink-3); font-size: 14px; padding: 30px 0; }
+    @media (max-width: 820px) {
+      .v-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body data-page="ventures">
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="logo">Wake Up <em>Girls</em></span>
+        <span class="tag" data-i18n="brand.tag">全球女性议题周报</span>
+      </a>
+      <div class="nav-right">
+        <button class="nav-burger" id="navBurger" aria-label="菜单"><span></span><span></span><span></span></button>
+        <nav class="menu" id="navMenu">
+          <a data-nav="home" href="index.html" data-i18n="nav.latest">最新</a>
+          <a data-nav="archive" href="archive.html" data-i18n="nav.archive">往期</a>
+          <a data-nav="works" href="works.html" data-i18n="nav.works">作品检索</a>
+          <a data-nav="columns" href="columns.html" data-i18n="nav.columns">专栏</a>
+          <a data-nav="ventures" href="ventures.html" data-i18n="nav.ventures">全球女性创业机会</a>
+          <a data-nav="shop" href="shop.html" data-i18n="nav.shop">好物</a>
+          <a data-nav="about" href="about.html" data-i18n="nav.about">关于</a>
+          <a data-nav="submit" href="submit.html" data-i18n="nav.submit">投稿</a>
+          <a class="menu-hot" data-i18n="nav.topic" data-nav="topic" href="afghan-women">专题</a>
+          <a class="menu-cta" data-nav="subscribe" href="subscribe.html" data-i18n="nav.cta">订阅周刊</a>
+        </nav>
+        <div class="lang-switch" id="langSwitch">
+          <button data-lang="en">EN</button>
+          <button data-lang="zh-CN">简</button>
+          <button data-lang="zh-Hant">繁</button>
+        </div>
+        <a class="nav-cta" href="subscribe.html" data-i18n="nav.cta">订阅周刊</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="block">
+      <div class="sec-label reveal"><span>Opportunities · 每周五随周报更新</span></div>
+      <h1 class="about-title" style="font-size:38px;">全球女性创业机会</h1>
+      <p class="about-lead">每周五随周报更新：全球女性创业的资助、奖项、加速器与政府计划。只收录能链回官方页面的机会，标注截止状态、适合谁，以及一句编辑提醒。</p>
+      <div class="v-filters" id="vFilters">
+        <button class="v-chip on" data-f="all">全部</button>
+        <button class="v-chip" data-f="open">可申请</button>
+        <button class="v-chip" data-f="rolling">长期/滚动</button>
+        <button class="v-chip" data-f="upcoming">待公布</button>
+        <button class="v-chip" data-f="赛事/奖项">赛事/奖项</button>
+        <button class="v-chip" data-f="基金/资助">基金/资助</button>
+        <button class="v-chip" data-f="加速器/孵化">加速器/孵化</button>
+        <button class="v-chip" data-f="政府计划">政府计划</button>
+        <button class="v-chip" data-f="平台/资源">平台/资源</button>
+      </div>
+      <div class="v-count" id="vCount"></div>
+    </section>
+    <section class="block" style="padding-top:0;">
+      <div class="v-grid" id="ventureList"><p class="muted">…</p></div>
+      <p class="v-note" style="margin-top:26px;">所有信息以官网为准。发现过期、错误或更好的机会，欢迎邮件 futureyuan39@gmail.com 勘误或推荐。</p>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="f-grid">
+        <div>
+          <div class="f-logo">Wake Up <em>Girls</em></div>
+          <p class="f-tag" data-i18n="footer.tagline">全球女性议题周报 · 每周五更新</p>
+        </div>
+        <div class="f-col">
+          <div class="f-label" data-i18n="footer.col1">栏目</div>
+          <a href="index.html" data-i18n="nav.latest">最新</a>
+          <a href="archive.html" data-i18n="nav.archive">往期</a>
+          <a href="ventures.html">全球女性创业机会</a>
+        </div>
+        <div class="f-col">
+          <div class="f-label" data-i18n="footer.col2">关于</div>
+          <a href="about.html" data-i18n="nav.about">关于</a>
+          <a href="subscribe.html" data-i18n="nav.subscribe">订阅</a>
+          <a href="submit.html" data-i18n="nav.submit">投稿</a>
+        </div>
+        <div class="f-col">
+          <div class="f-label" data-i18n="footer.col3">使命</div>
+          <p class="f-mission"><span data-i18n="footer.mission1">她们活成了别人没写过的样子。</span><br /><span data-i18n="footer.mission2">记录女性正在经历的世界，也记录女性正在创造的世界。</span></p>
+          <p class="f-contact" data-i18n="footer.contact">联系：futureyuan39@gmail.com</p>
+        </div>
+      </div>
+      <div class="f-bottom">
+        <span data-i18n="footer.copyright">© 2026 Wake Up Girls</span>
+        <span data-i18n="footer.note">内容仅供参考 · 欢迎勘误与投稿</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/ventures.js"></script>
+  <script>
+    (function () {
+      var STATUS = { open: '可申请', rolling: '长期开放', upcoming: '待公布', closed: '已截止' };
+      var list = document.getElementById('ventureList');
+      var count = document.getElementById('vCount');
+      var filter = 'all';
+      function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+      function matches(v) {
+        if (filter === 'all') return true;
+        if (filter === 'open' || filter === 'rolling' || filter === 'upcoming' || filter === 'closed') return v.status === filter;
+        return v.type === filter;
+      }
+      function deadlineText(v) {
+        if (v.deadline) return '截止 ' + v.deadline;
+        return v.status === 'rolling' ? '长期开放 / 滚动' : (v.status === 'upcoming' ? '下一轮待公布' : '已截止');
+      }
+      function render() {
+        var rows = (window.VENTURES || []).filter(matches);
+        count.textContent = '共 ' + (window.VENTURES || []).length + ' 条机会，当前显示 ' + rows.length + ' 条';
+        if (!rows.length) { list.innerHTML = '<p class="v-empty">没有符合条件的条目。</p>'; return; }
+        list.innerHTML = rows.map(function (v) {
+          return '<article class="v-card">' +
+            '<div class="v-head"><h2 class="v-name"><a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.name) + '</a></h2>' +
+            '<div class="v-badges">' +
+              '<span class="v-badge ' + esc(v.status) + '">' + esc(STATUS[v.status] || v.status) + '</span>' +
+              (v.isNew ? '<span class="v-badge new">本周新增</span>' : '') +
+            '</div></div>' +
+            '<p class="v-meta"><b>类型</b> ' + esc(v.type) + ' ｜ <b>地区</b> ' + esc((v.region || []).join(' / ')) + ' ｜ <b>语言</b> ' + esc(v.language) + '</p>' +
+            '<p class="v-meta"><b>截止</b> ' + esc(deadlineText(v)) + '</p>' +
+            '<p class="v-meta"><b>适合谁</b> ' + esc(v.forWhom) + '</p>' +
+            '<p class="v-meta"><b>提供什么</b> ' + esc(v.amount) + '</p>' +
+            '<p class="v-note">' + esc(v.note) + '</p>' +
+            '<a class="v-link" href="' + esc(v.url) + '" target="_blank" rel="noopener">查看官方页面 →</a>' +
+            '</article>';
+        }).join('');
+      }
+      document.getElementById('vFilters').addEventListener('click', function (e) {
+        var btn = e.target.closest('.v-chip');
+        if (!btn) return;
+        document.querySelectorAll('.v-chip').forEach(function (b) { b.classList.toggle('on', b === btn); });
+        filter = btn.getAttribute('data-f');
+        render();
+      });
+      render();
+    })();
+  </script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

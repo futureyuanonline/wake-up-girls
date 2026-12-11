@@ -1213,3 +1213,13 @@ body.page-in { animation: none !important; }
   white-space:nowrap;
 }
 .cta-topic:hover{border-bottom-color:#A12627}
+
+/* 英文标语较长：单独缩字号，避免折成三行（2026-12-11） */
+html[lang="en"] .hero-head { font-size: clamp(22px, 2.9vw, 42px); letter-spacing: .2px; }
+
+/* 导航加入「全球女性创业机会」后收紧间距，避免桌面折行（2026-12-11） */
+.brand { flex-shrink: 0; }
+nav.menu a { margin-left: 14px; letter-spacing: 0; }
+@media (max-width: 1280px) {
+  nav.menu a { margin-left: 11px; font-size: 13.5px; }
+}

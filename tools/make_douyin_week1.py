@@ -131,7 +131,7 @@ def c5_end(im, d):
     kit.draw_par(d, (72, 300),
                  '这个网站叫 Wake Up Girls，\n是我一个人做的公益项目：\n不接广告，不接政治赞助。',
                  F(SANS, 38), INK2, W - 160, 62)
-    kit.draw_par(d, (72, 520), '视角在她，规则由她。', F(SERIF, 60), BRICK, W - 160, 84)
+    kit.draw_par(d, (72, 520), '她们活成了别人没写过的样子。', F(SERIF, 60), BRICK, W - 160, 84)
     kit.draw_par(d, (72, 640),
                  '记录女性正在经历的世界，\n也记录女性正在创造的世界。',
                  F(SANS, 36), INK2, W - 160, 58)

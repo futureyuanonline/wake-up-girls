@@ -28,7 +28,7 @@ const add = (loc, lastmod, changefreq, priority) => {
 
 // 静态页
 ;[['', '1.0', 'weekly'], ['archive.html', '0.9', 'weekly'], ['works.html', '0.9', 'weekly'],
-  ['about.html', '0.6', 'monthly'], ['shop.html', '0.6', 'weekly'], ['detail.html', '0.7', 'weekly'], ['columns.html', '0.8', 'weekly'], ['numbers.html', '0.8', 'weekly'], ['subscribe.html', '0.5', 'monthly'], ['submit.html', '0.5', 'monthly']]
+  ['about.html', '0.6', 'monthly'], ['shop.html', '0.6', 'weekly'], ['detail.html', '0.7', 'weekly'], ['columns.html', '0.8', 'weekly'], ['ventures.html', '0.8', 'weekly'], ['numbers.html', '0.8', 'weekly'], ['subscribe.html', '0.5', 'monthly'], ['submit.html', '0.5', 'monthly']]
   .forEach(([f, pr, cf]) => add(SITE + '/' + f, today, cf, pr))
 add(`${SITE}/afghan-women`, today, 'weekly', '0.7')
 add(`${SITE}/afghan-women-hant`, today, 'weekly', '0.7')

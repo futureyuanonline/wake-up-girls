@@ -77,7 +77,7 @@ def main():
     lines.append('')
     lines.append('——')
     lines.append('Wake Up Girls｜全球女性议题周报')
-    lines.append('视角在她，规则由她。')
+    lines.append('她们活成了别人没写过的样子。')
     lines.append('记录女性正在经历的世界，也记录女性正在创造的世界。')
     lines.append('')
     lines.append('想退订回信写「退订」即可，我会立即把你从名单移除。')

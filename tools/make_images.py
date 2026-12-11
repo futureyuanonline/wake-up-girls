@@ -120,11 +120,11 @@ def make_share_card():
     d.text((72 + 330, 74), '全球女性议题周报', font=font(SANS_CN, 22), fill=INK_3)
 
     f_head = font(SERIF_CN_B, 96)
-    d.text((72, 172), '视角在她，', font=f_head, fill=INK)
+    d.text((72, 172), '她们活成了', font=f_head, fill=INK)
     y2 = 172 + 118
-    d.text((72, y2), '规则由她。', font=f_head, fill=INK)
+    d.text((72, y2), '别人没写过的样子。', font=f_head, fill=INK)
     # 金色下划线块
-    d.rectangle([72, y2 + 118, 72 + text_w(d, '规则由她。', f_head), y2 + 118 + 26], fill=GOLD)
+    d.rectangle([72, y2 + 118, 72 + text_w(d, '别人没写过的样子。', f_head), y2 + 118 + 26], fill=GOLD)
 
     d.text((72, 452), '记录女性正在经历的世界，也记录女性正在创造的世界。',
            font=font(SERIF_CN, 30), fill=(90, 79, 73))

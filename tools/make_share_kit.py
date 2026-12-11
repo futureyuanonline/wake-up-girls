@@ -173,7 +173,7 @@ def card_wechat():
     d.text((72 + 380, 80), '全球女性议题周报', font=F(SANS, 26), fill=INK3)
 
     y = 180
-    y = draw_par(d, (72, y), '视角在她，规则由她。', F(SERIF, 86), INK, W - 200, 120)
+    y = draw_par(d, (72, y), '她们活成了别人没写过的样子。', F(SERIF, 86), INK, W - 200, 120)
     d.rectangle([72, y + 6, 72 + 470, y + 24], fill=GOLD)
     y += 60
     y = draw_par(d, (72, y), '记录女性正在经历的世界，也记录女性正在创造的世界。', F(SERIF, 34), INK2, W - 200)
@@ -372,7 +372,7 @@ def card_qr():
     t = 'Wake Up Girls · 全球女性议题周报'
     f = F(SANS_B, 36)
     d.text(((900 - d.textlength(t, font=f)) / 2, 830), t, font=f, fill=INK)
-    t2 = '视角在她，规则由她。'
+    t2 = '她们活成了别人没写过的样子。'
     f2 = F(SERIF, 32)
     d.text(((900 - d.textlength(t2, font=f2)) / 2, 890), t2, font=f2, fill=INK3)
     p = os.path.join(OUT, 'qr.png')

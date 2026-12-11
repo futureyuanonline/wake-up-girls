@@ -60,7 +60,7 @@ def render_html(issue):
             '<div style="color:#5A4F49;font-size:14px">%s</div></div>'
             '%s'
             '<p style="margin-top:28px"><a href="%s" style="color:#A12627">在网站上阅读完整报道 →</a></p>'
-            '<p style="color:#8A7A72;font-size:12px;margin-top:20px">视角在她，规则由她。<br>'
+            '<p style="color:#8A7A72;font-size:12px;margin-top:20px">她们活成了别人没写过的样子。<br>'
             '如需退订请回复本邮件。</p></div>'
             % (issue['id'], issue['title'], issue.get('summary', ''), ''.join(rows), SITE_URL))
 
