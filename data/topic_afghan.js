@@ -1,6 +1,6 @@
 /* 阿富汗女性 · 持续追踪（由 tools/build_topic.py 生成，勿手改） */
 window.TOPIC_AFGHAN = {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "keywords": [
     "阿富汗",
     "Afghan",
