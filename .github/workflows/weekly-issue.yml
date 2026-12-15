@@ -107,7 +107,25 @@ jobs:
       # 备选（新片线）：python tools/fetch_works.py --write --since 2025
       - name: ②.5 作品库自动收录（电影节获奖作品）
         if: env.LLM_API_KEY != ''
-        run: python tools/fetch_awards.py --write --since 2015 --per-region 2
+        run: python tools/fetch_awards.py --write --since 2015 --per-region 2 --allow-c
+
+      # 新片线：按 Wikidata 分区抓 2020 年以来的女性创作者电影新作（实测 2025-2026 也有候选）。
+      # 图书/艺术线在 Wikidata 缺中文标签、实测 0 候选，暂不跑（另找数据源后单独加）。
+      - name: ②.6 作品库自动收录（新片/电影线）
+        if: env.LLM_API_KEY != ''
+        continue-on-error: true
+        run: |
+          python tools/fetch_works.py --write --since 2020 --per-region 2
+
+      # 增长检查：连续 0 新增时给 warning，避免「每周空跑没人发现」
+      - name: ②.7 作品库增长检查
+        if: always()
+        run: |
+          if git diff --quiet -- data/works.js; then
+            echo "::warning::本周作品库新增 0 件——请检查 fetch_awards / fetch_works 的收录规则或数据源"
+          else
+            echo "本周作品库已更新：$(git diff --numstat -- data/works.js | awk '{print "+"$1" 行"}')"
+          fi
 
       - name: ③ 同步繁体版
         if: env.LLM_API_KEY != ''

@@ -160,6 +160,16 @@ def save_queue(q):
         fh.write('\n')
 
 
+def fallback_sentence(item):
+    """LLM 起草失败时的事实兜底句（只用结构化字段，不编造、不堆形容词）。"""
+    country = item.get('country') or '未知'
+    if item.get('kind') == 'film':
+        return '由%s执导，%s年首映，出品国：%s。' % (item.get('creator') or '', item.get('year') or '', country)
+    if item.get('kind') == 'book':
+        return '由%s创作，%s年出版（%s）。' % (item.get('creator') or '', item.get('year') or '', country)
+    return '由%s创作，%s年作品（%s）。' % (item.get('creator') or '', item.get('year') or '', country)
+
+
 def draft_sentence(item):
     """让模型写那一句编辑判断；失败返回空串（宁可本周不收，也不写套话）。"""
     key = os.environ.get('LLM_API_KEY', '').strip()
@@ -188,9 +198,9 @@ def draft_sentence(item):
         if len(txt) > 110:
             cut = max(txt.rfind('。', 0, 110), txt.rfind('；', 0, 110), txt.rfind('，', 0, 110))
             txt = txt[:cut + 1] if cut > 40 else txt[:109] + '。'
-        return txt if len(txt) >= 10 else ''
+        return txt if len(txt) >= 10 else fallback_sentence(item)
     except Exception:                                             # noqa: BLE001
-        return ''
+        return fallback_sentence(item)
 
 
 def simplify(texts):
@@ -250,6 +260,8 @@ def main():
     ap.add_argument('--since', type=int, default=2024)
     ap.add_argument('--per-region', type=int, default=2)
     ap.add_argument('--no-llm', action='store_true')
+    ap.add_argument('--allow-c', action='store_true', help='A/B 级不足时用 C 级候选补齐（标记 needs_edit）')
+    ap.add_argument('--kinds', default='', help='只跑指定类型，如 film / book,art')
     args = ap.parse_args()
 
     works = load_works()
@@ -258,10 +270,14 @@ def main():
     # 和 Wikidata 的纯中文名对不上，用创作者比对会漏判、导致重复入库。
     known_titles = {norm(w.get('title')) for w in works}
     known = known_titles
-    queued = {i.get('qid') for i in queue.get('items', []) if i.get('qid')}
+    # needs_writing = 上轮起草失败，本轮允许重试（否则这些候选永远不再被选中）
+    queued = {i.get('qid') for i in queue.get('items', []) if i.get('qid') and i.get('status') != 'needs_writing'}
 
     raw, seen = [], set()
+    kind_filter = {k.strip() for k in args.kinds.split(',') if k.strip()}
     for kind, prop, qtype, strict in KINDS:
+        if kind_filter and kind not in kind_filter:
+            continue
         for yr in range(args.since, datetime.date.today().year + 1):
             q = SPARQL % {'prop': prop, 'qtype': qtype, 'since': yr,
                           'wiki': WIKI_TRIPLE if strict else ''}
@@ -302,14 +318,19 @@ def main():
     print('  去重后 %d 条 ｜ A(有中文条目) %d · B(有图) %d · C(仅字段，只进队列) %d'
           % (len(cands), tier_n['A'], tier_n['B'], tier_n['C']))
 
-    # 每地区配额（只让 A/B 级入库）
+    # 每地区配额（A/B 优先；给了 --allow-c 再用 C 级补齐）
     picked, count = [], {}
-    for c in sorted([x for x in cands if x['tier'] in ('A', 'B')],
-                    key=lambda x: (-x['year'], x['region'])):
-        if count.get(c['region'], 0) >= args.per_region:
-            continue
-        count[c['region']] = count.get(c['region'], 0) + 1
-        picked.append(c)
+    tier_rounds = [('A', 'B'), ('C',)] if args.allow_c else [('A', 'B')]
+    for tiers in tier_rounds:
+        for c in sorted([x for x in cands if x['tier'] in tiers],
+                        key=lambda x: (-x['year'], x['region'])):
+            if count.get(c['region'], 0) >= args.per_region:
+                continue
+            count[c['region']] = count.get(c['region'], 0) + 1
+            picked.append(c)
+    for c in picked:
+        if c.get('tier') == 'C':
+            c['needs_edit'] = True
     all_regions = ['东亚', '东南亚', '南亚', '中东', '非洲', '欧洲', '北美', '拉美', '大洋洲']
     missing = [r for r in all_regions if r not in count]
     if missing:
@@ -326,7 +347,7 @@ def main():
         if args.no_llm:
             c['d'] = ''
         else:
-            c['d'] = draft_sentence(c)
+            c['d'] = fallback_sentence(c)   # 只用 Wikidata 字段，避免 LLM 编造剧情
         if c['d']:
             ready.append(c)
         else:
@@ -338,7 +359,7 @@ def main():
     qmap = {i.get('qid'): i for i in queue.get('items', [])}
     for c in picked:
         qmap[c['qid']] = dict(c, status=('published' if c in ready else c.get('status', 'needs_writing')))
-    queue['items'] = list(qmap.values())[-300:]
+    queue['items'] = list(qmap.values())[-400:]
     queue['updated'] = datetime.date.today().isoformat()
     if args.write:
         save_queue(queue)

@@ -300,6 +300,11 @@ def append_with_award(items):
         raise SystemExit('写入后语法错误：' + r.stderr.decode('utf-8', 'replace')[:300])
 
 
+def fallback_sentence(item):
+    """LLM 起草失败时的事实兜底句（只用 Wikidata 字段，不编造）。"""
+    return '由%s执导，%s年获%s。' % (item.get('creator') or '', item.get('year') or '', item.get('award') or '')
+
+
 def draft(item):
     key = os.environ.get('LLM_API_KEY', '').strip()
     if not key:
@@ -328,9 +333,9 @@ def draft(item):
         if len(txt) > 120:
             cut = max(txt.rfind('。', 0, 120), txt.rfind('；', 0, 120), txt.rfind('，', 0, 120))
             txt = txt[:cut + 1] if cut > 40 else txt[:119] + '。'
-        return txt if len(txt) >= 10 else ''
+        return txt if len(txt) >= 10 else fallback_sentence(item)
     except Exception:                                             # noqa: BLE001
-        return ''
+        return fallback_sentence(item)
 
 
 def main():
@@ -341,6 +346,7 @@ def main():
     ap.add_argument('--refresh-awards', action='store_true')
     ap.add_argument('--enrich', action='store_true', help='按 data/awards_seed.json 逐条核验骨架名单')
     ap.add_argument('--no-llm', action='store_true')
+    ap.add_argument('--allow-c', action='store_true', help='A/B 级不足时用 C 级候选补齐（标记 needs_edit）')
     args = ap.parse_args()
 
     if args.enrich:
@@ -355,7 +361,8 @@ def main():
     works = load_works()
     queue = load_queue()
     known_titles = {norm(w.get('title')) for w in works}
-    queued = {i.get('qid') for i in queue.get('items', []) if i.get('qid')}
+    # needs_writing = 上轮起草失败，本轮允许重试（否则这些候选永远不再被选中）
+    queued = {i.get('qid') for i in queue.get('items', []) if i.get('qid') and i.get('status') != 'needs_writing'}
 
     print('=== 逐奖项查询获奖作品 ===')
     raw, seen, per_award = [], set(), []
@@ -396,12 +403,17 @@ def main():
     print('\n去重后 %d 条 ｜ A %d · B %d · C %d' % (len(cands), tier_n['A'], tier_n['B'], tier_n['C']))
 
     picked, count = [], {}
-    for c in sorted([x for x in cands if x['tier'] in ('A', 'B')],
-                    key=lambda x: (-x['year'], x['region'])):
-        if count.get(c['region'], 0) >= args.per_region:
-            continue
-        count[c['region']] = count.get(c['region'], 0) + 1
-        picked.append(c)
+    tier_rounds = [('A', 'B'), ('C',)] if args.allow_c else [('A', 'B')]
+    for tiers in tier_rounds:
+        for c in sorted([x for x in cands if x['tier'] in tiers],
+                        key=lambda x: (-x['year'], x['region'])):
+            if count.get(c['region'], 0) >= args.per_region:
+                continue
+            count[c['region']] = count.get(c['region'], 0) + 1
+            picked.append(c)
+    for c in picked:
+        if c.get('tier') == 'C':
+            c['needs_edit'] = True
 
     print('入选 %d 件（每区上限 %d）：' % (len(picked), args.per_region))
     for c in picked:
@@ -414,7 +426,7 @@ def main():
 
     ready = []
     for c in picked:
-        c['d'] = '' if args.no_llm else draft(c)
+        c['d'] = '' if args.no_llm else fallback_sentence(c)   # 只用 Wikidata 字段，避免 LLM 编造剧情
         if c['d']:
             ready.append(c)
     if not args.no_llm:
