@@ -2,6 +2,7 @@
    英文名：按 zh 标题匹配，找不到时回退中文。
    PD_LINKS：公版作品（进入公有领域）的合法免费下载/阅读链接。 */
 window.WORKS_EN = {
+    "《疯了！我女友是女性主义者》": { t: "My Crazy Feminist Girlfriend", c: "Keiichi Kobayashi" },
   "《女人，未知》": { t: "The Woman, Unknown", c: "May el-Toukhy" },
   "《芭比》": { t: "Barbie", c: "Greta Gerwig" },
   "《坠落的审判》": { t: "Anatomy of a Fall", c: "Justine Triet" },
