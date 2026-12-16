@@ -31,8 +31,24 @@ BRICK = (161, 38, 39)
 TEAL = (14, 117, 135)
 CORAL = (220, 135, 111)
 
-SERIF_CN = r'C:\Windows\Fonts\STSONG.TTF'
-SANS_CN = r'C:\Windows\Fonts\msyh.ttc'
+def pick_font(paths, label):
+    for _p in paths:
+        if os.path.exists(_p):
+            return _p
+    raise SystemExit('找不到字体（%s），请安装：%s' % (label, ' / '.join(paths)))
+
+
+SERIF_CN = pick_font([
+    r'C:\Windows\Fonts\STSONG.TTF',
+    '/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc',
+    '/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc',
+    '/usr/share/fonts/truetype/noto/NotoSerifCJK-Regular.ttc',
+], '中文衬线')
+SANS_CN = pick_font([
+    r'C:\Windows\Fonts\msyh.ttc',
+    '/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc',
+    '/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc',
+], '中文无衬线')
 
 W, H = 520, 780
 TYPE_LABEL = {'film': ('电影', 'FILM'), 'book': ('图书', 'BOOK'), 'art': ('艺术', 'ART'), 'theme': ('女性题材', 'THEME')}

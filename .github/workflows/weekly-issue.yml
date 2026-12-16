@@ -117,6 +117,15 @@ jobs:
         run: |
           python tools/fetch_works.py --write --since 2020 --per-region 2
 
+      # 新作品没有真实封面时会显示空白：按 WORKS 数组给缺失条目补原创海报（p161 起）
+      - name: ②.8 给新增作品补原创海报
+        if: always()
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+          python tools/make_work_posters.py
+
       # 增长检查：连续 0 新增时给 warning，避免「每周空跑没人发现」
       - name: ②.7 作品库增长检查
         if: always()
