@@ -31,5 +31,9 @@ window.TOPIC_EN = {
   "014-9": {
     "t": "Afghan Women's Rights Continue to Face Systematic Violations",
     "d": "UN official Rabab Fatima said Afghan women's rights and demands continue to be systematically violated. Under Taliban rule, women are gradually excluded from education, work and public life, and the international community faces difficulties in responding effectively."
+  },
+  "015-2": {
+    "t": "UN Women Urges Putting Afghan Women's Rights First in Every Engagement",
+    "d": "A UN Women representative, in remarks, urged all parties to prioritize the rights of women and girls in every engagement with Afghanistan and to avoid sacrificing women's basic freedoms for geopolitical interests."
   }
 };

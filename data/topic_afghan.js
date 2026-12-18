@@ -1,6 +1,6 @@
 /* 阿富汗女性 · 持续追踪（由 tools/build_topic.py 生成，勿手改） */
 window.TOPIC_AFGHAN = {
-  "generated": "2026-12-12",
+  "generated": "2026-12-18",
   "keywords": [
     "阿富汗",
     "Afghan",
@@ -11,8 +11,19 @@ window.TOPIC_AFGHAN = {
     "哈扎拉",
     "Hazara"
   ],
-  "count": 7,
+  "count": 8,
   "items": [
+    {
+      "issue": "015",
+      "period": "2026.12.14 – 2026.12.20",
+      "cat": "国际",
+      "region": "全球",
+      "title": "联合国妇女署呼吁将阿富汗女性权利置于每次接触优先",
+      "desc": "联合国妇女署代表发表讲话，敦促各方在与阿富汗的每一次接触中优先考虑妇女和女童权利，避免以地缘利益牺牲女性基本自由。",
+      "src": "UN Women",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS1hldFgtUnVEMXdRb2g5NlN6VVQ5RzVlb0RyTlpPSktTZmZ1VTdKeXlDTGN6cXpZbDU2Ull6ME5qdUQtRTZpSFc0elRFX2hiUGFsZWF1X0YtaWppczN5d05oUHlHQlVSUTZqSTVlNkFwVGlXZ2RTZTFYbl9fVkZWNGpOUTdWTExoZG9lSlMtcjJpSnFKbU5WV3U3MzhyQTNKT2FybThfTmg2Wl9pWWdfbjF2U3lhSmxxUnFnaXZHSGhNTVBCSGVxU3J2Tm5xWFhjZU5RUGxHbHk?oc=5",
+      "itemId": "015-2"
+    },
     {
       "issue": "014",
       "period": "2026.12.07 – 2026.12.13",

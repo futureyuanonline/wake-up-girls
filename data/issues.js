@@ -7,6 +7,331 @@
    - region：全球/欧洲/北美/拉美/中东/非洲/南亚/东亚/大洋洲/中国 */
 window.ISSUES = [
 {
+  "id": "015",
+  "date": "2026-12-18",
+  "period": "2026.12.14 – 2026.12.20",
+  "title": "女性权利在全球的进与退：从地方项目到街头抗议",
+  "summary": "本期关注从韩国职场支持到美国堕胎政治、哥伦比亚跨性别囚犯权利，以及非洲女性行动者的数字安全。政策和司法在推进，但结构性阻力仍在。",
+  "en": {
+    "title": "Women's Rights Update: Local Gains and Structural Pushback",
+    "summary": "This week covers South Korea's workplace support, US abortion politics, transgender prisoners' rights in Colombia, and African women defenders' digital safety. Progress coexists with structural resistance."
+  },
+  "img": "assets/img/womens-rights.png",
+  "watch": {
+    "name": "索拉娅·特罗尼克",
+    "name_en": "Soraya Thronicke",
+    "role": "参议员 / 女性权益倡导者",
+    "role_en": "Senator / Women's rights advocate",
+    "region": "拉美",
+    "why": "作为巴西参议员，她在离任前公开回顾自己在国会为女性权益所做的工作，将反家暴与女性政治参与置于个人立法履历核心，使性别议题在告别声明中变得可见。",
+    "why_en": "As a Brazilian senator, she used her farewell speech to foreground her work on women's rights, making gender equality visible in her legislative record.",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlVFMUhocHFRYTVNNTl1MEkyZl96WTB1ckJqYllsRjZLLTNTV1E1VE9PNHBld2tkd1ExbGZ5TDVEc1pQMGR2dlE0VHpRRmUtakNodTIydTllT2VkSE95MXNCY0xCNUdqN0RGWHBGSmZPNHdaNVI5UGs4RDBUdUp4dXNoQW9famh4VHlqeHRlRklhTjFlc1Y1clVWd3JRTFd4dERfTVdwT01ZY2YzdDliNUw0NGRoS3R0Vnc?oc=5",
+    "img": ""
+  },
+  "picks": {
+    "film": "何以为家",
+    "book": "黑暗的左手",
+    "art": "玛丽·卡萨特"
+  },
+  "sections": [
+    {
+      "cat": "国际",
+      "en_cat": "International",
+      "items": [
+        {
+          "id": "015-1",
+          "t": "欧盟在塞拉利昂启动女性权利项目纪念人权日",
+          "d": "欧盟在塞拉利昂启动女性权利项目，以纪念人权日。项目旨在推动性别平等与女性权益，尤其关注社区层面的赋权和法律保护。",
+          "body": [
+            "欧洲联盟在塞拉利昂启动一项女性权利项目，将人权日作为发布契机。欧盟对外行动署12月15日发布消息称，该项目将在当地社区推进性别平等、女性教育和法律支持，以回应女性面临的系统性不平等。",
+            "塞拉利昂在经历长期冲突后，女性仍承受较高的贫困率和性别暴力。国际援助常将女性权利作为发展指标，但项目成效取决于与本地组织的合作深度。此次启动表明国际社会对西非女性议题的持续关注。",
+            "外国资助项目若只重视短期可见成果，可能削弱本地女性自主性。真正的赋权需要转让资源与决策权，而非仅复制外部议程。该项目能否转化为长期机制，是评估其价值的关键。"
+          ],
+          "why": "欧盟选择在人权日启动项目，把女性权利放在国际援助的显眼位置。",
+          "en": {
+            "t": "EU launches women's rights project in Sierra Leone",
+            "d": "The European Union marked Human Rights Day with a new women's rights project in Sierra Leone, aiming to advance gender equality at community level.",
+            "body": [
+              "The EU launched a women's rights project in Sierra Leone on December 15, according to the European External Action Service. The project targets gender equality, women's education, and legal support in local communities.",
+              "Women in Sierra Leone face high rates of poverty and gender-based violence. The effectiveness of such projects depends on deep collaboration with local organizations and whether power and resources are genuinely transferred."
+            ]
+          },
+          "img": "assets/img/podium.png",
+          "src": "EEAS",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWI4d2ZTaVo5aHk0MnJ2eEl0OUtJcEtjM3BNM0F3aWg1VmFWSEE2bTlyM2VobTBkRUFWaG8xaV9zVUR5ZmtQV3BiWkl4anFJUmVfLWl0WjRoM1pobjZiQ28xTjFaSGY4WEhQVG40VHFBYVBhWGV1VVU0WnAwYlcxcTRmUktJRUtJT0RIendwYmM4b2FMcE04Q1YyRDlDZHZYT2c1WXNVamN4ckV2azM2eGtZZ2xxX0szRjFFUFZwRQ?oc=5",
+          "region": "非洲"
+        },
+        {
+          "id": "015-2",
+          "t": "联合国妇女署呼吁将阿富汗女性权利置于每次接触优先",
+          "d": "联合国妇女署代表发表讲话，敦促各方在与阿富汗的每一次接触中优先考虑妇女和女童权利，避免以地缘利益牺牲女性基本自由。",
+          "body": [
+            "联合国妇女署发布讲话，强调在与阿富汗的所有接触中，应将妇女和女童的权利作为优先事项。该讲话于12月10日发布，正值国际人权日前后，反映了联合国对阿富汗女性处境持续恶化的担忧。",
+            "阿富汗女性在塔利班统治下面临教育、就业和公共活动的系统限制，许多女性已无法正常上学和工作。国际机构在提供援助和开展对话时，往往需要在人道准入与权利保障之间寻求平衡。",
+            "把女性权利列为“每次接触的优先事项”，意味着任何援助、外交或经济合作都不能回避性别议题。但现实中，各方常以稳定和经济利益为由降低标准，使女性权利成为可被交换的筹码。这一呼吁因而具有警示意义。"
+          ],
+          "why": "联合国明确要求在每次接触中优先处理女性权利，说明这一议题经常被其他利益盖过。",
+          "en": {
+            "t": "UN Women calls for Afghan women's rights to be a priority in every engagement",
+            "d": "A UN Women speech urges all actors to prioritize the rights of Afghan women and girls in every engagement with Afghanistan.",
+            "body": [
+              "UN Women released a speech on December 10 calling for the rights of Afghan women and girls to be a priority in all engagements. The speech highlights concerns over systematic restrictions on women's education, work, and public life.",
+              "Afghan women face severe limitations under Taliban rule. The statement warns that aid, diplomacy, and economic cooperation must not set aside gender equality in exchange for stability or access."
+            ]
+          },
+          "img": "assets/img/podium.png",
+          "src": "UN Women",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS1hldFgtUnVEMXdRb2g5NlN6VVQ5RzVlb0RyTlpPSktTZmZ1VTdKeXlDTGN6cXpZbDU2Ull6ME5qdUQtRTZpSFc0elRFX2hiUGFsZWF1X0YtaWppczN5d05oUHlHQlVSUTZqSTVlNkFwVGlXZ2RTZTFYbl9fVkZWNGpOUTdWTExoZG9lSlMtcjJpSnFKbU5WV3U3MzhyQTNKT2FybThfTmg2Wl9pWWdfbjF2U3lhSmxxUnFnaXZHSGhNTVBCSGVxU3J2Tm5xWFhjZU5RUGxHbHk?oc=5",
+          "region": "全球"
+        }
+      ]
+    },
+    {
+      "cat": "政策与法律",
+      "en_cat": "Policy & Law",
+      "items": [
+        {
+          "id": "015-3",
+          "t": "加拿大三女子举“安大略女性说不”牌被捕案进入宪章审理",
+          "d": "安大略省三人因未按警方要求放下“Women of Ontario Say No”标语被逮捕，案件进入法院。辩护方以宪章权利挑战执法，关注抗议自由与性别议题表达边界。",
+          "body": [
+            "加拿大安大略省法院正在审理一起涉及三名女性的宪章挑战案件。三人因未按要求放下写着“Women of Ontario Say No”的标语被逮捕，随后将执法行为诉诸法庭。案件于12月16日由CBC报道，重点在于逮捕是否侵犯了加拿大《权利与自由宪章》所保障的表达与集会自由。",
+            "该标语出现在安大略省围绕教育政策与女性权益的公共争论中。抗议者用简短的文字表达对某项政策的不满，警方则以维持秩序为由要求移除。类似事件在加拿大并不常见，因此执法边界引发了关于警察裁量权和政治表达空间的讨论。",
+            "此案的意义不仅在于三名女性能否免于处罚，还在于法庭如何界定“合理限制”与“不合理干预”。如果逮捕被认定为合理，可能会给未来针对女性议题的街头表达带来寒蝉效应；若被推翻，则能进一步明确公共空间中的抗议自由。"
+          ],
+          "why": "三人因为一块标语被逮捕，说明看似温和的女性议题表达也可能被当作秩序问题处理。",
+          "en": {
+            "t": "Women's rights sign arrests in Ontario lead to Charter challenge",
+            "d": "Three people were arrested in Ontario for not putting down \"Women of Ontario Say No\" signs. The court now hears a Charter challenge over freedom of expression and assembly.",
+            "body": [
+              "A court in Ontario heard a Charter challenge after three people were arrested for refusing to put down signs reading \"Women of Ontario Say No.\" CBC reported the case on December 16. The arrest has raised questions about whether police overstepped limits on freedom of expression.",
+              "The signs relate to public debate over education policy and women's rights in Ontario. If the arrests are upheld, future protests on women's issues may face stronger restrictions. If struck down, the case could clarify protections for political speech in public spaces."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcTcwd2dya1J3eFhJU19JakJSdm9MeHZ1TVRTM29fRjM5LUJmYXVpWmNpOGhveEdnc1cyOHFpaEpBZTEzWGs1STFEUHJnc0tPN1VLTjVlVG9oUW9tMzY3Sk5tUjFYemdIb0pLTWNKVEdwU1Vwd2VnNS0zbGpjeHBsV3ozTVF6aUVOSFdkY2V5NThrdEpiSzdzTlF0Wkt0TnlhNGc1WThNbWsyaWY1bU9oZDFqSmc?oc=5",
+          "region": "北美"
+        },
+        {
+          "id": "015-4",
+          "t": "哥伦比亚宪法法院命令保障卡塔赫纳监狱跨性别女性健康与权利",
+          "d": "哥伦比亚宪法法院就跨性别女性在卡塔赫纳监狱的健康与权利作出裁定，要求监狱提供必要医疗与尊严保障。裁决源自国家监察专员办公室提起的监护诉讼。",
+          "body": [
+            "哥伦比亚宪法法院裁定，卡塔赫纳监狱必须保障跨性别女性被监禁者的健康与基本权利。此裁决源于哥伦比亚监察专员办公室提起的监护诉讼，指出监狱未能提供适当的性别确认医疗和人格尊严保护。Pulzo于12月18日报道了这一司法进展。",
+            "跨性别者在监禁期间经常面临双重歧视：既因性别身份被排斥，又难以获得与其身份相符的医疗服务。在拉美多国，监狱系统缺乏针对跨性别者的专项规范，导致健康权、隐私权和安全权被系统性忽视。",
+            "法院的裁定将跨性别者权利从一般性政策宣示推进到可执行的具体命令，可能为该国其他监狱提供判例。但执行效果仍取决于监狱管理人员的配合与持续监督，否则可能只是纸面胜利。"
+          ],
+          "why": "宪法法院专为一名跨性别女囚下令保障医疗，说明问题严重到必须司法介入。",
+          "en": {
+            "t": "Colombia's Constitutional Court orders prison to protect trans women's rights",
+            "d": "The Constitutional Court in Colombia ordered a Cartagena prison to guarantee health and rights for transgender women. The ruling came after a defender's office lawsuit.",
+            "body": [
+              "Colombia's Constitutional Court ordered Cartagena prison to guarantee health and basic rights for transgender women inmates. The ruling followed a lawsuit by the Ombudsman's Office. Pulzo reported the decision on December 18.",
+              "Transgender people in prison often face discrimination and lack access to gender-affirming care. In Latin America, prison rules rarely address transgender needs, causing health and safety risks. The court's order may set a precedent for other detention facilities, but implementation remains uncertain."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "Pulzo",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNDBTVU9QbXRVeXNDd1MyeVh5VXdnNEJJbENybkhTbXczRklNM01nR25QMHoyVENxYnFpeTE1UDJNQ2RZa0NkZmZXa215cVhZcmZ1b19JTjhsRzNVMERSQnh6NE5qWGJEcEhIUXM4bGN5YjZCLWd3LU1PUGc3c3V2MmJEY1kzb2piTDRSUGZIUXZ0WWVFUV9TdGtEX05iNkV4bEpVcUpYM3N5RGstcS1aZkNpbzRSU1VKMUpXaFRyNHdMU1Z6SlBlZVVqNjVNdUXSAdQBQVVfeXFMTnhaRnBvTk9mQ2hxMG5saW5lVF9PTDdkTWFQYnVlSFBxamtPVVFhd0tBWE50LUdDSWUzNHNCd1ByZE5xZEJzTWhod241aE1TM2FWLTVqVUQxWnluZHBES2diUEUwR0EyZUpzc3ZRVDVUQVhZWFh0R3dpM1RicFo0V0FNTzRpcFl0VWJaS1JRUm1DcGZkRklYdmd5c01KanlMYUNhcWZqcGRfZnJaY1dua1h5a3hPOUFVaXp2VUFxc2Z1THgwVVU4dVFqRU9aa2lnZHZua1o?oc=5",
+          "region": "拉美"
+        },
+        {
+          "id": "015-5",
+          "t": "巴西参议员索拉娅·特罗尼克离任前强调为女性权益辩护",
+          "d": "巴西参议员索拉娅·特罗尼克在告别声明中回顾其在国会为女性权益展开的工作，将反家暴与女性政治参与等议题置于个人立法履历核心。",
+          "body": [
+            "巴西参议员索拉娅·特罗尼克在任期即将结束时发表告别声明，特别提到她在国会中为女性权益所做的努力。12月18日多家巴西媒体转述她的发言，称她将女性保护与反暴力议题作为自己重要工作方向，借此向公众总结立法成绩。",
+            "巴西女性在政坛的代表性长期偏低，女性议员往往需要同时应对党派竞争与性别偏见。特罗尼克作为女性参议员，在任内多次围绕女性权益发言，使相关议题在国会内保持可见度，也为地方女性组织提供一定的政治支持。",
+            "告别声明既是对个人工作的总结，也是一次政治表态。它提醒选民，女性权利议题在立法机构中并未占据稳固位置。随着其离任，相关议程能否由继任者继续推进，仍是未知数。"
+          ],
+          "why": "她选择在离任时刻专门讲述女性权益工作，说明这在其政治生涯中并不寻常。",
+          "en": {
+            "t": "Brazilian Senator Soraya Thronicke highlights women's rights in farewell",
+            "d": "Senator Soraya Thronicke used her farewell statement to emphasize her work defending women's rights in Brazil's Congress.",
+            "body": [
+              "Brazilian Senator Soraya Thronicke highlighted her work on women's rights in a farewell statement reported on December 18. She presented anti-violence and women's political participation as key parts of her legislative record.",
+              "Women remain underrepresented in Brazilian politics. Her remarks drew attention to the fragility of gender-related agendas in the legislature, as continued progress depends on whether successors maintain the same focus."
+            ]
+          },
+          "img": "assets/img/womens-rights.png",
+          "src": "São Gonçalo Agora",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlVFMUhocHFRYTVNNTl1MEkyZl96WTB1ckJqYllsRjZLLTNTV1E1VE9PNHBld2tkd1ExbGZ5TDVEc1pQMGR2dlE0VHpRRmUtakNodTIydTllT2VkSE95MXNCY0xCNUdqN0RGWHBGSmZPNHdaNVI5UGs4RDBUdUp4dXNoQW9famh4VHlqeHRlRklhTjFlc1Y1clVWd3JRTFd4dERfTVdwT01ZY2YzdDliNUw0NGRoS3R0Vnc?oc=5",
+          "region": "拉美"
+        }
+      ]
+    },
+    {
+      "cat": "健康与权益",
+      "en_cat": "Health & Rights",
+      "items": [
+        {
+          "id": "015-6",
+          "t": "莫香农谷移民拘留所女性被转入单独监禁引发担忧",
+          "d": "美国宾州莫香农谷ICE拘留中心有女性被转至单独囚室，一名在押者向外界透露此情况。该做法引发对移民女性身心健康的担忧。",
+          "body": [
+            "美国宾夕法尼亚州莫香农谷移民与海关执法局拘留中心内，有女性被转移至单独监禁。一名被拘留者向外界透露了这一情况，称该做法给她和其他女性带来巨大精神压力。TribLIVE.com于12月18日报道了该消息，目前尚不清楚官方为何采取这一措施。",
+            "单独监禁在医学和心理学界被认为可能造成严重精神伤害，尤其是对被拘留的移民女性，她们往往经历过暴力或家庭分离。在美国，移民拘留并非刑事处罚，但被拘留者仍可能因管理原因被隔离，医疗与心理服务也经常不足。",
+            "这种隔离做法引发争议：管理者可能以安全或调查为由，但缺乏透明说明。对处于移民系统中的女性而言，单独监禁会放大脆弱性，也可能构成违反基本人道标准的对待。公众对拘留中心内部监督提出更高要求。"
+          ],
+          "why": "女性被拘留者被单独隔离，缺少公开解释，本身就是一个反常信号。",
+          "en": {
+            "t": "Women at Moshannon Valley ICE detention moved to solitary cells",
+            "d": "Women detained at a Pennsylvania ICE facility were moved to solitary confinement, a detainee says. The move raises concerns about mental health and oversight.",
+            "body": [
+              "Women at the Moshannon Valley ICE detention center in Pennsylvania were moved to solitary cells, according to a detainee. The report by TribLIVE.com on December 18 says the move created serious psychological stress. No official explanation has been given.",
+              "Solitary confinement can cause significant mental harm, especially for immigrant women who may have experienced violence or family separation. Immigration detention is not criminal punishment, yet isolation is sometimes used for administrative reasons. The lack of transparency has drawn criticism over detainees' basic rights."
+            ]
+          },
+          "img": "assets/img/body-choice.png",
+          "src": "TribLIVE.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFZ2d1Ztanp1S3o2bkFjNU1QQ0k0V0I1eldnc1hlbGZETmpONWYza01wYkZZZk5yamFZZXFQU2d6TV9VMzRRR296dE9XYnJjc053Tml5MHFOeXJLYTdtVS1CU2d0UzFTUDJsM3ExNDJ5Ym0xaDhRU0hod0JEREY4M2d3bEF1MnpBb2lSX1djdWFNT0RUMW9xa190ZV9tWlp5SXFoZjZjYWZiTmhRS0RpZjExVGNEQU1oUEwtQVR3?oc=5",
+          "region": "北美"
+        }
+      ]
+    },
+    {
+      "cat": "职场平等",
+      "en_cat": "Workplace Equality",
+      "items": [
+        {
+          "id": "015-7",
+          "t": "韩国始兴产业园女性职业中心获性别平等部最高A级评价",
+          "d": "始兴产业园女性职业中心在全国评估中获A级，显示其女性就业支持服务得到官方认可。韩国正在扩增女性创业辅导人力，但仍面临职业中断与低薪结构问题。",
+          "body": [
+            "韩国始兴产业园女性职业中心在性别平等与家庭部全国评估中获得最高A级。入选的官方信息称，该中心为女性提供职业规划、培训与再就业支持，成为地方女性就业服务的一个参考样本。此次评价结果由韩国媒体于12月18日报道，显示了中央政府对女性职业服务的认可。",
+            "韩国女性长期面临生育后职业中断、回归岗位困难的问题。许多女性在孕期或育儿期离开劳动市场，再就业时往往进入低保障、低晋升空间的岗位。为了应对这一现象，韩国性别平等与家庭部近年持续在各地设置女性职业中心，并扩大创业支援专责人员，希望降低女性重新进入职场的门槛。",
+            "A级评价虽然表明该中心服务质量达到全国较高水平，但地方女性就业仍受制于用工习惯和家庭照顾分工。如果政策只停留在评估和人力配置，而不改变企业内部晋升与工时制度，女性职业发展仍难以真正突破，这类中心也可能只能缓解部分求职困难。"
+          ],
+          "why": "地方女性职业中心获最高评级，说明基层服务被中央看见，但这类新闻平时很少被议论。",
+          "en": {
+            "t": "Women's career center in Siheung receives top A grade from gender equality ministry",
+            "d": "A women's career center in Siheung was rated A in a national evaluation, recognizing its services for women's employment. South Korea is expanding entrepreneurship support staff but still faces career interruption for women.",
+            "body": [
+              "The Siheung Industrial Complex Women's Career Center received the highest A grade in a national evaluation by the Ministry of Gender Equality and Family. The center provides career planning, training, and re-employment support for women. The result was reported on December 18 and highlights official recognition of local women's employment services.",
+              "South Korean women often face career interruptions after childbirth, and many return to low-paid, low-mobility jobs. The government has been expanding women's career centers and entrepreneurship support staff. However, unless workplace promotion and working-hour structures change, such centers can only partially ease women's employment difficulties."
+            ]
+          },
+          "img": "assets/img/workplace.png",
+          "src": "경기경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtaFdXV3kta09rRjJFNVBQTjlrcHBVQnBkVjVwRmVkcDJwQ2NHeVJ2WVU5X3N0blUtelhXVFkycjNvUVFlVmZrZ01PaFpHX3FqakFRUjZXTUkyTThTeHRhWg?oc=5",
+          "region": "东亚"
+        }
+      ]
+    },
+    {
+      "cat": "生育权利",
+      "en_cat": "Reproductive Rights",
+      "items": [
+        {
+          "id": "015-8",
+          "t": "反堕胎运动正试图将女性选票拉入美国政治博弈",
+          "d": "美国反堕胎运动开始介入选举，试图把堕胎权之争转化为拉票工具。分析指出，这会让女性生殖自主在投票中被更直接地摆上台面，也放大保守势力的动员效果。",
+          "body": [
+            "关注堕胎议题的美国评论指出，反堕胎运动正在把目光转向女性选民，不再只强调胎儿生命，也开始用“保护女性”的话术影响选票走向。相关分析来自生育权利专栏作家杰西卡·瓦伦蒂，她在12月18日发表文章提醒，反堕胎阵营正试图重新包装限制堕胎的政策主张。",
+            "去年以来，多个州在中期选举中围绕堕胎权进行公投，结果多次显示多数选民支持保障堕胎机会。反堕胎组织因此调整策略，不再只依赖最高法院或州议会，而是通过地方候选人、广告和女性面孔来拉拢中间选民，试图削弱支持选择权的投票动员。",
+            "把女性作为目标选民，意味着生育问题被进一步政治化。支持者认为限制堕胎是保护生命，反对者则指出这是对女性身体自主的剥夺。当堕胎权进入选举周期，政策不再只是医疗议题，而成为党派竞争的筹码，女性个人选择也更容易被公共话语所吞没。"
+          ],
+          "why": "反堕胎运动不只推动立法，还直接瞄准女性选票，这种策略转向比法案更值得留意。",
+          "en": {
+            "t": "Anti-abortion movement turns to women's votes in US",
+            "d": "US anti-abortion groups are targeting women voters, reframing abortion restrictions as protection. The strategy turns reproductive autonomy into an election tool.",
+            "body": [
+              "A reproductive rights commentary warns that the anti-abortion movement in the United States is increasingly targeting women voters. The author Jessica Valenti argues that groups are using \"protecting women\" language to influence elections, rather than focusing only on fetal life.",
+              "After several state ballot measures showed majority support for abortion rights, anti-abortion organizations shifted tactics. They are now promoting local candidates and ads aimed at persuading middle-ground voters. This makes reproductive health a partisan battleground and puts women's bodily autonomy at the center of electoral contests."
+            ]
+          },
+          "img": "assets/img/body-choice.png",
+          "src": "Abortion, Every Day | Jessica Valenti",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFR6WmFERGFNVnZoei1PbUxYYVprT0stdEtmc0hEdDducG5kVDFZSWhVUWNka2VKMnppSXpMaFI5M1BwUHVJeFBWOEktcEtYNlh3T2UtcXViaVRvZ0RMcWVUMENnOFBtekVydE1XeGtmRHNsWmVWdkg4aVZySUJIY1ZGY1VmaTI5NTIwdnFMMEw2ZHB6S2p2UWdXLVlObzRsYUNPVlV6a0FsTk1Ncnc?oc=5",
+          "region": "北美"
+        }
+      ]
+    },
+    {
+      "cat": "社会",
+      "en_cat": "Society",
+      "items": [
+        {
+          "id": "015-9",
+          "t": "墨西哥城2026年共同投资计划强化33个社区项目以推动妇女自治",
+          "d": "墨西哥城通过Coinversión 2026计划资助33个社区项目，重点提高妇女经济与生活自主能力。项目涵盖社区互助、就业和性别平等议题。",
+          "body": [
+            "墨西哥城政府表示，通过Coinversión 2026社会计划，共加强33个社区项目，以促进妇女的自主发展。官方消息称，这些项目围绕经济自立、社区事业和性别平等展开，本次结果于12月18日公布，体现地方层面对女性赋权的投入。",
+            "社区项目通常比中央政策更贴近女性真实处境，尤其是低收入社区的女性往往难以获得正式就业和贷款。墨西哥城近年将性别平等纳入社会预算，Coinversión作为政府与民间合作机制，为小型项目提供资金和技术支持。",
+            "该计划的成效还有待观察：33个项目虽数量有限，但若能持续运作，可在社区内部形成互助网络，减少女性对不稳定工作的依赖。不过，若资金集中于短期活动而缺乏后续支持，妇女自主仍可能难以制度化。"
+          ],
+          "why": "政府直接资助33个社区项目，把妇女自主从口号变成具体资金分配。",
+          "en": {
+            "t": "Mexico City program strengthens 33 community projects for women's autonomy",
+            "d": "Mexico City's Coinversión 2026 program supported 33 community projects aimed at women's economic and social autonomy.",
+            "body": [
+              "The Mexico City government said it strengthened 33 community projects through the Coinversión 2026 program, focusing on women's autonomy. The announcement on December 18 highlighted support for economic self-sufficiency and gender equality at the community level.",
+              "Such community-based projects often reach women whom formal employment and credit systems leave behind. However, the impact depends on sustained funding and follow-up. Without long-term support, gains in women's autonomy may not become permanent."
+            ]
+          },
+          "img": "assets/img/women-power.png",
+          "src": "CDMX",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNOVYzTHJCQTFlV3RCczBTaEl3OHQwWC1MR0ZTVjY5dEd0ZlV1UEoycXNtQVpSRnZMeE9LMk5MMi12ekoza05idTBUaTlaZ1I1ZldlMGFGNXhoNlIxUG8zbFctOFdCUDVWZTB0aWhEdFJnZ3pOSk1rejBLS1ZwRFJ0ZVlXVXZEcV9qbnRpMTRwbklJdE5uVFE4RGYydW9XQkstV1RsaUtMenJMZ1pUUXh5RHZLTHBRbVJDRFctSko5NXhabzRkaTVpVG84Y1BWY2xlYlcya2FkdzFYV0lERHp0RmtkM3M5UDNDR1VlX2NxdTd4S2c4MUpRd1hLWHBHRlV3eTBBc080QkZpdDFHV1N2Qw?oc=5",
+          "region": "拉美"
+        },
+        {
+          "id": "015-10",
+          "t": "津巴布韦呼吁男性带头反对基于性别的暴力",
+          "d": "津巴布韦有倡议呼吁男性主动参与反对性别暴力行动。该倡议认为，若不改变男性的沉默和纵容，仅靠女性维权难以改变现状。",
+          "body": [
+            "津巴布韦媒体Herald.co.zw报道，有倡议提出男性应带头参与反对基于性别的暴力。该消息于12月18日发布，强调性别暴力不只是女性议题，男性需要在社区、家庭和公共场所承担更多责任。",
+            "在津巴布韦，性别暴力长期高发，许多案件因家庭内部压力或执法不足而未被报道。男性往往被视为问题的制造者，却很少被纳入预防教育。此次呼吁试图改变这一状况，推动男性从旁观者变为积极干预者。",
+            "让男性参与反暴力，表面上是扩大动员范围，实则挑战了传统性别角色。它要求男性审视自身特权，并在亲密关系和社交圈中拒绝暴力和性骚扰。若不能触及男性气质中的支配逻辑，这类倡议可能停留在口号。"
+          ],
+          "why": "男性被要求带头反对性别暴力，这个转向本身暴露出过去运动里男性的缺位。",
+          "en": {
+            "t": "Zimbabwe calls on men to lead fight against gender-based violence",
+            "d": "A new initiative in Zimbabwe urges men to take a leading role in preventing gender-based violence, challenging traditional male silence.",
+            "body": [
+              "A report by Herald.co.zw on December 18 highlighted calls for men in Zimbabwe to lead efforts against gender-based violence. The initiative argues that men must take responsibility in families and communities.",
+              "Gender-based violence remains underreported in Zimbabwe, and prevention often excludes men. Engaging men requires confronting traditional gender roles and male silence around abuse. Without changing masculine norms, such campaigns may remain symbolic."
+            ]
+          },
+          "img": "assets/img/women-power.png",
+          "src": "Herald.co.zw",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVFhmdmdJWklSMEI0bi15UnVfcTA1S19nRDB4TW5pVUpZYUljUmJ3MGw5S1lzRHRzTklhWVJSM0FwcGxsMVd1cFZ2X09FYlBoVDBPTGpSYlZoRHpMMVZjYkFLdUJBeUpxam5PekZUZndlaVR6TkJycDlQM3lMbjBDemZvekl0YzI1eEZWMlJBZ1RSUWZs?oc=5",
+          "region": "非洲"
+        }
+      ]
+    },
+    {
+      "cat": "科技与公益",
+      "en_cat": "Tech & Philanthropy",
+      "items": [
+        {
+          "id": "015-11",
+          "t": "尼日利亚招募女性人权捍卫者参与数字民主韧性实验室",
+          "d": "尼日利亚女权媒体发布招募，邀请女性人权捍卫者加入数字民主韧性实验室，学习对抗网络审查与数字威胁，强化在数字空间的安全能力。",
+          "body": [
+            "尼日利亚女权媒体发布通知，招募女性人权捍卫者参加“数字民主韧性实验室”。该项目面向在数字空间开展工作的女性，提供针对网络骚扰、审查和数字安全的支持。招募信息于12月17日公开，反映非洲女性行动者所面临的技术风险。",
+            "女性人权捍卫者在社交媒体上常遭遇攻击、人肉搜索和虚假信息，却缺乏足够的技术与法律保护。尤其在冲突或政治敏感地区，她们的数字活动可能被监控，个人安全受到威胁。该实验室试图通过培训建立互助网络。",
+            "该招募背后是数字时代性别暴力向线上迁移的结构性问题。若女性行动者被迫退出网络，公共讨论将更加单一。因此，提升数字韧性和集体响应能力，对维护公民空间与性别平等都有实际意义。"
+          ],
+          "why": "女性人权捍卫者需要专门训练来应对网络攻击，说明数字暴力已不是偶然个案。",
+          "en": {
+            "t": "Nigeria opens digital resilience lab for women human rights defenders",
+            "d": "A Nigerian feminist media outlet invites women human rights defenders to join a Digital Democracy Resilience Lab focused on online safety.",
+            "body": [
+              "Naija Feminists Media announced a call for women human rights defenders to join a Digital Democracy Resilience Lab. The program addresses online harassment, censorship, and digital security for women working in public advocacy.",
+              "Women activists across the region frequently face coordinated online attacks and surveillance. By building technical skills and peer support, the lab aims to keep women's voices present in digital civic space."
+            ]
+          },
+          "img": "assets/img/workplace.png",
+          "src": "Naija Feminists Media",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVRUTVVHdHpNTkRYYjRXTE83T3Y0LVlYQXdHRGNUaDJQc2lyc01qTnBTZkVCaVQ4dWplNnZBdTZfemJ0ZGRGcmtxYVFnaXBVN1Q3eEN1VXRqV3RLdTdTQUh5MkZlSVRCNFRzbndBWjdoRFJJajh5UzNtUXFEZ1RZNzg3dTBqSzlzUEZJbGRxS0hOTGEtMTVUWThjTFF1TC1IUE1TR0tNUjVack1TNVBqUG1mZEl6U01LbTgxSXhrd20?oc=5",
+          "region": "非洲"
+        }
+      ]
+    }
+  ]
+},
+{
   "id": "014",
   "date": "2026-12-11",
   "period": "2026.12.07 – 2026.12.13",
