@@ -446,7 +446,8 @@ window.COLUMNS = [
       154,
       179,
       187,
-      188
+      188,
+      206
     ],
     "autoNews": [
       "001-13",
@@ -506,7 +507,8 @@ window.COLUMNS = [
       154,
       179,
       187,
-      188
+      188,
+      206
     ],
     "manualNewsAdd": [],
     "manualNewsDel": [],
