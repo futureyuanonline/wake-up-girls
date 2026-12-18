@@ -8,7 +8,7 @@
 ## 栏目与入口
 - 最新一期：https://yuanxiuzhong.com/i/015
 - 往期归档：https://yuanxiuzhong.com/archive.html
-- 作品库（211 件）：https://yuanxiuzhong.com/works.html
+- 作品库（217 件）：https://yuanxiuzhong.com/works.html
 - 专栏（按议题）：https://yuanxiuzhong.com/columns.html
 - sitemap：https://yuanxiuzhong.com/sitemap.xml ｜ RSS：https://yuanxiuzhong.com/feed.xml
 
