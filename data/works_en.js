@@ -2,6 +2,21 @@
    英文名：按 zh 标题匹配，找不到时回退中文。
    PD_LINKS：公版作品（进入公有领域）的合法免费下载/阅读链接。 */
 window.WORKS_EN = {
+  "《女权辩护》": { t: "A Vindication of the Rights of Woman", c: "Mary Wollstonecraft" },
+  "《女性的奥秘》": { t: "The Feminine Mystique", c: "Betty Friedan" },
+  "《性政治》": { t: "Sexual Politics", c: "Kate Millett" },
+  "《女性、种族与阶级》": { t: "Women, Race and Class", c: "Angela Y. Davis" },
+  "《女性主义理论：从边缘到中心》": { t: "Feminist Theory: From Margin to Center", c: "bell hooks" },
+  "《姐妹局外人》": { t: "Sister Outsider", c: "Audre Lorde" },
+  "《黑人女性主义思想》": { t: "Black Feminist Thought", c: "Patricia Hill Collins" },
+  "《性别麻烦》": { t: "Gender Trouble", c: "Judith Butler" },
+  "《类人猿、赛博格和女人》": { t: "Simians, Cyborgs, and Women", c: "Donna J. Haraway" },
+  "《迈向女性主义的国家理论》": { t: "Toward a Feminist Theory of the State", c: "Catharine A. MacKinnon" },
+  "《父权制与资本主义》": { t: "Patriarchy and Capitalism", c: "Chizuko Ueno" },
+  "《浮出历史地表：现代妇女文学研究》": { t: "Emerging from the Horizon of History", c: "Meng Yue & Dai Jinhua" },
+  "《Down Girl：厌女的逻辑》": { t: "Down Girl: The Logic of Misogyny", c: "Kate Manne" },
+  "《女性与权力》": { t: "Women & Power: A Manifesto", c: "Mary Beard" },
+  "《看不见的女性》": { t: "Invisible Women", c: "Caroline Criado Perez" },
     "《疯了！我女友是女性主义者》": { t: "My Crazy Feminist Girlfriend", c: "Keiichi Kobayashi" },
   "《女人，未知》": { t: "The Woman, Unknown", c: "May el-Toukhy" },
   "《芭比》": { t: "Barbie", c: "Greta Gerwig" },

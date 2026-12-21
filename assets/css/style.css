@@ -1243,3 +1243,21 @@ nav.menu a { margin-left: 14px; letter-spacing: 0; }
 /* 英文导航较长：隐藏品牌副标并压缩间距，避免折行（2026-12-11） */
 html[lang="en"] .brand .tag { display: none; }
 html[lang="en"] nav.menu a { margin-left: 12px; }
+
+/* ---------- 每周一句：女性主义学术著作摘录（2026-12-21） ---------- */
+.weekly-quote { padding: 30px 0 8px; }
+.wq-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px 12px; border-top: 1px solid var(--line); padding-top: 20px; margin-bottom: 12px; }
+.wq-label { font-size: 12.5px; letter-spacing: 2px; color: var(--brick); font-weight: 700; }
+.wq-en-label { font-size: 10.5px; letter-spacing: 2.2px; color: var(--ink-3); text-transform: uppercase; }
+.wq-all { margin-left: auto; font-size: 12.5px; color: var(--brick); text-decoration: none; white-space: nowrap; }
+.wq-all:hover { text-decoration: underline; }
+.wq-body { margin: 0; border-left: 3px solid var(--gold); padding-left: 18px; }
+.wq-zh { font-family: var(--serif); font-size: clamp(20px, 2.6vw, 30px); font-weight: 800; line-height: 1.65; letter-spacing: .3px; color: var(--ink); }
+.wq-en { font-family: var(--serif); font-style: italic; font-size: clamp(13px, 1.35vw, 16px); line-height: 1.7; color: var(--ink-2); margin-top: 6px; }
+.wq-source { font-size: 12.5px; line-height: 1.7; color: var(--ink-2); margin-top: 12px; }
+.wq-note { font-size: 11px; line-height: 1.6; color: var(--ink-3); margin-top: 4px; }
+@media (max-width: 700px) {
+  .weekly-quote { padding-top: 22px; }
+  .wq-body { padding-left: 13px; }
+  .wq-all { margin-left: 0; }
+}
