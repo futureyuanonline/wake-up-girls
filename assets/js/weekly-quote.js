@@ -18,7 +18,17 @@
   var zh = document.getElementById("wqZh");
   var en = document.getElementById("wqEn");
   var src = document.getElementById("wqSource");
-  if (zh) zh.textContent = "“" + q.zh + "”";
+  if (zh) {
+    zh.textContent = "";
+    /* 手工断行（data/quotes.js 的 lines）：在语义停顿处换行，避免把词拆开 */
+    var zlines = (q.lines && q.lines.length) ? q.lines : ["“" + q.zh + "”"];
+    zlines.forEach(function (line) {
+      var s = document.createElement("span");
+      s.className = "wq-line";
+      s.textContent = line;
+      zh.appendChild(s);
+    });
+  }
   if (en) en.textContent = q.en;
 
   function fit() {
@@ -28,12 +38,15 @@
         ? q.cite
         : "— " + q.author + "《" + q.title.replace(/^《|》$/g, "") + "》· " + q.cite;
     }
-    /* 中文按字数，英文按约 2.15 个字符 = 1 个汉字宽度估 */
-    var units = isEn ? Math.round(q.en.length / 2.15) : q.zh.length;
-    box.setAttribute("data-len", units <= 12 ? "xs" : units <= 18 ? "s" : units <= 24 ? "m" : units <= 33 ? "l" : "xl");
+    /* 中文按「最长一行的字数」，英文按约 2.15 个字符 = 1 个汉字宽度估 */
+    var zlines2 = (q.lines && q.lines.length) ? q.lines : [q.zh];
+    var maxLine = zlines2.reduce(function (m, x) { return Math.max(m, x.length); }, 0);
+    var units = isEn ? Math.round(q.en.length / 2.15) : maxLine;
+    box.setAttribute("data-len", units <= 8 ? "xs" : units <= 10 ? "s" : units <= 14 ? "m" : units <= 17 ? "l" : "xl");
   }
 
   fit();
+  box.setAttribute("aria-label", q.zh + " — " + q.author + "《" + q.title.replace(/^《|》$/g, "") + "》");
   box.setAttribute("data-quote-id", q.id);
   box.setAttribute("data-quote-week", String(week));
 

@@ -7,6 +7,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "woolf-room",
     zh: "一个女人要写小说，必须有钱，和一间自己的房间。",
+    lines: ["“一个女人要写小说，", "必须有钱，和一间自己的房间。”"],
     en: "A woman must have money and a room of her own if she is to write fiction.",
     author: "弗吉尼亚·伍尔夫",
     authorEn: "Virginia Woolf",
@@ -18,6 +19,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "beauvoir-becomes",
     zh: "女人不是生来就是女人，而是逐渐成为女人。",
+    lines: ["女人不是生来就是女人，", "而是逐渐成为女人。"],
     en: "One is not born, but rather becomes, woman.",
     author: "西蒙娜·德·波伏娃",
     authorEn: "Simone de Beauvoir",
@@ -29,6 +31,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "butler-stylization",
     zh: "性别是身体的反复风格化……",
+    lines: ["性别是身体的", "反复风格化……"],
     en: "Gender is the repeated stylization of the body…",
     author: "朱迪斯·巴特勒",
     authorEn: "Judith Butler",
@@ -40,6 +43,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "lorde-tools",
     zh: "主人的工具，永远拆不掉主人的房子。",
+    lines: ["主人的工具，", "永远拆不掉主人的房子。"],
     en: "The master's tools will never dismantle the master's house.",
     author: "奥德丽·洛德",
     authorEn: "Audre Lorde",
@@ -51,6 +55,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "hooks-oppression",
     zh: "女性主义是一场终结性别歧视压迫的斗争。",
+    lines: ["女性主义是一场终结", "性别歧视压迫的斗争。"],
     en: "Feminism is a struggle to end sexist oppression.",
     author: "贝尔·胡克斯",
     authorEn: "bell hooks",
@@ -62,6 +67,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "haraway-cyborg",
     zh: "我宁愿做赛博格，也不做女神。",
+    lines: ["我宁愿做赛博格，", "也不做女神。"],
     en: "I would rather be a cyborg than a goddess.",
     author: "唐娜·哈拉维",
     authorEn: "Donna J. Haraway",
@@ -73,6 +79,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "collins-knowledge",
     zh: "黑人女性主义思想展现了黑人女性作为知识行动者的新兴力量。",
+    lines: ["黑人女性主义思想", "展现了黑人女性作为", "知识行动者的新兴力量。"],
     en: "Black feminist thought demonstrates Black women's emerging power as agents of knowledge.",
     author: "帕特里夏·希尔·柯林斯",
     authorEn: "Patricia Hill Collins",
@@ -84,6 +91,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "manne-law-enforcement",
     zh: "厌女是父权制的“执法机关”。",
+    lines: ["厌女是父权制的", "“执法机关”。"],
     en: "Misogyny is the “law enforcement” branch of patriarchy.",
     author: "凯特·曼恩",
     authorEn: "Kate Manne",
@@ -95,6 +103,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "beard-voice",
     zh: "女性的声音，与由演讲、辩论和评论构成的公共领域之间，有一种文化上别扭的关系。",
+    lines: ["女性的声音，与由演讲、辩论", "和评论构成的公共领域之间，", "有一种文化上别扭的关系。"],
     en: "…the culturally awkward relationship between the voice of women and the public sphere of speech-making, debate and comment.",
     author: "玛丽·比尔德",
     authorEn: "Mary Beard",
@@ -106,6 +115,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "hooks-classroom",
     zh: "教室仍然是学院里最激进的、充满可能性的空间。",
+    lines: ["教室仍然是学院里最激进的、", "充满可能性的空间。"],
     en: "The classroom remains the most radical space of possibility in the academy.",
     author: "贝尔·胡克斯",
     authorEn: "bell hooks",
@@ -117,6 +127,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "adichie-feminist",
     zh: "女性主义者，是会说“是的，今天的性别现状有问题，我们必须改变它，我们必须做得更好”的男男女女。",
+    lines: ["女性主义者，是会说“是的，今天的", "性别现状有问题，我们必须改变它，", "我们必须做得更好”的男男女女。"],
     en: "A feminist is a man or a woman who says, “Yes, there's a problem with gender as it is today and we must fix it, we must do better.”",
     author: "奇玛曼达·恩戈兹·阿迪契",
     authorEn: "Chimamanda Ngozi Adichie",
@@ -128,6 +139,7 @@ window.WEEKLY_QUOTES = [
   {
     id: "lorde-silence",
     zh: "你的沉默不会保护你。",
+    lines: ["你的沉默", "不会保护你。"],
     en: "Your silence will not protect you.",
     author: "奥德丽·洛德",
     authorEn: "Audre Lorde",
