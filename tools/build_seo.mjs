@@ -57,7 +57,15 @@ function page({ title, desc, url, body, json }) {
 <meta property="og:title" content="${esc(title)}" />
 <meta property="og:description" content="${esc(desc)}" />
 <meta property="og:url" content="${esc(url)}" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:image" content="${SITE}/assets/img/og-cover.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Wake Up Girls 全球女性议题周报 · 她们活成了别人没写过的样子" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="${esc(title)}" />
+<meta name="twitter:description" content="${esc(desc)}" />
+<meta name="twitter:image" content="${SITE}/assets/img/og-cover.jpg" />
 ${json ? `<script type="application/ld+json">${JSON.stringify(json)}</script>` : ''}
 <style>
   :root { color-scheme: light }

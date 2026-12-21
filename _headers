@@ -8,9 +8,15 @@
 
 /*.html
   Cache-Control: max-age=0, must-revalidate
+  Content-Type: text/html; charset=utf-8
 
 /
   Cache-Control: max-age=0, must-revalidate
+  Content-Type: text/html; charset=utf-8
+
+# 无扩展名的专题页（clean URL）也补上 charset
+/afghan-women*
+  Content-Type: text/html; charset=utf-8
 
 /data/*
   Cache-Control: no-cache, no-store, must-revalidate

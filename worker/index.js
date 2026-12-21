@@ -22,6 +22,17 @@ function json(obj, status = 200) {
   });
 }
 
+/* 静态 HTML 的 Content-Type 默认没有 charset（Cloudflare 按扩展名给出 text/html）。
+   浏览器会看 <meta charset>，但有些 OpenGraph 抓取器只看 HTTP 头 → 中文可能被误解码。
+   _headers 覆盖了直接由 ASSETS 返回的 HTML；这里补上 Worker 代取的 /a/、/i/ 与兜底。 */
+function htmlUtf8(res) {
+  const ct = res.headers.get('content-type') || '';
+  if (!/^text\/html/i.test(ct) || /charset=/i.test(ct)) return res;
+  const out = new Response(res.body, res);
+  out.headers.set('content-type', 'text/html; charset=utf-8');
+  return out;
+}
+
 function esc(s) {
   return String(s == null ? '' : s)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -189,16 +200,16 @@ export default {
     if (art) {
       const u = new URL(request.url);
       u.pathname = '/seo/a-' + art[1];
-      return env.ASSETS.fetch(new Request(u.toString(), request));
+      return htmlUtf8(await env.ASSETS.fetch(new Request(u.toString(), request)));
     }
     const iss = url.pathname.match(/^\/i\/([0-9]{3})\/?$/);
     if (iss) {
       const u = new URL(request.url);
       u.pathname = '/seo/i-' + iss[1];
-      return env.ASSETS.fetch(new Request(u.toString(), request));
+      return htmlUtf8(await env.ASSETS.fetch(new Request(u.toString(), request)));
     }
 
-    const res = await env.ASSETS.fetch(request);
+    const res = htmlUtf8(await env.ASSETS.fetch(request));
 
     /* 动态详情页是 JS 渲染的空壳，正文以静态全文页为准（/i/<id>、/a/<id>）：
        这些带查询参数的地址加 noindex，避免与静态页重复收录、互相稀释排名 */
