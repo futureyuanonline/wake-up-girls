@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "items": [
     {
       "qid": "Q105393862",
@@ -829,6 +829,96 @@
       "img": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20cast%20of%20The%20Substance%20at%20TIFF%20%28cropped%29.jpg",
       "tier": "A",
       "d": "由科拉莉·法尔雅执导，2024年首映，出品国：英国。",
+      "status": "published"
+    },
+    {
+      "qid": "Q28951674",
+      "kind": "film",
+      "title": "小小港湾",
+      "creator": "伊韦塔·格罗福娃",
+      "year": 2017,
+      "country": "斯洛伐克",
+      "region": "欧洲",
+      "award": "水晶熊奖",
+      "awardQid": "Q1464094",
+      "zhwiki": false,
+      "img": "",
+      "tier": "C",
+      "needs_edit": true,
+      "d": "由伊韦塔·格罗福娃执导，2017年获水晶熊奖。",
+      "status": "published"
+    },
+    {
+      "qid": "Q26390976",
+      "kind": "film",
+      "title": "无主之城",
+      "creator": "拉利萨·佩卓瓦",
+      "year": 2016,
+      "country": "保加利亚",
+      "region": "欧洲",
+      "award": "洛迦诺金豹",
+      "awardQid": "Q1700510",
+      "zhwiki": false,
+      "img": "",
+      "tier": "C",
+      "needs_edit": true,
+      "d": "由拉利萨·佩卓瓦执导，2016年获洛迦诺金豹。",
+      "status": "published"
+    },
+    {
+      "qid": "Q134273531",
+      "kind": "film",
+      "title": "虎毒不",
+      "creator": "陈小娟",
+      "year": 2024,
+      "country": "香港",
+      "region": "东亚",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由陈小娟执导，2024年首映，出品国：香港。",
+      "status": "published"
+    },
+    {
+      "qid": "Q130288104",
+      "kind": "film",
+      "title": "我谈的那场恋爱",
+      "creator": "何妙祺",
+      "year": 2024,
+      "country": "香港",
+      "region": "东亚",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由何妙祺执导，2024年首映，出品国：香港。",
+      "status": "published"
+    },
+    {
+      "qid": "Q105095346",
+      "kind": "film",
+      "title": "一切始于一见钟情",
+      "creator": "凡妮莎·卡斯威尔",
+      "year": 2023,
+      "country": "英国",
+      "region": "欧洲",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由凡妮莎·卡斯威尔执导，2023年首映，出品国：英国。",
+      "status": "published"
+    },
+    {
+      "qid": "Q117753851",
+      "kind": "film",
+      "title": "如何做爱",
+      "creator": "莫莉·曼宁·沃克",
+      "year": 2023,
+      "country": "英国",
+      "region": "欧洲",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由莫莉·曼宁·沃克执导，2023年首映，出品国：英国。",
       "status": "published"
     }
   ]

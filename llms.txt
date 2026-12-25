@@ -3,27 +3,26 @@
 > 用证据读性别。每期从全球十个地区、用当地语言的公开来源采集女性议题新闻，写成中文摘要并附原始链接；
 > 同时维护一个女性创作作品库（电影 / 图书 / 艺术）。
 
-最近更新：2026-12-21 ｜ 最新一期：第 015 期（2026.12.14 – 2026.12.20）
+最近更新：2026-12-25 ｜ 最新一期：第 016 期（2026.12.21 – 2026.12.27）
 
 ## 栏目与入口
-- 最新一期：https://yuanxiuzhong.com/i/015
+- 最新一期：https://yuanxiuzhong.com/i/016
 - 往期归档：https://yuanxiuzhong.com/archive.html
-- 作品库（217 件）：https://yuanxiuzhong.com/works.html
+- 作品库（238 件）：https://yuanxiuzhong.com/works.html
 - 专栏（按议题）：https://yuanxiuzhong.com/columns.html
 - sitemap：https://yuanxiuzhong.com/sitemap.xml ｜ RSS：https://yuanxiuzhong.com/feed.xml
 
-## 第 015 期全部条目（11 条，静态全文页可直读）
-- [欧盟在塞拉利昂启动女性权利项目纪念人权日](https://yuanxiuzhong.com/a/015-1) — 国际 · 非洲 · 来源：EEAS
-- [联合国妇女署呼吁将阿富汗女性权利置于每次接触优先](https://yuanxiuzhong.com/a/015-2) — 国际 · 全球 · 来源：UN Women
-- [加拿大三女子举“安大略女性说不”牌被捕案进入宪章审理](https://yuanxiuzhong.com/a/015-3) — 政策与法律 · 北美 · 来源：CBC
-- [哥伦比亚宪法法院命令保障卡塔赫纳监狱跨性别女性健康与权利](https://yuanxiuzhong.com/a/015-4) — 政策与法律 · 拉美 · 来源：Pulzo
-- [巴西参议员索拉娅·特罗尼克离任前强调为女性权益辩护](https://yuanxiuzhong.com/a/015-5) — 政策与法律 · 拉美 · 来源：São Gonçalo Agora
-- [莫香农谷移民拘留所女性被转入单独监禁引发担忧](https://yuanxiuzhong.com/a/015-6) — 健康与权益 · 北美 · 来源：TribLIVE.com
-- [韩国始兴产业园女性职业中心获性别平等部最高A级评价](https://yuanxiuzhong.com/a/015-7) — 职场平等 · 东亚 · 来源：경기경제신문
-- [反堕胎运动正试图将女性选票拉入美国政治博弈](https://yuanxiuzhong.com/a/015-8) — 生育权利 · 北美 · 来源：Abortion, Every Day | Jessica Valenti
-- [墨西哥城2026年共同投资计划强化33个社区项目以推动妇女自治](https://yuanxiuzhong.com/a/015-9) — 社会 · 拉美 · 来源：CDMX
-- [津巴布韦呼吁男性带头反对基于性别的暴力](https://yuanxiuzhong.com/a/015-10) — 社会 · 非洲 · 来源：Herald.co.zw
-- [尼日利亚招募女性人权捍卫者参与数字民主韧性实验室](https://yuanxiuzhong.com/a/015-11) — 科技与公益 · 非洲 · 来源：Naija Feminists Media
+## 第 016 期全部条目（10 条，静态全文页可直读）
+- [伊朗女性在生活和死刑面前遭遇不平等](https://yuanxiuzhong.com/a/016-1) — 国际 · 中东 · 来源：The Conversation
+- [印度女性法官纳加拉特纳有望成为该国首位女首席大法官](https://yuanxiuzhong.com/a/016-2) — 政策与法律 · 南亚 · 来源：Varnam Malaysia
+- [韩国性别平等部建议改善多项政策以促进性别平等](https://yuanxiuzhong.com/a/016-3) — 政策与法律 · 东亚 · 来源：베이비뉴스
+- [巴西面临挑战：让所有遭受暴力的女性获得服务](https://yuanxiuzhong.com/a/016-4) — 政策与法律 · 拉美 · 来源：RADAR DIGITAL BRASÍLIA
+- [马来西亚人权委员会赞扬禁止有害女性割礼的新规](https://yuanxiuzhong.com/a/016-5) — 健康与权益 · 东南亚 · 来源：CodeBlue
+- [墨西哥将妇女权利手册翻译成67种土著语言](https://yuanxiuzhong.com/a/016-6) — 文化 · 拉美 · 来源：Sin Embargo
+- [美国加州将举办‘女性权利即人权’展览](https://yuanxiuzhong.com/a/016-7) — 文化 · 北美 · 来源：Claremont COURIER
+- [1970年代为女权发声的女孩成为顶级律师](https://yuanxiuzhong.com/a/016-8) — 社会 · 全球 · 来源：The Independent
+- [天空体育获女子巡回赛转播权 首个女子巡回赛将举行](https://yuanxiuzhong.com/a/016-9) — 体育 · 欧洲 · 来源：Sky Sports
+- [女性夜间外出后背包上发现追踪标签](https://yuanxiuzhong.com/a/016-10) — 科技与公益 · 全球 · 来源：BBC
 
 
 ## 专栏
