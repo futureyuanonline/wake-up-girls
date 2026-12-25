@@ -937,6 +937,62 @@
       "needs_edit": true,
       "d": "由桑纳·伦肯执导，2015年获水晶熊奖。",
       "status": "published"
+    },
+    {
+      "qid": "Q134351042",
+      "kind": "film",
+      "title": "诗 (电影)",
+      "creator": "许鞍华",
+      "year": 2023,
+      "country": "香港",
+      "region": "东亚",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由许鞍华执导，2023年首映，出品国：香港。",
+      "status": "published"
+    },
+    {
+      "qid": "Q115234004",
+      "kind": "film",
+      "title": "灯火阑珊",
+      "creator": "曾宪宁",
+      "year": 2023,
+      "country": "香港",
+      "region": "东亚",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由曾宪宁执导，2023年首映，出品国：香港。",
+      "status": "published"
+    },
+    {
+      "qid": "Q108940271",
+      "kind": "film",
+      "title": "喜干会",
+      "creator": "爱黛儿·林",
+      "year": 2023,
+      "country": "英国",
+      "region": "欧洲",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由爱黛儿·林执导，2023年首映，出品国：英国。",
+      "status": "published"
+    },
+    {
+      "qid": "Q113135527",
+      "kind": "film",
+      "title": "Saltburn",
+      "creator": "埃默拉尔德·芬内尔",
+      "year": 2023,
+      "country": "英国",
+      "region": "欧洲",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由埃默拉尔德·芬内尔执导，2023年首映，出品国：英国。",
+      "status": "published"
     }
   ]
 }
