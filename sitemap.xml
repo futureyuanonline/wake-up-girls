@@ -1281,6 +1281,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://yuanxiuzhong.com/work.html?i=238</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://yuanxiuzhong.com/column.html?id=body</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>

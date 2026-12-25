@@ -713,4 +713,7 @@ window.WORKS = [
   { c:"film", title:"《如何做爱》", creator:"莫莉·曼宁·沃克", year:2023, country:"英国", region:"欧洲",
     d:"由莫莉·曼宁·沃克执导，2023年首映，出品国：英国。",
     tags:["自动收录", "Q117753851"] },
+  { c:"film", title:"《姊妹情殇》", creator:"桑纳·伦肯", year:2015, country:"瑞典", region:"欧洲",
+    d:"由桑纳·伦肯执导，2015年获水晶熊奖。",
+    tags:["自动收录", "Q20899514"] },
 ];
