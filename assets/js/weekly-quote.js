@@ -1,5 +1,6 @@
 /* 每周一句：按周轮换 data/quotes.js 里的女性主义著作摘录。
- * 位置：首页首屏主标语（#weeklyQuote）。以 2026-12-21（周一）为第 0 周。
+ * 位置：首页首屏主标语（#weeklyQuote）。以 2026-12-18（周五，周报出刊日）为第 0 周。
+ * 即 12-25 出刊的这一期开始用第 1 条；之后每周五随周报换。
  * 中文译文为主、英文原文为辅；英文界面下反过来。
  * 出处（作者、原书名、出版社/年份、页码）逐条显示；完整清单见 quotes.html。
  */
@@ -10,7 +11,7 @@
 
   var now = new Date();
   var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  var base = Date.UTC(2026, 11, 21); // 2026-12-21 Monday, local date
+  var base = Date.UTC(2026, 11, 18); // 2026-12-18 Friday, aligned to the Friday issue
   var week = Math.floor((today - base) / 604800000);
   var idx = ((week % list.length) + list.length) % list.length;
   var q = list[idx];
