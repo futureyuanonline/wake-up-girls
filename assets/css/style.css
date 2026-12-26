@@ -1331,6 +1331,8 @@ html[lang="en"] .wq-note { display: none; }
 .mop-share-btns .btn[disabled] { opacity: .55; cursor: wait; }
 .mop-share-preview { display: block; justify-self: end; width: 100%; max-width: 250px; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
 .mop-share-preview img { display: block; width: 100%; height: auto; }
+.mop-share-mini { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 18px 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--wall); }
+.mop-share-title { font-family: var(--serif); font-size: 20px; font-weight: 800; color: var(--ink); }
 
 @media (max-width: 800px) {
   .mop-layout { grid-template-columns: minmax(0, 1fr); gap: 22px; }
