@@ -18,6 +18,9 @@
 /afghan-women*
   Content-Type: text/html; charset=utf-8
 
+/shop-mop*
+  Content-Type: text/html; charset=utf-8
+
 /data/*
   Cache-Control: no-cache, no-store, must-revalidate
   Pragma: no-cache
