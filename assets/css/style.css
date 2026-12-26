@@ -1292,3 +1292,45 @@ html[lang="en"] .wq-note { display: none; }
   html[lang="en"] .hero-head.wq-headline[data-len="xl"] .wq-en { font-size: clamp(16px, 4.8vw, 22px); }
   .wq-all { margin-left: 0; }
 }
+
+/* Shop · 本站自营 */
+.shop-selfrun { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 26px; align-items: center; margin: 14px 0 30px; padding: 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--wall); }
+.shop-selfrun-photo { display: block; overflow: hidden; border-radius: 10px; background: #fff; aspect-ratio: 1 / 1; }
+.shop-selfrun-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.shop-selfrun-body h2 { font-family: var(--serif); font-size: 30px; line-height: 1.25; margin: 2px 0 8px; }
+.shop-selfrun-body h2 a { color: var(--ink); text-decoration: none; }
+.shop-selfrun-body h2 a:hover { color: var(--brick); }
+.shop-kicker { font-size: 12px; letter-spacing: 1px; color: var(--brick); margin-bottom: 4px; }
+.shop-selfrun-price { font-family: var(--serif); font-size: 30px; font-weight: 900; color: var(--brick); line-height: 1.2; margin: 10px 0 2px; }
+.shop-selfrun-price span { font-family: inherit; font-size: 14px; font-weight: 500; color: var(--ink-2); margin-left: 4px; }
+.shop-selfrun-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.shop-selfrun-cta .btn { padding: 9px 22px; }
+.shop-selfrun-body .muted { font-size: 15px; line-height: 1.85; }
+
+/* Shop · 好老公拖把详情 */
+.mop-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 34px; align-items: start; }
+.mop-gallery, .mop-info { min-width: 0; }
+.mop-main-photo { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fff; aspect-ratio: 1 / 1; }
+.mop-main-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mop-thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.mop-thumbs img { display: block; width: 100%; height: auto; min-width: 0; aspect-ratio: 1 / 1; object-fit: cover; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.mop-info h2 { font-family: var(--serif); font-size: 34px; line-height: 1.25; margin: 8px 0 8px; }
+.mop-flag { display: inline-block; font-size: 12px; letter-spacing: 1px; color: var(--brick); border: 1px solid currentColor; border-radius: 999px; padding: 5px 12px; line-height: 1.5; }
+.mop-price { font-family: var(--serif); font-size: 46px; font-weight: 900; color: var(--brick); line-height: 1.2; margin: 18px 0 2px; }
+.mop-price small { font-size: 15px; font-family: inherit; font-weight: 500; color: var(--ink-2); margin-left: 6px; }
+.mop-fine { font-size: 12.5px; line-height: 1.8; color: var(--ink-3); margin: 8px 0 0; }
+.mop-points { margin: 14px 0 12px; padding-left: 20px; font-size: 15px; line-height: 2; color: var(--ink-2); }
+.mop-points li { margin-bottom: 2px; }
+.mop-info .btn { margin-top: 10px; }
+
+@media (max-width: 800px) {
+  .mop-layout { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .shop-selfrun { grid-template-columns: 170px minmax(0, 1fr); gap: 16px; padding: 12px; }
+  .shop-selfrun-body h2 { font-size: 24px; }
+}
+@media (max-width: 560px) {
+  .shop-selfrun { grid-template-columns: 1fr; }
+  .shop-selfrun-photo { max-width: 320px; }
+  .mop-info h2 { font-size: 28px; }
+  .mop-price { font-size: 38px; }
+}

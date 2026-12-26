@@ -21,7 +21,7 @@ const DIST = path.join(ROOT, 'dist')
 /* 要发布的单文件（存在才复制） */
 const FILES = [
   'index.html', 'archive.html', 'issue.html', 'news.html',
-  'works.html', 'work.html', 'about.html', 'subscribe.html', 'submit.html', 'shop.html', 'detail.html', 'columns.html', 'ventures.html', 'column.html',
+'works.html', 'work.html', 'about.html', 'subscribe.html', 'submit.html', 'shop.html', 'shop-mop.html', 'detail.html', 'columns.html', 'ventures.html', 'column.html',
   'quotes.html',
   'afghan-women.html', 'afghan-women-hant.html', 'afghan-women-en.html',
   '404.html', '_headers', '_redirects', 'robots.txt', 'sitemap.xml',
