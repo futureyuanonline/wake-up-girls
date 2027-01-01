@@ -1320,6 +1320,11 @@ function sourceBlock(item, title) {
   h += ' · <a href="' + esc(cnSearch(title)) + '" target="_blank" rel="noopener" style="color:var(--accent);">' + esc(t('item.search_cn')) + "</a>";
   h += "</p>";
   if (agg) h += '<p class="muted" style="font-size:12.5px;">' + esc(t('item.agg_note')) + "</p>";
+  (item.additionalSources || []).forEach(function (source) {
+    if (source.url && /^https:\/\//.test(source.url)) {
+      h += '<p><a href="' + esc(source.url) + '" target="_blank" rel="noopener" style="color:var(--accent);">' + esc(source.src || source.url) + "</a></p>";
+    }
+  });
   return h;
 }
 

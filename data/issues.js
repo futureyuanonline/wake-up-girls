@@ -63,26 +63,37 @@ window.ISSUES = [
           },
           {
             "id": "017-2",
-            "t": "德国法院裁定索马里妇女权利在法兰克福受侵犯",
-            "d": "德国一法院认定，一名索马里妇女在法兰克福遭遇权利侵犯，这一裁定为移民背景下的妇女保护提供了司法先例。",
+            "t": "德国联邦宪法法院：两名女性在机场庇护程序中未获有效司法救济",
+            "d": "德国联邦宪法法院12月30日公布两份裁定，认定法兰克福行政法院在机场加速庇护程序中拒绝两名女性的临时司法保护申请，侵犯其获得有效司法救济的基本权利。",
             "body": [
-              "德国法院在一起案件中裁定，一名索马里妇女在法兰克福的权利受到侵犯。案件由安纳多卢通讯社报道，具体侵权行为涉及个人权利或程序保障等方面。",
-              "该案凸显移民女性在欧洲司法体系中可能面临的特殊脆弱性，包括语言障碍、对法律程序不熟悉以及庇护与社会服务衔接不足。德国法院的裁定可能为类似案件确立参照。",
-              "欧洲国家在宣称保护妇女权利时，往往难以覆盖移民和少数族裔女性。这一判决把“妇女权利”从抽象口号拉回具体司法裁判，但也提醒各国需要更友善的跨文化法律援助机制。"
+              "2026年12月30日，德国联邦宪法法院公布两份12月21日作出的裁定（2 BvR 1735/26、2 BvR 1788/26），支持两名庇护申请者的宪法申诉。",
+              "法院认定，法兰克福行政法院在机场加速庇护程序中拒绝她们的临时司法保护申请，未充分进行独立审查，侵犯二人依《基本法》第19条第4款享有的有效司法救济权。",
+              "裁定涉及司法审查与程序保障，并不等于法院已授予二人庇护。对当事人国籍存在不同认定，本文不作确定性描述。",
+              "勘误（2027-01-01）：原文误写为一名索马里女性，且未明确具体被侵犯的权利。现根据联邦宪法法院公告更正为两名女性、有效司法救济权，并厘清该裁定不代表获批庇护。"
             ],
-            "why": "一个欧洲法院为索马里妇女的遭遇作出裁定，把移民女性的权利从政策口号变成了可执行判决。",
+            "why": "当庇护程序被加速时，申请者仍需要真正获得充分而独立的司法审查。这两份裁定具体呈现了程序保障的重要性。",
             "en": {
-              "t": "German court rules Somali woman's rights violated in Frankfurt",
-              "d": "A German court found that a Somali woman's rights were violated in Frankfurt, setting a judicial precedent for migrant women's protection.",
+              "t": "German Constitutional Court: two women denied effective judicial protection in airport asylum proceedings",
+              "d": "On 30 December 2026, Germany’s Federal Constitutional Court published two decisions finding that the Frankfurt Administrative Court violated two women’s fundamental right to effective judicial protection when denying interim relief in expedited airport asylum proceedings.",
               "body": [
-                "A German court ruled that a Somali woman's rights were violated in Frankfurt, as reported by Anadolu Agency. The specific violation concerned personal or procedural rights.",
-                "The case highlights the vulnerability of migrant women in European legal systems, including language barriers and unfamiliarity with procedures. The ruling may serve as a reference for similar cases."
-              ]
+                "On 30 December 2026, Germany’s Federal Constitutional Court published two decisions issued on 21 December (2 BvR 1735/26 and 2 BvR 1788/26), upholding the constitutional complaints of two asylum applicants.",
+                "The court found that the Frankfurt Administrative Court had denied their requests for interim judicial protection in expedited airport asylum proceedings without adequately conducting an independent review, infringing their right to effective judicial protection under Article 19(4) of the Basic Law.",
+                "The decisions concern judicial review and procedural safeguards; they do not grant the applicants asylum. Their nationality is disputed, so this article does not state it definitively.",
+                "Correction (2027-01-01): The original article referred to one Somali woman without identifying the specific right infringed. We have corrected the number of applicants and identified the right to effective judicial protection, clarifying that the decisions did not grant asylum."
+              ],
+              "why": "Accelerating asylum procedures must not undermine applicants’ meaningful access to thorough, independent judicial review. These decisions illustrate why procedural safeguards matter."
             },
             "img": "assets/img/womens-rights.png",
-            "src": "UA.NEWS",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHpsQTNxT3dsaXpSRUpwQnZMYk9UdnJTWXltVGhqdEIwSzZBMVU3Z09PNDFzVjBGOEZaSXJpcnVTYmtmbHV5djV3YVF4cnRoVmVzZ21lTjBFaEEzZE9QaGF1WjY3ZngyZVVsR2puVDFfRmpOekprUXo1NVR2OEc5R1VOeU0zcGJYUzZNU200NkhNNkhYcTU3eDhNdTM1WVkzUGxlVFgzTWVycVFveXdF?oc=5",
-            "region": "欧洲"
+            "src": "Bundesverfassungsgericht · 2026-12-30",
+            "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-085.html?callerId=148438&cl2HtmlFragments_Verfahrensart=bvn+bvm+bvr+bvr+bvc+bvr+bvh+vz+bvn+bvr+bvf+bvf+pbvu",
+            "region": "欧洲",
+            "additionalSources": [
+              {
+                "src": "Tagesschau · 2026-12-30",
+                "url": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html"
+              }
+            ],
+            "modified": "2027-01-01"
           },
           {
             "id": "017-3",
@@ -190,26 +201,31 @@ window.ISSUES = [
         "items": [
           {
             "id": "017-7",
-            "t": "巴西Ligue 180反家暴咨询量翻倍",
-            "d": "巴西妇女服务热线 Ligue 180 接到的关于暴力侵害妇女的指导请求在统计期内翻倍，显示求助需求上升或宣传覆盖面扩大。",
+            "t": "巴西妇女热线：紧急保护令和专门警局的咨询记录逾翻倍",
+            "d": "巴西妇女部统计，2026年12月1日至27日，Ligue 180关于紧急保护令和专门妇女警局的指导记录合计4,739条，去年同期为2,348条；热线总服务次数同比增长10.4%。",
             "body": [
-              "巴西妇女服务热线 Ligue 180 收到的关于暴力侵害妇女的咨询和指导数量在统计期内翻倍。该热线是巴西女性遭遇暴力时寻求信息和帮助的重要渠道。",
-              "咨询量上升可能与宣传力度加大、公众对家庭暴力认识提高有关，也可能反映实际暴力事件增加。巴西长期面临较高的杀害女性案件数量，热线在早期干预和转介服务中作用关键。",
-              "咨询量翻倍不应简单解读为“问题恶化”，也可能是更多女性敢于求助。但若缺乏后续庇护所、法律援助和心理支持，热线可能只是第一步。这一现象拉响了对支持系统承载力的警报。"
+              "巴西妇女部2026年12月29日公布，12月1日至27日，Ligue 180关于紧急保护令及专门妇女警局的指导记录合计4,739条，较2025年同期2,348条增长101.8%。这是两类保护措施的咨询指导记录，不是热线所有咨询或全部服务次数。",
+              "同期，电话和WhatsApp总服务次数为79,245次，去年同期为71,766次，同比增长10.4%；登记举报数量同比下降21.4%。服务记录、指导记录及举报记录是不同的统计指标，不能直接推断针对妇女暴力事件的实际发生率。",
+              "热线为女性提供权利信息和转介渠道。了解更多女性能否实际得到保护，还需关注后续司法、庇护及其他支持服务的可及性与效果。",
+              "勘误（2027-01-01）：原文将这两类保护措施的咨询指导记录翻倍，误写成反家暴热线咨询量总体翻倍。现补充确切统计时段、指标与同比数据，并明确热线数据不能衡量暴力发生率。"
             ],
-            "why": "一条热线的咨询量翻倍，既可能是求助意识提升，也可能意味着暴力事件同步增加，数字背后的解释很复杂。",
+            "why": "求助入口的咨询量并不直接等于暴力发生率。评估保护机制，应看咨询是否转化为实际可取得的法律与社会支持。",
             "en": {
-              "t": "Brazil's Ligue 180 domestic violence helpline sees doubled calls",
-              "d": "Calls to Brazil's women's helpline Ligue 180 doubled in the reporting period, indicating rising demand or wider outreach.",
+              "t": "Brazil’s women’s helpline: guidance records on emergency protection orders and specialised police stations more than doubled",
+              "d": "Brazil’s Ministry of Women reports 4,739 Ligue 180 guidance records on emergency protection orders and specialised women’s police stations from 1–27 December 2026, versus 2,348 a year earlier. Total telephone and WhatsApp service contacts rose 10.4%.",
               "body": [
-                "Brazil's women's helpline Ligue 180 saw the number of guidance requests about violence against women double during the period. The hotline is a key channel for women seeking information and help.",
-                "The rise may reflect greater awareness or an actual increase in violence. Brazil has long faced high femicide rates, and the helpline plays a critical role in early intervention and referral."
-              ]
+                "On 29 December 2026, Brazil’s Ministry of Women reported that Ligue 180 recorded 4,739 instances of guidance on emergency protection orders and specialised women’s police stations between 1 and 27 December, up 101.8% from 2,348 in the same period of 2025. This counts guidance about two specific protection mechanisms, not all helpline consultations or contacts.",
+                "Total telephone and WhatsApp service contacts reached 79,245, up 10.4% from 71,766 a year earlier. Registered reports fell 21.4% year on year. Contacts, guidance records and registered reports are distinct indicators and do not directly measure the prevalence of violence against women.",
+                "The helpline provides information about rights and pathways to referrals. Evaluating whether women actually gain protection also requires attention to access to and outcomes of subsequent judicial, shelter and other support services.",
+                "Correction (2027-01-01): The original article incorrectly described the doubling of guidance records about two specific protection mechanisms as a doubling of overall domestic violence helpline consultations. We have specified the reporting period, metrics and year-on-year changes and clarified that helpline data do not measure the prevalence of violence."
+              ],
+              "why": "Consultation records do not directly measure violence prevalence. To evaluate a protection mechanism, consider whether access to information translates into effective legal and social support."
             },
             "img": "assets/img/body-choice.png",
-            "src": "DF Soberano",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONHc1ZEdwVjNoOWtGNU15S1ZnMXpmaWQ3Mjg4NmxaT2d5QjJIc0FTcEZubEdrNUJUel9JQzh2a0VCWUI3WVhzNXFlQXR6VTVlVlpxOW92TS1iaUxBTTkzeFNGU0x0aXlBS3lpUTJBTEhxd1V6X3lTYk5KV0J4bENLSDJfTVptbDVCNWI5Nm05bGJwYTlEWG03SmJRcTR2OGlYMmRnalVaZl9uaGplUlkwSEUwSnVNSzM5UVg2MzlwZElTNTZIc3EyOQ?oc=5",
-            "region": "拉美"
+            "src": "Ministério das Mulheres (Brasil) · 2026-12-29",
+            "url": "https://www.gov.br/mulheres/pt-br/central-de-conteudos/noticias/2026/dezembro/ligue-180-dobra-numero-de-orientacoes-sobre-medidas-protetivas-e-delegacias-especializadas-em-dezembro",
+            "region": "拉美",
+            "modified": "2027-01-01"
           }
         ]
       },
@@ -300,17 +316,18 @@ window.ISSUES = [
           }
         ]
       }
-    ]
+    ],
+    "modified": "2027-01-01"
   },
   {
     "id": "016",
     "date": "2026-12-25",
     "period": "2026.12.21 – 2026.12.27",
     "title": "司法突破、语言赋权与安全隐忧",
-    "summary": "本期周报聚焦印度首位女性首席大法官的突破、马来西亚禁止女性割礼、墨西哥将妇女权利手册译为67种土著语言等进展，同时关注伊朗女性在法律中的不平等、追踪标签威胁女性安全等议题。",
+    "summary": "本期周报聚焦印度首位女性首席大法官的突破、马来西亚人权委员会支持医生不得实施女性生殖器切割的职业伦理规定、墨西哥将妇女权利手册译为67种土著语言等进展，同时关注伊朗女性在法律中的不平等、追踪标签威胁女性安全等议题。",
     "en": {
       "title": "Judicial Breakthroughs, Language Empowerment, and Safety Concerns",
-      "summary": "This week's edition covers India's first woman Chief Justice, Malaysia's ban on female circumcision, Mexico's translation of a women's rights handbook into 67 indigenous languages, as well as gender inequality in Iran and tracking tag threats to women's safety."
+      "summary": "This week's edition covers India's first woman Chief Justice, Malaysia’s human rights commission supporting the medical ethics rule against female genital mutilation by doctors, Mexico's translation of a women's rights handbook into 67 indigenous languages, as well as gender inequality in Iran and tracking tag threats to women's safety."
     },
     "img": "assets/img/womens-rights.png",
     "watch": {
@@ -440,26 +457,37 @@ window.ISSUES = [
         "items": [
           {
             "id": "016-5",
-            "t": "马来西亚人权委员会赞扬禁止有害女性割礼的新规",
-            "d": "马来西亚人权委员会对医疗监管机构禁止实施有害女性割礼的新规定表示肯定，认为这是保护女性身体自主权的重要一步。",
+            "t": "马来西亚人权委员会支持禁止医生实施女性生殖器切割的职业伦理规定",
+            "d": "马来西亚人权委员会2026年12月23日支持马来西亚医药理事会2025年职业伦理指引中的规定：注册医生不应实施女性生殖器切割。这并非新出台的全国性刑事禁令。",
             "body": [
-              "马来西亚人权委员会（Suhakam）公开赞扬该国医疗监管机构（MMC）近期出台的禁令，禁止医疗专业人员实施有害的女性割礼。该禁令被视为对女性生殖健康权益的保障。",
-              "女性割礼在马来西亚部分社群中仍被视为传统习俗，但对女性身体造成伤害。此前一些医疗机构允许在特定条件下进行“象征性”切割，引发争议。禁令将有助于减少此类做法在医疗场所的发生。",
-              "人权组织指出，禁令是保护女性身体自主权的重要一步，但改变根深蒂固的文化观念仍需长期努力。落实与监督将成为下一步关键。"
+              "马来西亚人权委员会（SUHAKAM）2026年12月23日发表声明，支持马来西亚医药理事会（MMC）关于禁止医生实施女性生殖器切割（FGM）的职业伦理规定。",
+              "MMC于2025年11月25日采用的职业实践伦理冲突指引（第二版）第11节指出，从伦理、医学和健康角度应禁止女性割礼。该职业规范针对注册医生；不能据此认定马来西亚近期通过了全国性刑事禁令。",
+              "SUHAKAM的声明强调妇女及女童免受伤害的权利。职业伦理规则能规范医生的行为，但非医疗场所的相关做法及规则执行仍需持续关注。",
+              "勘误（2027-01-01）：原文将上述职业伦理指引误写为近期出台的禁令，并称此前部分允许“象征性”切割，后者未获所引文件支持。现已核正规定的日期、适用对象与性质，并删除未经证实的表述。"
             ],
-            "why": "医疗专业人员参与女性割礼此前被部分允许，新禁令直接禁止这一行为，突破了过去“象征性”切割的模糊地带。",
+            "why": "职业伦理规则与全国性刑事立法不能混为一谈。保护身体自主权既需要明确医生责任，也要关注执行和非医疗场所。",
             "en": {
-              "t": "Malaysian Human Rights Commission Commends Ban on Harmful Female Circumcision",
-              "d": "Malaysia's human rights commission Suhakam praised the medical regulator's new prohibition on harmful female circumcision, calling it an important step to protect women's bodily autonomy.",
+              "t": "Malaysia’s Human Rights Commission supports medical ethics rule against female genital mutilation",
+              "d": "On 23 December 2026, Malaysia’s Human Rights Commission backed a 2025 Malaysian Medical Council ethics guideline against female genital mutilation by doctors. This was not a newly enacted nationwide criminal ban.",
               "body": [
-                "Suhakam publicly commended the Malaysian Medical Council's recent ban on healthcare professionals performing harmful female circumcision. The ban aims to protect women's reproductive health rights.",
-                "Female circumcision persists as a traditional practice in some communities, and medical involvement had been controversial. The new prohibition is seen as a key step, but changing deep-rooted cultural norms will require sustained effort."
-              ]
+                "On 23 December 2026, the Human Rights Commission of Malaysia (SUHAKAM) issued a statement supporting the Malaysian Medical Council (MMC) professional ethics prohibition on doctors performing female genital mutilation (FGM).",
+                "Section 11 of the second edition of the MMC guidelines on ethical implications of doctors in situations of professional practice conflict, adopted on 25 November 2025, states that female circumcision should be prohibited on ethical, medical and health grounds. The professional standard addresses registered doctors; it does not establish a newly enacted nationwide criminal prohibition.",
+                "SUHAKAM’s statement emphasises the rights of women and girls to protection from harm. Professional standards govern doctors’ conduct, while implementation and practices outside healthcare settings warrant continued attention.",
+                "Correction (2027-01-01): The original article described the ethics guideline as a recently introduced ban and asserted that some ‘symbolic’ cutting had previously been permitted. The cited documents do not substantiate the latter claim. We have clarified the guideline’s date, scope and nature and removed the unsupported assertion."
+              ],
+              "why": "A medical ethics standard is not synonymous with nationwide criminal legislation. Protecting bodily autonomy requires attention both to doctors’ responsibilities and to enforcement and non-medical settings."
             },
             "img": "assets/img/body-choice.png",
-            "src": "CodeBlue",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRDU3bTlLSWh0LXcxSTFOY2NHN1hNcjM2Tnd6YW9Mc2pFZFhrRjFwdE9aZDl5T2xSaW5LTS13OXFFNjc0NkVnM1k4YlFzNE0ySnB4Y3VjQmlkNk95c2gwbVZfVEdlWmJkVmNibmF5U3I3TnZycHV0eW9iTk9Vck05T0d5XzNxYkpBQUxtSDA1ZDRpQnBJTV9ldHRUbnNOMVJpRV9Uc0gySF9hN3FxX0RUeQ?oc=5",
-            "region": "东南亚"
+            "src": "SUHAKAM · 2026-12-23",
+            "url": "https://suhakam.org.my/wp-content/uploads/2026/12/Kenyataan-Media-No.-90-2026_SUHAKAM-Puji-Inisiatif-Progresif-Majlis-Perubatan-Malaysia-MMC-Dalam-Melindungi-Wanita-Dan-Kanak-Kanak-Perempuan-Daripada-Amalan-Memudaratkan.pdf",
+            "region": "东南亚",
+            "additionalSources": [
+              {
+                "src": "Malaysian Medical Council · v2/2025 §11, p.24; p.31",
+                "url": "https://mmc.gov.my/wp-content/uploads/2025/12/ETHICAL-IMPLICATIONS-OF-DOCTORS-IN-SITUATIONS-OF-PROFESSIONAL-PRACTICE-CONFLICT.pdf"
+              }
+            ],
+            "modified": "2027-01-01"
           }
         ]
       },
@@ -602,7 +630,8 @@ window.ISSUES = [
           }
         ]
       }
-    ]
+    ],
+    "modified": "2027-01-01"
   },
   {
     "id": "015",

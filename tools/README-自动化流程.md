@@ -1,6 +1,8 @@
 # 每周自动更新流程（全球视角）
 
-## 现状：三个阶段，前两阶段已实现
+## 现状：生成草稿、来源核验、批准发布
+
+自第018期起，GitHub Actions 定时任务只生成待审核草稿，不会自动提交或发信。具体操作见 [发布前核验](README-发布前核验.md)。
 
 ```
 ① 采集（已实现·无需任何密钥）      tools/fetch_news.py
@@ -16,10 +18,10 @@
    ├─ 半自动：从候选里挑 12–15 条，人工或 AI 撰写「摘要 + 3 段正文 + 英文版」
    └─ 全自动：调用 LLM API（需你的 API Key）生成同一格式 JSON
 
-③ 入库与发布
-   ├─ 追加到 data/issues.js
-   ├─ node build_i18n.mjs          → 生成繁体版
-   └─ 部署静态站（GitHub Pages / Cloudflare Pages / Vercel，可 CI 自动）
+③ 核验与发布
+   ├─ 生成待审核的 data/issues.js 与派生内容 / 繁体 / RSS / SEO 等封存草稿
+   ├─ 逐条核验原始来源、日期、范围与状态，确认精确草稿 SHA-256
+   └─ 主理人在 Publish Reviewed Weekly Issue 手动批准后才提交 main 并触发部署
 ```
 
 ## 定时运行
@@ -27,7 +29,7 @@
 | 方式 | 说明 | 前提 |
 |---|---|---|
 | Windows 任务计划程序 | 每周五 09:00 本机自动跑 `tools/fetch_news.py` | 电脑开机 |
-| GitHub Actions（推荐） | 云端 cron，每周五跑采集 + 成稿 + 提交 + 自动部署 | 网站放在 GitHub 仓库 |
+| GitHub Actions（推荐） | 云端 cron，每周五跑采集 + 成稿 + 封存草稿，人工核验通过后单独批准发布 | 网站放在 GitHub 仓库 |
 | 手动 | 每周五你说一声，我跑采集并成稿 | 无 |
 
 ## 全球视角的保障机制

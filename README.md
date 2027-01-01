@@ -1,7 +1,7 @@
 # Wake Up Girls — 全球女性议题周报（本地版）
 
 **线上地址：<https://yuanxiuzhong.com>** ｜ 仓库：<https://github.com/futureyuanonline/wake-up-girls>
-部署方式：Cloudflare Worker 静态资源（`dist/` 白名单构建）；每周五由 GitHub Actions 自动出刊并触发重新部署。
+部署方式：Cloudflare Worker 静态资源（`dist/` 白名单构建）；每周五由 GitHub Actions 自动生成待核验草稿；主理人核验原始来源并批准后，才提交并触发重新部署。
 
 公益信息类网站：每周全球女性议题新闻精选（站内完整报道）+ 女性电影/图书/艺术作品检索库。
 设计语言「浅色画廊 + 大胆色块」：暖白墙 `#F4F1EB`、墨黑 `#1D1715`、芥末黄 `#E1B62A`、砖红 `#A12627`、珊瑚粉 `#DC876F`、青绿 `#0E7587`；
@@ -38,7 +38,7 @@ wake-up-girls/
 │   ├── mobile-audit.html          逐元素检测页（iframe 定宽加载 9 个页面）
 │   ├── viewport-preview.html      指定宽度的预览页（配合截图）
 │   └── patch_mobile.py            批量补 head 元信息与移动端菜单入口
-├── .github/workflows/weekly-issue.yml   每周五自动更新周报（见 tools/README-自动化流程.md）
+├── .github/workflows/weekly-issue.yml   每周五生成待审核草稿（见 tools/README-发布前核验.md）
 └── node_modules/          opencc-js（仅构建用，发布时不需要）
 ```
 
@@ -78,6 +78,7 @@ pwsh -File tools\mobile-check.ps1 -Widths 390,430    # 自定义
 > iframe 定宽方式，或 `tools/mobile-check.ps1`。
 
 ## 每周更新周报（四步）
+> 自动流程已启用发布前核验：参见 [发布前核验](tools/README-发布前核验.md)。若手动修改，也须先完成同等来源核验后才提交 main。
 1. 打开 `data/issues.js`，复制一个期对象，改 `id`/`date`/`period`/`title`/`summary`；
 2. 每条新闻填：`id`（如 "002-1"）、`t`/`d`/`body[]`（简体全文，3 段左右）、`en:{t,d,body}`（英文版）、`src`/`url`（来源）、`region`（地区）、`img`（配图路径，如 `assets/img/vote.png`；不填则自动显示主题占位图）；
 3. 运行 `node build_i18n.mjs` 生成繁体版；

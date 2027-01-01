@@ -109,7 +109,7 @@ ${it.d ? `<blockquote>${esc(it.d)}</blockquote>` : ''}
 <h2>正文</h2>
 ${paras}
 ${it.why ? `<h2>为什么值得关注</h2><p>${esc(it.why)}</p>` : ''}
-<div class="src">原始来源：${it.url ? `<a href="${esc(it.url)}" rel="nofollow noopener">${esc(it.src || it.url)}</a>` : esc(it.src || '—')}</div>
+<div class="src">原始来源：${it.url ? `<a href="${esc(it.url)}" rel="nofollow noopener">${esc(it.src || it.url)}</a>` : esc(it.src || '—')}${(it.additionalSources || []).filter((s) => s.url && /^https:\/\//.test(s.url)).map((s) => `<br/><a href="${esc(s.url)}" rel="nofollow noopener">${esc(s.src || s.url)}</a>`).join('')}</div>
 <div class="nav"><a href="/">← 回到本周首页</a> · <a href="/issue.html?id=${esc(iss.id)}">第 ${esc(iss.id)} 期全部条目</a> · <a href="/a/${esc(id)}">本条固定链接</a></div>`
       const json = {
         '@context': 'https://schema.org',
@@ -119,7 +119,7 @@ ${it.why ? `<h2>为什么值得关注</h2><p>${esc(it.why)}</p>` : ''}
         url,
         mainEntityOfPage: url,
         datePublished: iss.date || today,
-        dateModified: iss.date || today,
+        dateModified: it.modified || iss.date || today,
         inLanguage: 'zh-CN',
         articleSection: sec.cat || '',
         author: { '@type': 'Organization', name: 'Wake Up Girls 全球女性议题周报' },
@@ -158,6 +158,7 @@ ${iss.summary ? `<p>${esc(iss.summary)}</p>` : ''}
     name: `Wake Up Girls 第 ${iss.id} 期`,
     url,
     datePublished: iss.date || today,
+    dateModified: iss.modified || undefined,
     inLanguage: 'zh-CN',
     publisher: { '@type': 'Organization', name: 'Wake Up Girls', url: SITE }
   }

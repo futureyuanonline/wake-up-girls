@@ -1,29 +1,9 @@
-# 每周五自动出刊：采集 → LLM 成稿 → 繁简同步 → 提交 → 部署 → 邮件投递
-#
-# ── 需要的仓库 Secrets / Variables ──
-#   位置：GitHub 仓库 → Settings → Secrets and variables → Actions
-#   Secrets:
-#     LLM_API_KEY        大模型 API Key（OpenAI 兼容接口）
-#     MAIL_API_KEY       邮件服务 API Key（Resend / SendGrid 任一）—— 未配置则跳过投递
-#     SUBSCRIBERS_JSON   订阅名单内容（整个 JSON 文本，形如 {"subscribers":[{"email":"a@b.com","lang":"zh-CN"}]}）
-#                        —— 名单含邮箱属隐私，不入库，改成放这里，流水线运行时才写到 data/subscribers.json
-#   Variables:
-#     LLM_BASE_URL       如 https://api.deepseek.com/v1 或 https://api.openai.com/v1
-#     LLM_MODEL          如 deepseek-chat / gpt-4o-mini
-#     MAIL_FROM          发件人，如 Wake Up Girls <news@yuanxiuzhong.com>
-#     SITE_URL           如 https://yuanxiuzhong.com
-#
-# ── 行为说明 ──
-#   * 未配置 LLM_API_KEY 时：整个流水线**优雅跳过**（记录一条 notice，运行显示成功），
-#     不会每周给你发失败邮件；配置好之后自动恢复出刊。
-#   * 未配置 MAIL_API_KEY 或订阅名单为空时：只跳过邮件投递，网站照常更新。
-#   * 网站更新靠「提交 → Cloudflare 自动重新部署」完成，无需额外步骤。
-#
-# ── 可选：发布前人工审核 ──
-#   若希望每期先人工过一眼再上线：仓库 Settings → Environments 新建 production 并添加
-#   Required reviewers（填你自己），然后把下面 job 里的 `environment: production` 取消注释。
-#   之后每周五流水线会停在「等待批准」，你在 Actions 页面点一下 Approve 才发布。
-name: Weekly Issue (Friday)
+# 每周五只生成待核验草稿，推送与邮件投递移至 Publish Reviewed Weekly Issue。
+# 生成阶段只有只读 GitHub token，不会创建分支、不提交仓库、不触发部署。
+# 草稿 artifact 可能对仓库可访问人可见；严禁包含订阅者、密钥或私密资料。
+# LLM_API_KEY / LLM_BASE_URL / LLM_MODEL / LLM_MAX_TOKENS 配置沿用原流程。
+# 审核方式见 tools/README-发布前核验.md。
+name: Weekly Issue Draft (Friday)
 
 on:
   schedule:
@@ -32,12 +12,13 @@ on:
   workflow_dispatch:          # 也可在 Actions 页面手动触发
     inputs:
       force:
-        description: '本周已有期数时仍强制再出一期（默认关闭，防止重复出刊）'
+        description: '手动重新生成草稿（仍须发布前核验，不会自动发布）'
         type: boolean
         default: false
 
 permissions:
-  contents: write
+  contents: read
+  actions: read
 
 # 同一时间只跑一个，避免手动触发与定时任务撞车
 concurrency:
@@ -45,24 +26,21 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  draft:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    # environment: production   # ← 想开启「发布前人工审核」就取消本行注释（见文件顶部说明）
     env:
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-      MAIL_API_KEY: ${{ secrets.MAIL_API_KEY }}
-      SUBSCRIBERS_JSON: ${{ secrets.SUBSCRIBERS_JSON }}
       LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://api.deepseek.com/v1' }}
       LLM_MODEL: ${{ vars.LLM_MODEL || 'deepseek-v4-pro' }}
       LLM_MAX_TOKENS: ${{ vars.LLM_MAX_TOKENS || '32000' }}
-      MAIL_FROM: ${{ vars.MAIL_FROM }}
       SITE_URL: ${{ vars.SITE_URL || 'https://yuanxiuzhong.com' }}
     steps:
       # ── 未配置密钥时的优雅跳过（只提示，不算失败） ──
       - name: 检查密钥配置
         if: env.LLM_API_KEY == ''
         run: |
-          echo "::notice title=未配置 LLM_API_KEY，本次跳过出刊::在仓库 Settings → Secrets and variables → Actions 配置 LLM_API_KEY 后，下周五自动恢复出刊。网站本身不受影响。"
+          echo "::notice title=未配置 LLM_API_KEY，本次跳过生成草稿::配置后下周五恢复生成待核验草稿，不会自动出刊。"
           {
             echo "### ⏭️ 本次跳过出刊"
             echo ""
@@ -73,53 +51,62 @@ jobs:
 
       - uses: actions/checkout@v4
         if: env.LLM_API_KEY != ''
-
-      - uses: actions/setup-node@v4
-        if: env.LLM_API_KEY != ''
         with:
-          node-version: '20'
+          persist-credentials: false
 
       - uses: actions/setup-python@v5
         if: env.LLM_API_KEY != ''
         with:
           python-version: '3.11'
 
-      - name: 安装依赖
+      - name: 检查本周是否已有发布或待审核草稿
+        id: guard
         if: env.LLM_API_KEY != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/review_gate.py guard ${{ inputs.force && '--force' || '' }}
+
+      - uses: actions/setup-node@v4
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
+        with:
+          node-version: '20'
+
+      - name: 安装依赖
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: npm install --omit=dev     # package-lock.json 不入库，故用 install（脚本只依赖标准库与 opencc-js）
 
       - name: ① 采集全球候选（按地区 × 当地语言）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: python tools/fetch_news.py
 
       - name: ② 生成新一期（LLM 撰写，含校验）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: python tools/generate_issue.py ${{ inputs.force && '--force' || '' }}
 
       # picks 去重：提示词只是建议，模型会重复推荐同一件作品（已实测踩到）。
       # --min-id 007：只修当期及之后，不动已经发出去的历史期。
       - name: ②.2 picks 跨期去重（重复的换成库中未用过的同类作品）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: python tools/fix_picks.py --min-id 007
 
       # 作品库自动收录：聚焦「全世界电影/电视节获奖作品」——奖项可核查、天然分地区，
       # 也直接支撑那句编辑判断（获了什么奖、谁导的、哪国的）。
       # 备选（新片线）：python tools/fetch_works.py --write --since 2025
       - name: ②.5 作品库自动收录（电影节获奖作品）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: python tools/fetch_awards.py --write --since 2015 --per-region 2 --allow-c
 
       # 新片线：按 Wikidata 分区抓 2020 年以来的女性创作者电影新作（实测 2025-2026 也有候选）。
       # 图书/艺术线在 Wikidata 缺中文标签、实测 0 候选，暂不跑（另找数据源后单独加）。
       - name: ②.6 作品库自动收录（新片/电影线）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         continue-on-error: true
         run: |
           python tools/fetch_works.py --write --since 2020 --per-region 2
 
       # 新作品没有真实封面时会显示空白：按 WORKS 数组给缺失条目补原创海报（p161 起）
       - name: ②.8 给新增作品补原创海报
-        if: always()
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         continue-on-error: true
         run: |
           python -m pip install --quiet pillow
@@ -128,7 +115,7 @@ jobs:
 
       # 增长检查：连续 0 新增时给 warning，避免「每周空跑没人发现」
       - name: ②.7 作品库增长检查
-        if: always()
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: |
           if git diff --quiet -- data/works.js; then
             echo "::warning::本周作品库新增 0 件——请检查 fetch_awards / fetch_works 的收录规则或数据源"
@@ -137,30 +124,30 @@ jobs:
           fi
 
       - name: ③ 同步繁体版
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: node build_i18n.mjs
 
       # 机器可读层（SEO / GEO）：JS 渲染的页面 AI 爬虫读不到，
       # 这里生成本期每条报道的静态全文页 + llms.txt + RSS，再由 worker 用 /a/<id> 暴露。
       - name: ③.4 生成机器可读层（静态全文页 / llms.txt / RSS）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: node tools/build_seo.mjs
 
       - name: ③.5 重新生成 sitemap（把新一期加进搜索引擎索引）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: node tools/build_sitemap.mjs
 
       # 专栏（data/columns.js）是按关键词把各期条目归到 5 个专栏里的，
       # 脚本不会自己跑；不放这一步的话新一期永远不会出现在专栏页。
       - name: ③.6 重新归类专栏（让新一期进入「在场/权利/发声/身体/劳动」）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: python tools/build_columns.py
 
 
       # 每周自动生成「知乎发文包」：挑 3 条可讨论的新闻，生成问题建议 + 答案草稿 + UTM 链接
       # 持续追踪页：抽取当周阿富汗相关条目 → 翻译英文 → 生成简/繁/英三语页面
       - name: ③.65 更新「阿富汗女性 · 持续追踪」页（三语）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         continue-on-error: true   # 翻译或生成失败时，不影响本期出刊与部署
         run: |
           python tools/translate_topic_en.py || echo "::warning::英文翻译失败，本次先用中文原文"
@@ -168,52 +155,24 @@ jobs:
           node tools/html2hant.mjs
 
       - name: ③.9 生成知乎发文包（供人工复制发布）
-        if: env.LLM_API_KEY != ''
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: python tools/make_zhihu_pack.py
 
-      - name: ④ 提交（触发 Cloudflare 自动部署）
-        if: env.LLM_API_KEY != ''
+      - name: 封存本期完整草稿（无发布）
+        id: prepare
+        if: env.LLM_API_KEY != '' && steps.guard.outputs.skip == 'false'
         run: |
-          git config user.name  "wake-up-girls-bot"
-          git config user.email "bot@users.noreply.github.com"
           git add -A
-          if git diff --cached --quiet; then
-            echo "本期无变更，跳过提交"
+          if git diff --cached --quiet -- data/issues.js; then
+            echo "::notice::本次未生成新期数，跳过封存，不发布。"
           else
-            git commit -m "issue: $(date -u +%F) 自动出刊"
-            git push
-          fi
-
-      - name: ⑤ 写入订阅名单（来自 Secret，不入库）
-        if: env.LLM_API_KEY != '' && env.MAIL_API_KEY != '' && env.SUBSCRIBERS_JSON != ''
-        run: |
-          printf '%s' "$SUBSCRIBERS_JSON" > data/subscribers.json
-          echo "已写入订阅名单，条目数：$(node -e "console.log(require('./data/subscribers.json').subscribers.length)")"
-
-      # 备选句清单默认只存在于运行环境里，运行结束即消失 —— 存档 + 写进运行摘要，方便选句/改写
-      - name: ⑥ 存档「为什么值得关注」备选句清单
-        if: always() && env.LLM_API_KEY != ''
-        run: |
-          if ls tools/why/why-*.md >/dev/null 2>&1; then
-            for f in tools/why/why-*.md; do
-              echo "## 📝 $(basename "$f")" >> "$GITHUB_STEP_SUMMARY"
-              echo "" >> "$GITHUB_STEP_SUMMARY"
-              cat "$f" >> "$GITHUB_STEP_SUMMARY"
-              echo "" >> "$GITHUB_STEP_SUMMARY"
-            done
-            echo "已把备选句清单写入本次运行摘要（Actions 页面该次运行底部）"
-          else
-            echo "本次没有生成备选句清单（可能校验未通过或未走到成稿步骤）"
+            python tools/review_gate.py prepare "$RUNNER_TEMP/weekly-draft"
           fi
 
       - uses: actions/upload-artifact@v4
-        if: always() && env.LLM_API_KEY != ''
+        if: steps.prepare.outputs.artifact_ready == 'true'
         with:
-          name: why-candidates
-          path: tools/why/why-*.md
-          if-no-files-found: ignore
-          retention-days: 90
-
-      - name: ⑦ 邮件投递
-        if: env.LLM_API_KEY != '' && env.MAIL_API_KEY != ''
-        run: python tools/send_newsletter.py
+          name: ${{ steps.guard.outputs.artifact_name }}
+          path: ${{ runner.temp }}/weekly-draft/
+          if-no-files-found: error
+          retention-days: 21
