@@ -3,26 +3,26 @@
 > 用证据读性别。每期从全球十个地区、用当地语言的公开来源采集女性议题新闻，写成中文摘要并附原始链接；
 > 同时维护一个女性创作作品库（电影 / 图书 / 艺术）。
 
-最近更新：2026-12-25 ｜ 最新一期：第 016 期（2026.12.21 – 2026.12.27）
+最近更新：2027-01-01 ｜ 最新一期：第 017 期（2026.12.28 – 2027.01.03）
 
 ## 栏目与入口
-- 最新一期：https://yuanxiuzhong.com/i/016
+- 最新一期：https://yuanxiuzhong.com/i/017
 - 往期归档：https://yuanxiuzhong.com/archive.html
-- 作品库（243 件）：https://yuanxiuzhong.com/works.html
+- 作品库（247 件）：https://yuanxiuzhong.com/works.html
 - 专栏（按议题）：https://yuanxiuzhong.com/columns.html
 - sitemap：https://yuanxiuzhong.com/sitemap.xml ｜ RSS：https://yuanxiuzhong.com/feed.xml
 
-## 第 016 期全部条目（10 条，静态全文页可直读）
-- [伊朗女性在生活和死刑面前遭遇不平等](https://yuanxiuzhong.com/a/016-1) — 国际 · 中东 · 来源：The Conversation
-- [印度女性法官纳加拉特纳有望成为该国首位女首席大法官](https://yuanxiuzhong.com/a/016-2) — 政策与法律 · 南亚 · 来源：Varnam Malaysia
-- [韩国性别平等部建议改善多项政策以促进性别平等](https://yuanxiuzhong.com/a/016-3) — 政策与法律 · 东亚 · 来源：베이비뉴스
-- [巴西面临挑战：让所有遭受暴力的女性获得服务](https://yuanxiuzhong.com/a/016-4) — 政策与法律 · 拉美 · 来源：RADAR DIGITAL BRASÍLIA
-- [马来西亚人权委员会赞扬禁止有害女性割礼的新规](https://yuanxiuzhong.com/a/016-5) — 健康与权益 · 东南亚 · 来源：CodeBlue
-- [墨西哥将妇女权利手册翻译成67种土著语言](https://yuanxiuzhong.com/a/016-6) — 文化 · 拉美 · 来源：Sin Embargo
-- [美国加州将举办‘女性权利即人权’展览](https://yuanxiuzhong.com/a/016-7) — 文化 · 北美 · 来源：Claremont COURIER
-- [1970年代为女权发声的女孩成为顶级律师](https://yuanxiuzhong.com/a/016-8) — 社会 · 全球 · 来源：The Independent
-- [天空体育获女子巡回赛转播权 首个女子巡回赛将举行](https://yuanxiuzhong.com/a/016-9) — 体育 · 欧洲 · 来源：Sky Sports
-- [女性夜间外出后背包上发现追踪标签](https://yuanxiuzhong.com/a/016-10) — 科技与公益 · 全球 · 来源：BBC
+## 第 017 期全部条目（10 条，静态全文页可直读）
+- [埃及律师呼吁修改第50号法律以保障母亲权利](https://yuanxiuzhong.com/a/017-1) — 政策与法律 · 中东 · 来源：وكالة أنباء المرأة
+- [德国法院裁定索马里妇女权利在法兰克福受侵犯](https://yuanxiuzhong.com/a/017-2) — 政策与法律 · 欧洲 · 来源：UA.NEWS
+- [肯尼亚2026年女性权利立法取得多项进展](https://yuanxiuzhong.com/a/017-3) — 政策与法律 · 非洲 · 来源：Daily Nation
+- [韩国发布2026女性经济活动白皮书，就业与性别差距数据受关注](https://yuanxiuzhong.com/a/017-4) — 职场平等 · 东亚 · 来源：자유방송
+- [印尼媒体报道：职场性别歧视仍然普遍，推动平等成为关键](https://yuanxiuzhong.com/a/017-5) — 职场平等 · 东南亚 · 来源：Kompasiana.com
+- [阿联酋女企业家2026年创纪录，性别偏见仍未消失](https://yuanxiuzhong.com/a/017-6) — 职场平等 · 中东 · 来源：DW.com
+- [巴西Ligue 180反家暴咨询量翻倍](https://yuanxiuzhong.com/a/017-7) — 健康与权益 · 拉美 · 来源：DF Soberano
+- [日本宪法80年性别平等对谈：转折期中的男性责任与人权视角](https://yuanxiuzhong.com/a/017-8) — 社会 · 东亚 · 来源：沖縄タイムス社
+- [印度祖母学校十周年：教师希望它变得多余](https://yuanxiuzhong.com/a/017-9) — 科技与公益 · 南亚 · 来源：The Guardian
+- [加拿大勋章新入选者含前司法部长、冰球女星与摇滚先驱](https://yuanxiuzhong.com/a/017-10) — 文化 · 北美 · 来源：National Post
 
 
 ## 专栏

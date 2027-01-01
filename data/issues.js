@@ -7,6 +7,302 @@
    - region：全球/欧洲/北美/拉美/中东/非洲/南亚/东亚/大洋洲/中国 */
 window.ISSUES = [
   {
+    "id": "017",
+    "date": "2027-01-01",
+    "period": "2026.12.28 – 2027.01.03",
+    "title": "2027开局：法律、职场与祖母学校的性别平等切面",
+    "summary": "本期从非洲立法进展到日本宪法对谈，收录肯尼亚、德国、埃及、巴西、印度、阿联酋等地的女性权益动态，覆盖政策、职场、健康与教育，观察条文与现实之间的落差。",
+    "en": {
+      "title": "Early 2027: Legislation, Workplaces, and a Grandmothers’ School",
+      "summary": "From Kenya's legislative gains to Japan's constitutional dialogue, this issue traces women's rights developments across Africa, Europe, the Middle East, Latin America, South Asia, and beyond, highlighting gaps between law and daily life."
+    },
+    "img": "assets/img/womens-rights.png",
+    "watch": {
+      "name": "Dyana Savina Hutadjulu",
+      "name_en": "Dyana Savina Hutadjulu",
+      "role": "性别平等倡导者",
+      "role_en": "Gender equality advocate",
+      "region": "东南亚",
+      "why": "她在印尼公开主张性别平等不能只停留在纸面，强调法律之外还需改变职场与日常实践，让性别议题从口号落入具体处境。",
+      "why_en": "She argues publicly in Indonesia that gender equality must move beyond paper, pushing for changes in workplace and daily practice rather than just legal declarations.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObFFiWWs0N2M0LVp1Ul95Y2xFbzVjcUpzMjE5UF96Y0kwUE9SUkhyclBBeE1EeTUtczc1aHNQSDcxVzUxSUhseUZjR2YzbmRoLW1ObnlfMXJzajg5TUc3LWxOUmZuaVlRMVBMc3JJbTNQTjhYRkZGTGVJV0NRS2wyZ3k2MGVZS3lNZW1jRkp2T3hWNjdpS05hRTRNTmF5WWxXV0FMWnVXakc1SG9HZndycnlpTUJMeW9IN0YwbnZ30gHDAUFVX3lxTE92dHowTV9IZFNkOVpCVmtSOThKcnc3MDc4N3NkaU1CVHR6X2lkbW5KblZOemN3VUdfRXBUajFhUkxyV1l2UENldUJvcFRzbkVLMnBvbjRDQWdLWkY4QlJkdlpjVWhYQWZORFZTWkdTMUYxNWEtUkgtakNEMG1sX05sNHdxMXl0Qi1Fb2ZqODduQmZKZ05fMjRCUmYxdTlNbGhMUTNJZjY3T0tBTExCM0pMX2NYUjRZR01zNmNMYUdMUFQ1cw?oc=5",
+      "img": ""
+    },
+    "picks": {
+      "film": "小小的我",
+      "book": "你的夏天还好吗",
+      "art": "梅拉蒂·苏里奥达尔莫"
+    },
+    "sections": [
+      {
+        "cat": "政策与法律",
+        "en_cat": "Policy & Law",
+        "items": [
+          {
+            "id": "017-1",
+            "t": "埃及律师呼吁修改第50号法律以保障母亲权利",
+            "d": "有埃及律师指出，现行第50号法律在母亲权利保障上存在缺陷，修改该法是确保妇女与子女权益的必要前提。",
+            "body": [
+              "一名律师通过女性新闻机构表示，埃及第50号法律需要修改，以真正保障母亲权利。她认为现行条文在监护、抚养等方面未能充分回应母亲与子女的实际处境。",
+              "在埃及等中东国家，家庭法常涉及宗教法与世俗法的交织，母亲在离婚后对子女的监护权、旅行许可和财产分配等问题常处于弱势。法律修改往往牵动宗教机构与世俗改革力量之间的角力。",
+              "该呼吁将母亲权利置于法律修订的核心，显示女性法律从业者正在用专业话语推动改革。但修法需经过复杂立法程序，也可能遭遇保守力量抵制，其实质进展值得持续关注。"
+            ],
+            "why": "律师公开呼吁修改一项具体法律，而不是泛泛谈女性权利，说明争议已经进入可操作的条文层面。",
+            "en": {
+              "t": "Egyptian lawyer calls for amending Law No. 50 to protect mothers' rights",
+              "d": "A lawyer argues that Egypt's Law No. 50 fails to adequately protect mothers and must be amended to safeguard women's and children's rights.",
+              "body": [
+                "A lawyer has publicly stated via a women's news agency that Egypt's Law No. 50 needs revision to truly guarantee mothers' rights, as current provisions do not fully address their circumstances in custody and care.",
+                "In Egypt and other Middle Eastern countries, family law often intersects with religious and secular systems, leaving mothers vulnerable on issues like child custody and property after divorce. Legal reform involves complex negotiations between religious institutions and secular reformers."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "وكالة أنباء المرأة",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ05FNXp3R2I0TER0TTB0dkxRUF84YUdLdG0xSGo4UXkzd19oM2tJLWs0VmhXdlktekl6Nm9xNVZfalE3LUs1V1VwR05ZT01Ld0lFbVV4N003UVZabThyaGFsN1BMWmlBWkxrSWdjWXhaVFRkUDNGLU1nblJvOEI5MlZVTnZuTm5FYUFvREhLZXg1Zw?oc=5",
+            "region": "中东"
+          },
+          {
+            "id": "017-2",
+            "t": "德国法院裁定索马里妇女权利在法兰克福受侵犯",
+            "d": "德国一法院认定，一名索马里妇女在法兰克福遭遇权利侵犯，这一裁定为移民背景下的妇女保护提供了司法先例。",
+            "body": [
+              "德国法院在一起案件中裁定，一名索马里妇女在法兰克福的权利受到侵犯。案件由安纳多卢通讯社报道，具体侵权行为涉及个人权利或程序保障等方面。",
+              "该案凸显移民女性在欧洲司法体系中可能面临的特殊脆弱性，包括语言障碍、对法律程序不熟悉以及庇护与社会服务衔接不足。德国法院的裁定可能为类似案件确立参照。",
+              "欧洲国家在宣称保护妇女权利时，往往难以覆盖移民和少数族裔女性。这一判决把“妇女权利”从抽象口号拉回具体司法裁判，但也提醒各国需要更友善的跨文化法律援助机制。"
+            ],
+            "why": "一个欧洲法院为索马里妇女的遭遇作出裁定，把移民女性的权利从政策口号变成了可执行判决。",
+            "en": {
+              "t": "German court rules Somali woman's rights violated in Frankfurt",
+              "d": "A German court found that a Somali woman's rights were violated in Frankfurt, setting a judicial precedent for migrant women's protection.",
+              "body": [
+                "A German court ruled that a Somali woman's rights were violated in Frankfurt, as reported by Anadolu Agency. The specific violation concerned personal or procedural rights.",
+                "The case highlights the vulnerability of migrant women in European legal systems, including language barriers and unfamiliarity with procedures. The ruling may serve as a reference for similar cases."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "UA.NEWS",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHpsQTNxT3dsaXpSRUpwQnZMYk9UdnJTWXltVGhqdEIwSzZBMVU3Z09PNDFzVjBGOEZaSXJpcnVTYmtmbHV5djV3YVF4cnRoVmVzZ21lTjBFaEEzZE9QaGF1WjY3ZngyZVVsR2puVDFfRmpOekprUXo1NVR2OEc5R1VOeU0zcGJYUzZNU200NkhNNkhYcTU3eDhNdTM1WVkzUGxlVFgzTWVycVFveXdF?oc=5",
+            "region": "欧洲"
+          },
+          {
+            "id": "017-3",
+            "t": "肯尼亚2026年女性权利立法取得多项进展",
+            "d": "肯尼亚媒体回顾称，2026年该国在女性权利相关立法方面取得进展，涉及反性别暴力、政治参与或经济赋权等议题。",
+            "body": [
+              "肯尼亚《民族日报》回顾称，2026年女性权利议题在立法层面取得进展。报道没有列出全部细节，但表明议会或政府推动了相关法律或政策修订。",
+              "东非地区近年围绕女性割礼、家庭暴力和土地继承权的立法讨论增多，肯尼亚在区域中具有一定引领作用。但法律通过后的执行和基层落实仍面临资源不足与传统观念挑战。",
+              "立法进展是女性权利制度化的重要信号，但若缺少司法培训和社区教育，成文法律可能停留在纸面。肯尼亚的推进为非洲其他国家提供参照，也提醒外界关注执行差距。"
+            ],
+            "why": "媒体用“立法进展”来总结一年，说明肯尼亚女性权利不再只靠民间倡议，而进入国家法律议程。",
+            "en": {
+              "t": "Kenya sees legislative gains for women's rights in 2026",
+              "d": "Kenyan media reports that 2026 brought legislative progress on women's rights, including issues related to gender-based violence and political participation.",
+              "body": [
+                "Kenya's Daily Nation reported that women's rights made legislative gains in 2026, with parliament or government advancing relevant legal and policy revisions.",
+                "In East Africa, discussions on FGM, domestic violence, and land inheritance have increased, with Kenya playing a leading role. However, implementation still faces resource shortages and traditional resistance."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "Daily Nation",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1BXWEFyN0s1OE9CRkYzUzBWcEY4QzJCdmF6YURteTN0bERPbmtaRUlmUENvel90SFFzak9nblBYc0pQOUxLY1hhVF9DVHFxMEYybW1ITi1iMzk3R2dObk1TU2J6eGFER1NNY3doT09WajNRUGc0M25USS1HanNpQnVzc0ZqbVJkOU5YZWUwNWJvV19KbDZoa2U5eHY3SWtBUHc?oc=5",
+            "region": "非洲"
+          }
+        ]
+      },
+      {
+        "cat": "职场平等",
+        "en_cat": "Workplace Equality",
+        "items": [
+          {
+            "id": "017-4",
+            "t": "韩国发布2026女性经济活动白皮书，就业与性别差距数据受关注",
+            "d": "韩国女性家族部与雇佣劳动部等发布报告，盘点女性经济活动参与、职业隔离与收入差距，为政策调整提供依据。",
+            "body": [
+              "韩国女性家族部、雇佣劳动部等多部门联合发布《2026年女性经济活动白皮书》，汇总女性就业率、职业分布、工资差距等数据，呈现女性在经济活动中的参与变化。",
+              "白皮书通常关注女性劳动参与率虽有上升，但职场晋升通道、非正规就业比例和性别薪酬差距仍然明显。韩国在OECD国家中性别薪酬差距长期靠前，生育与照料责任仍是女性职业生涯中断的主因。",
+              "官方发布此类白皮书表明政策层开始把女性经济活动作为整体经济议题，而非边缘福利。但数据能否转化为工时、托育和晋升制度改革，才是衡量其价值的关键；白皮书也可能被用作选择性引用的材料。"
+            ],
+            "why": "韩国政府多部门联合发布白皮书并不常见，它把女性经济活动从“妇女福利”挪到经济统计的核心位置。",
+            "en": {
+              "t": "South Korea releases 2026 white paper on women's economic activity",
+              "d": "Multiple Korean ministries published a report on women's employment, occupational segregation, and wage gaps to inform policy adjustments.",
+              "body": [
+                "South Korea's Ministry of Gender Equality and Family, Ministry of Employment and Labor, and others jointly released the 2026 White Paper on Women's Economic Activity, covering employment rates, occupational distribution, and wage gaps.",
+                "The paper shows that while women's labor participation has risen, promotion ladders, non-regular employment, and gender pay gaps remain significant. Care responsibilities still cause career interruptions for many women."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "자유방송",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OX3A0M1ZabFhZTm9vSENxOVU4bTZwdWdNS0FIMlNtUG40M1dVd0Nla0pQcGU2TDlEQUdVRW9CaW5hT1c1Y3hNVmJhLXBSM1FzZ2FnOHBfaFlKLWtwU2lKMDlhY3lSdw?oc=5",
+            "region": "东亚"
+          },
+          {
+            "id": "017-5",
+            "t": "印尼媒体报道：职场性别歧视仍然普遍，推动平等成为关键",
+            "d": "印尼媒体评论指出，职场中的性别歧视仍在招聘、晋升与薪酬等环节出现，性别平等是提高劳动质量和公平的关键。",
+            "body": [
+              "印尼媒体发表评论称，性别歧视仍困扰职场，女性在招聘、晋升和薪酬谈判中面临隐形门槛。评论强调平等不是附加价值，而是劳动市场健康运作的前提。",
+              "在印尼，女性劳动参与率逐步上升，但管理层女性占比低，许多行业仍默认男性更适合领导岗位。家庭照料责任也常被用作限制女性职业发展的理由，使歧视更具隐蔽性。",
+              "该评论把“平等”从道德呼吁转为效率问题，指出歧视会浪费人力资本。但只靠舆论倡导难以改变企业用人惯性，需要反歧视法规和透明的招聘晋升标准配合。"
+            ],
+            "why": "印尼的公开评论少见地直接点出职场性别歧视仍在“困扰”，而非只谈女性赋权成就。",
+            "en": {
+              "t": "Indonesian media: workplace gender discrimination persists, equality is key",
+              "d": "Indonesian commentary says gender discrimination still appears in hiring, promotion, and pay, making equality essential for fair and productive labor markets.",
+              "body": [
+                "Indonesian media published commentary stating that gender discrimination still haunts workplaces, with women facing invisible barriers in hiring, promotion, and pay. The piece argues that equality is not an add-on but a prerequisite for a healthy labor market.",
+                "Women's labor participation is rising, but managerial representation remains low and care responsibilities are often used to limit career advancement. Discrimination has become more subtle but no less damaging."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "Kompasiana.com",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMkpwZlNxRkFwUzd0eVBnLURPMnhPQjJZcDhmTFBfNlhTYlJ0YjBNbFVfOU1vSW9SM1NOQWhpckFWT3NtZEN3cWRMZERoMWw3cms3VWhGZEJBNlZvQ2Q0T0s3MjRmMlB3bzQ5ZDdkM2xvN2pVMGtBdXJxdkEzUS1vS1hEQU5xTzM4MFdMM3pnNjR5LUVKLTNxVW9MbE9YYjVXM3p5bERxN2JkbkNINzhMZF9uY0NaUFBtTDBiUXNMaVpXeG1uLS1xaXhLbHdCVGdfUGlj?oc=5",
+            "region": "东南亚"
+          },
+          {
+            "id": "017-6",
+            "t": "阿联酋女企业家2026年创纪录，性别偏见仍未消失",
+            "d": "DW报道称，阿联酋女性企业家数量在2026年创下新纪录，但融资、人脉和市场信任方面的性别偏见仍然存在。",
+            "body": [
+              "据DW报道，阿联酋女性企业家数量在2026年创下新纪录，越来越多女性进入商业和创业领域。但报道同时指出，她们在融资、客户信任和行业网络中仍遭遇性别偏见。",
+              "阿联酋近年来通过政策鼓励女性参与经济，包括政府项目和支持女性创业的倡议。然而，银行和投资者对女性主导企业的风险评估往往更严，社会对女性经营者的能力仍存刻板印象。",
+              "创纪录的增长与持续的偏见并存，说明法律赋权并不自动带来市场平等。该案例对中东及其他地区有参照意义：女性创业需要的不只是准入资格，还有资本和网络资源的重新分配。"
+            ],
+            "why": "阿联酋的女性创业数据在增长，却仍被报道与偏见并列，这种“进步中的落差”比单纯增长更值得注意。",
+            "en": {
+              "t": "UAE women entrepreneurs set records in 2026, but bias persists",
+              "d": "DW reports that Emirati women entrepreneurs reached new records in 2026, yet gender bias in funding and networking remains.",
+              "body": [
+                "According to DW, the number of women entrepreneurs in the UAE hit a new record in 2026 as more women entered business. However, they still face gender bias in financing, client trust, and industry networks.",
+                "The UAE has encouraged women's economic participation through policies and initiatives, but investors often apply stricter risk assessments to women-led businesses and societal stereotypes persist."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOUUyY0pJSXNBRVFRTWR5Qjl3YXNhclExU3piNHZIWW43bjA5eTdzeVpIZlM0X1ItTk1BVlR2QU9LdnlTRzR2d1VvdkpONml6WEM0UFE0VEpwYU51NnlxM212SXpLMWtiOVQyVDZwT1I4STF2N1VtSkNUbFVDczZaNmpGTWlVcFFNaWs3R2lRWjJLZFJ3UFFHNHN2cG1RRno3ZG800gGjAUFVX3lxTE43VzlNajhiZlV5N01mc0F3amx2NnRCeWo4M1NCU2drMUJiRlVySWpNWEZJRHZCWEE1eUUwb2xDVGtvTEdoZU9JNWVVb2pCeW9zQ3NaQkgydXcyaUg1Z1h2RklxX3BlTjAtTzU1SVFxTnl6Z2daYjlSTkI3ak1WcXdRTnF5Q1lTUkpiR0d6QzhJaG1mUE9ZSWRxaWdQTllLUjRTOUE?oc=5",
+            "region": "中东"
+          }
+        ]
+      },
+      {
+        "cat": "健康与权益",
+        "en_cat": "Health & Rights",
+        "items": [
+          {
+            "id": "017-7",
+            "t": "巴西Ligue 180反家暴咨询量翻倍",
+            "d": "巴西妇女服务热线 Ligue 180 接到的关于暴力侵害妇女的指导请求在统计期内翻倍，显示求助需求上升或宣传覆盖面扩大。",
+            "body": [
+              "巴西妇女服务热线 Ligue 180 收到的关于暴力侵害妇女的咨询和指导数量在统计期内翻倍。该热线是巴西女性遭遇暴力时寻求信息和帮助的重要渠道。",
+              "咨询量上升可能与宣传力度加大、公众对家庭暴力认识提高有关，也可能反映实际暴力事件增加。巴西长期面临较高的杀害女性案件数量，热线在早期干预和转介服务中作用关键。",
+              "咨询量翻倍不应简单解读为“问题恶化”，也可能是更多女性敢于求助。但若缺乏后续庇护所、法律援助和心理支持，热线可能只是第一步。这一现象拉响了对支持系统承载力的警报。"
+            ],
+            "why": "一条热线的咨询量翻倍，既可能是求助意识提升，也可能意味着暴力事件同步增加，数字背后的解释很复杂。",
+            "en": {
+              "t": "Brazil's Ligue 180 domestic violence helpline sees doubled calls",
+              "d": "Calls to Brazil's women's helpline Ligue 180 doubled in the reporting period, indicating rising demand or wider outreach.",
+              "body": [
+                "Brazil's women's helpline Ligue 180 saw the number of guidance requests about violence against women double during the period. The hotline is a key channel for women seeking information and help.",
+                "The rise may reflect greater awareness or an actual increase in violence. Brazil has long faced high femicide rates, and the helpline plays a critical role in early intervention and referral."
+              ]
+            },
+            "img": "assets/img/body-choice.png",
+            "src": "DF Soberano",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONHc1ZEdwVjNoOWtGNU15S1ZnMXpmaWQ3Mjg4NmxaT2d5QjJIc0FTcEZubEdrNUJUel9JQzh2a0VCWUI3WVhzNXFlQXR6VTVlVlpxOW92TS1iaUxBTTkzeFNGU0x0aXlBS3lpUTJBTEhxd1V6X3lTYk5KV0J4bENLSDJfTVptbDVCNWI5Nm05bGJwYTlEWG03SmJRcTR2OGlYMmRnalVaZl9uaGplUlkwSEUwSnVNSzM5UVg2MzlwZElTNTZIc3EyOQ?oc=5",
+            "region": "拉美"
+          }
+        ]
+      },
+      {
+        "cat": "社会",
+        "en_cat": "Society",
+        "items": [
+          {
+            "id": "017-8",
+            "t": "日本宪法80年性别平等对谈：转折期中的男性责任与人权视角",
+            "d": "日本宪法施行80年之际，宪法学者木村草太与记者国谷裕子对谈，指出性别平等进入转折期，男性应在推动实质平等方面承担更多责任。",
+            "body": [
+              "日本《冲绳时报》在新年特集中刊出对谈，宪法学者木村草太与记者国谷裕子在宪法施行80年节点讨论性别平等。两人指出当前处于转折期，人权视角正被重新审视，男性在推动质量层面的平等上负有责任。",
+              "该对谈结合日本宪法施行80年背景，触及性别平等在制度与现实间的落差。近年来日本在政治和经济领域女性参与有所增加，但决策层女性比例仍偏低；对谈提出需要从男性角色和制度惯性入手，而不只是增加女性人数。",
+              "对谈将性别平等从“女性议题”扩展为全社会责任，强调人权视角。它也可能引发保守力量反弹，认为过度强调男性责任会制造对立。但在宪法纪念节点重提性别平等，有助于把抽象原则与日常权力关系联系起来。"
+            ],
+            "why": "宪法施行80年的官方纪念常聚焦和平主义，这场对谈却把性别平等置于转折点，并让男性承担质量推进责任。",
+            "en": {
+              "t": "Japan's constitutional dialogue at 80 years: gender equality at a turning point",
+              "d": "Constitutional scholar Kimura Sota and journalist Kuniya Hiroko discuss gender equality at the 80th anniversary of Japan's constitution, emphasizing male responsibility and human rights.",
+              "body": [
+                "Okinawa Times published a New Year dialogue between constitutional scholar Kimura Sota and journalist Kuniya Hiroko, discussing gender equality at the 80th anniversary of Japan's constitution. They argue the country is at a turning point and men bear responsibility for substantive equality.",
+                "The dialogue touches on the gap between legal provisions and reality, noting that while women's participation has increased, decision-making positions remain male-dominated. The solution requires addressing male roles and institutional inertia, not just adding women."
+              ]
+            },
+            "img": "assets/img/women-power.png",
+            "src": "沖縄タイムス社",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91emV6N3d3S3Q3d0dfeHg3ZnJCQk1pQlRyUVlYYVFESklObFB1TE5udC1MMW41MVFoUHNPLVhra1FaNkRTTTRVZV9vb0ZNc0RYbWZxS0VHbkV4U21wT3c?oc=5",
+            "region": "东亚"
+          }
+        ]
+      },
+      {
+        "cat": "科技与公益",
+        "en_cat": "Tech & Philanthropy",
+        "items": [
+          {
+            "id": "017-9",
+            "t": "印度祖母学校十周年：教师希望它变得多余",
+            "d": "《卫报》报道，印度一所祖母学校开办十年，教授年长女性读写与生活技能，创办者希望有朝一日这类学校不再被需要。",
+            "body": [
+              "十年前印度开办了一所“祖母学校”，为年长女性提供读写、数字和生活技能教育。《卫报》在十周年节点报道，教师和创办者希望这所学校最终变得多余。",
+              "印度大量年长女性因早年失学而无法读写，这限制她们参与家庭决策、获取医疗信息和金融服务的权利。祖母学校通过非正式教育补上这一缺口，也改变了社区对老年女性学习的看法。",
+              "“希望学校变得多余”反映了教育公益的悖论：它的成功恰恰建立在结构性的性别失学历史上。该模式对其他地区有启发，但更根本的问题仍是女童教育投入能否阻断代际文盲。"
+            ],
+            "why": "一所学校把“希望自己消失”作为目标，在公益叙事里很少见，这说明它真正关心的是问题而非机构存续。",
+            "en": {
+              "t": "India's grandmothers' school turns ten, teachers hope it becomes redundant",
+              "d": "The Guardian reports on an Indian school for elderly women that has taught literacy and life skills for a decade, with founders hoping it will no longer be needed.",
+              "body": [
+                "Ten years ago, a 'grandmothers' school' opened in India to teach elderly women literacy, numeracy, and life skills. The Guardian reports that teachers hope the school becomes redundant one day.",
+                "Many older Indian women missed out on education and thus cannot read or write, limiting their participation in household decisions and access to health and financial information. The school fills this gap through informal education."
+              ]
+            },
+            "img": "assets/img/workplace.png",
+            "src": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOWVpajFEVUl0WDlxSjU5MVc1S0pfOWxQUW1STzlkV3d0MEthOEI5MzFfXzdoQUs1MG1tU3lUVk5PLUJjTnFtQ1dEMURtYlk5TnpOSzVveTcxTmZBYk50UUtjMTZ6Zlc5aThfc250dWNCOThfN2RROXNJYy1NdmduLVZ6eXVrZ0FtZFg3akNZUHJ6MzB2X3FGT0xVSVR6Vld0em9sUFpmU2lmUEZBcVVIWlNJQmtFc2FJOXdMRW9aeVppM3ZmZ2F0Z3Z1YnV3RXBU?oc=5",
+            "region": "南亚"
+          }
+        ]
+      },
+      {
+        "cat": "文化",
+        "en_cat": "Culture",
+        "items": [
+          {
+            "id": "017-10",
+            "t": "加拿大勋章新入选者含前司法部长、冰球女星与摇滚先驱",
+            "d": "加拿大公布新一批勋章获得者，包括前司法部长、女子冰球明星和女同性恋摇滚先驱，表彰她们在公共事务、体育与音乐领域的贡献。",
+            "body": [
+              "加拿大公布新一批加拿大勋章获得者，其中前司法部长、女子冰球明星和一位女同性恋摇滚先驱入选。勋章用于表彰对加拿大社会有突出贡献的人士。",
+              "加拿大勋章涵盖多个领域，此次入选的女性来自政治、体育和音乐，反映了加拿大对多元成就的认可。女子冰球在北美长期缺乏与男子同等的资源和关注，女性摇滚音乐人也常面对行业性别歧视。",
+              "把这些不同领域的女性并列表彰，传递出一种信号：公共成就不仅限于传统男性主导的领域。但勋章仪式是否真的能推动结构性改变，还是只是象征性认可，仍需观察。"
+            ],
+            "why": "把政治人物、运动员和摇滚乐手放进同一份名单，打破了“女性贡献”只集中在某个领域的刻板印象。",
+            "en": {
+              "t": "Order of Canada honorees include ex-justice minister, hockey star, rock pioneer",
+              "d": "Canada named new Order of Canada recipients, including a former justice minister, a women's hockey star, and a lesbian rock trailblazer, honoring contributions across public service, sports, and music.",
+              "body": [
+                "Canada announced new Order of Canada appointees, including a former justice minister, a women's hockey star, and a lesbian rock trailblazer. The honor recognizes outstanding contributions to Canadian society.",
+                "The honorees come from politics, sports, and music, reflecting recognition of diverse achievements. Women's hockey has long received fewer resources than men's, and women in rock face industry sexism."
+              ]
+            },
+            "img": "assets/img/womens-rights.png",
+            "src": "National Post",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUmlpNjcxTU13RnhtMG1heVdIeXpKaFpIa1NwdkpheEU5NnE1MkdqY1FxOWl0ei1QVWNKVUVsT0V1VTF5WFpSNzh2MmdJX1loVFRmYnJCUVBSb1BlSkdoT0lQS1QwQWdic2phV3dnWUdGNjV4RUhkbk5DRmNWRmxfcm9iYmhXQS1pOE5mTFZCMnRaWTN1RWhMSGgyek9HekRDLW9jZm9LSlZXZDdRWUlGZjlRV2E0MjdJWTdYTmZjb3ZyS0RVSWFqcVRFTXduU1dXRWxiM0NNRXI3QXRXMEFV?oc=5",
+            "region": "北美"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "016",
     "date": "2026-12-25",
     "period": "2026.12.21 – 2026.12.27",

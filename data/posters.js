@@ -242,5 +242,9 @@ window.POSTERS = [
   "assets/img/posters/p240.webp",
   "assets/img/posters/p241.webp",
   "assets/img/posters/p242.webp",
-  "assets/img/posters/p243.webp"
+  "assets/img/posters/p243.webp",
+  "assets/img/posters/p244.webp",
+  "assets/img/posters/p245.webp",
+  "assets/img/posters/p246.webp",
+  "assets/img/posters/p247.webp"
 ];
