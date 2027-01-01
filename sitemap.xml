@@ -1372,6 +1372,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://yuanxiuzhong.com/work.html?i=255</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://yuanxiuzhong.com/work.html?i=256</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://yuanxiuzhong.com/work.html?i=257</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://yuanxiuzhong.com/work.html?i=258</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://yuanxiuzhong.com/column.html?id=body</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
