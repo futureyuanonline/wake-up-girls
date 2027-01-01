@@ -43,7 +43,8 @@
     var zlines2 = (q.lines && q.lines.length) ? q.lines : [q.zh];
     var maxLine = zlines2.reduce(function (m, x) { return Math.max(m, x.length); }, 0);
     var units = isEn ? Math.round(q.en.length / 2.15) : maxLine;
-    box.setAttribute("data-len", units <= 8 ? "xs" : units <= 10 ? "s" : units <= 14 ? "m" : units <= 17 ? "l" : "xl");
+    /* 7–8 字仍用「s」档：短句留白可以大，但不让一行只有六七个字时顶到最大号。 */
+    box.setAttribute("data-len", units <= 6 ? "xs" : units <= 10 ? "s" : units <= 14 ? "m" : units <= 17 ? "l" : "xl");
   }
 
   fit();
