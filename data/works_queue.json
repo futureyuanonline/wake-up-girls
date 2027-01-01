@@ -1049,6 +1049,62 @@
       "tier": "A",
       "d": "由蜷川实花执导，2022年首映，出品国：日本。",
       "status": "published"
+    },
+    {
+      "qid": "Q115115152",
+      "kind": "film",
+      "title": "普瑞希拉",
+      "creator": "索菲亚·科波拉",
+      "year": 2023,
+      "country": "意大利",
+      "region": "欧洲",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由索菲亚·科波拉执导，2023年首映，出品国：意大利。",
+      "status": "published"
+    },
+    {
+      "qid": "Q123179308",
+      "kind": "film",
+      "title": "还有明天",
+      "creator": "宝拉·柯特莱西",
+      "year": 2023,
+      "country": "意大利",
+      "region": "欧洲",
+      "zhwiki": true,
+      "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20film%20C%27%C3%A8%20ancora%20domani.png",
+      "tier": "A",
+      "d": "由宝拉·柯特莱西执导，2023年首映，出品国：意大利。",
+      "status": "published"
+    },
+    {
+      "qid": "Q115937457",
+      "kind": "film",
+      "title": "给十九岁的我",
+      "creator": "张婉婷",
+      "year": 2022,
+      "country": "香港",
+      "region": "东亚",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由张婉婷执导，2022年首映，出品国：香港。",
+      "status": "published"
+    },
+    {
+      "qid": "Q108830052",
+      "kind": "film",
+      "title": "阿妈有咗第二个",
+      "creator": "彭秀慧",
+      "year": 2022,
+      "country": "香港",
+      "region": "东亚",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由彭秀慧执导，2022年首映，出品国：香港。",
+      "status": "published"
     }
   ]
 }
