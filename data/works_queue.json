@@ -1105,6 +1105,62 @@
       "tier": "A",
       "d": "由彭秀慧执导，2022年首映，出品国：香港。",
       "status": "published"
+    },
+    {
+      "qid": "Q116950417",
+      "kind": "film",
+      "title": "吻到未来",
+      "creator": "阿劳达·鲁伊斯·德·阿苏阿",
+      "year": 2023,
+      "country": "西班牙",
+      "region": "欧洲",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由阿劳达·鲁伊斯·德·阿苏阿执导，2023年首映，出品国：西班牙。",
+      "status": "published"
+    },
+    {
+      "qid": "Q113860622",
+      "kind": "film",
+      "title": "奇美拉",
+      "creator": "爱丽丝·洛瓦赫",
+      "year": 2023,
+      "country": "意大利",
+      "region": "欧洲",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由爱丽丝·洛瓦赫执导，2023年首映，出品国：意大利。",
+      "status": "published"
+    },
+    {
+      "qid": "Q119518521",
+      "kind": "film",
+      "title": "花果飘零",
+      "creator": "罗卓瑶",
+      "year": 2021,
+      "country": "香港",
+      "region": "东亚",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由罗卓瑶执导，2021年首映，出品国：香港。",
+      "status": "published"
+    },
+    {
+      "qid": "Q111799834",
+      "kind": "film",
+      "title": "12日",
+      "creator": "林爱华",
+      "year": 2021,
+      "country": "香港",
+      "region": "东亚",
+      "zhwiki": true,
+      "img": "",
+      "tier": "A",
+      "d": "由林爱华执导，2021年首映，出品国：香港。",
+      "status": "published"
     }
   ]
 }
